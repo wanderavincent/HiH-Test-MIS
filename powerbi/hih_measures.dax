@@ -1,135 +1,67 @@
 -- =====================================================================
--- Harmony in Habitat: Power BI model objects (DAX)
--- Relationships (Model view), all many-to-one, single direction, from the "one" side:
---   Indicators[indicator_code] -> Progress[indicator_code]
---   Indicators[indicator_code] -> Values[indicator_code]
---   Periods[period]            -> Progress[period]
---   Periods[period]            -> Values[period]
---   Periods[period]            -> Reporting[period]
--- Set Periods[period] "Sort by column" = period_sort.
--- Create the two slicer tables below as New table (they have no relationships on purpose).
+-- Harmony in Habitat: Power BI model (DAX)
+-- Relationships (Model view), many-to-one, single direction:
+--   Indicators[indicator_code] -> Progress[indicator_code], Entries[indicator_code], DataChecks[indicator_code]
+--   Periods[period]            -> Progress[period], Entries[period], Reporting[period]
+-- Sort Periods[short] and Periods[label] by Periods[sort].
 -- =====================================================================
 
 LandscapeSel =
-DATATABLE (
-    "landscape", STRING,
-    "Landscape", STRING,
-    { { "ALL", "All landscapes" }, { "MAU", "Mau" }, { "TSV", "Tsavo" } }
-)
+DATATABLE ( "landscape", STRING, "Landscape", STRING,
+    { { "ALL", "All landscapes" }, { "MAU", "Mau" }, { "TSV", "Tsavo" } } )
 
-ViewSel =
-DATATABLE (
-    "key", STRING,
-    "Show", STRING,
-    { { "total|All", "Total" }, { "sex|Female", "Women" }, { "sex|Male", "Men" }, { "youth|Youth", "Youth" } }
-)
-
--- ---------- selections (default: latest quarter, all landscapes, total)
 Selected Period =
 VAR sel = SELECTEDVALUE ( Periods[period] )
-RETURN IF ( ISBLANK ( sel ), MAXX ( ALL ( Progress ), Progress[period] ), sel )
-
+RETURN IF ( ISBLANK ( sel ), CALCULATE ( MAX ( Periods[period] ), ALL ( Periods ) ), sel )
 Selected Landscape = SELECTEDVALUE ( LandscapeSel[landscape], "ALL" )
-Selected View      = SELECTEDVALUE ( ViewSel[key], "total|All" )
 
--- ---------- one indicator, current selections
+-- one indicator at the selected quarter and landscape
 Result =
-VAR isSplitAll =
-    SELECTEDVALUE ( Indicators[scope] ) = "split" && [Selected Landscape] = "ALL"
-RETURN
-    IF (
-        isSplitAll,
-        BLANK (),   -- Mau and Tsavo have separate targets: show them side by side, never blended
-        CALCULATE (
-            MAX ( Progress[value] ),
-            Progress[period] = [Selected Period],
-            Progress[landscape] = [Selected Landscape],
-            Progress[view_key] = [Selected View]
-        )
-    )
-
-Expected By Now =
-CALCULATE (
-    MAX ( Progress[expected] ),
-    Progress[period] = [Selected Period],
-    Progress[landscape] = [Selected Landscape],
-    Progress[view_key] = "total|All"
-)
-
-Baseline =
-CALCULATE ( MAX ( Progress[baseline] ), Progress[period] = [Selected Period],
-            Progress[landscape] = [Selected Landscape], Progress[view_key] = "total|All" )
-
+CALCULATE ( MAX ( Progress[value] ), Progress[period] = [Selected Period], Progress[landscape] = [Selected Landscape] )
+Plan Now =
+CALCULATE ( MAX ( Progress[expected] ), Progress[period] = [Selected Period], Progress[landscape] = [Selected Landscape] )
+Target 2026 =
+CALCULATE ( MAX ( Progress[target2026] ), Progress[period] = [Selected Period], Progress[landscape] = [Selected Landscape] )
 Milestone 2027 =
-CALCULATE ( MAX ( Progress[milestone_2027] ), Progress[period] = [Selected Period],
-            Progress[landscape] = [Selected Landscape], Progress[view_key] = "total|All" )
-
+CALCULATE ( MAX ( Progress[milestone_2027] ), Progress[period] = [Selected Period], Progress[landscape] = [Selected Landscape] )
 Target 2030 =
-CALCULATE ( MAX ( Progress[target_2030] ), Progress[period] = [Selected Period],
-            Progress[landscape] = [Selected Landscape], Progress[view_key] = "total|All" )
-
+CALCULATE ( MAX ( Progress[target_2030] ), Progress[period] = [Selected Period], Progress[landscape] = [Selected Landscape] )
 Progress To Target =
-CALCULATE ( MAX ( Progress[pct_of_target] ), Progress[period] = [Selected Period],
-            Progress[landscape] = [Selected Landscape], Progress[view_key] = "total|All" )
-
+CALCULATE ( MAX ( Progress[pct_of_target] ), Progress[period] = [Selected Period], Progress[landscape] = [Selected Landscape] )
 Status =
-CALCULATE ( SELECTEDVALUE ( Progress[status_label] ), Progress[period] = [Selected Period],
-            Progress[landscape] = [Selected Landscape], Progress[view_key] = "total|All" )
-
+CALCULATE ( SELECTEDVALUE ( Progress[status_label] ), Progress[period] = [Selected Period], Progress[landscape] = [Selected Landscape] )
 Status Code =
-CALCULATE ( SELECTEDVALUE ( Progress[status] ), Progress[period] = [Selected Period],
-            Progress[landscape] = [Selected Landscape], Progress[view_key] = "total|All" )
-
--- Use for conditional formatting (Format > Conditional formatting > Rules > Field value / Rules)
+CALCULATE ( SELECTEDVALUE ( Progress[status] ), Progress[period] = [Selected Period], Progress[landscape] = [Selected Landscape] )
 Status Colour =
-SWITCH (
-    [Status Code],
-    "target_met", "#0AAC23",
-    "on_track",   "#0AAC23",
-    "watch",      "#FBB315",
-    "off_track",  "#DC3C3D",
-    "#8A918E"
-)
+SWITCH ( [Status Code],
+    "target_met", "#007932", "on_track", "#007932", "at_risk", "#F5D200", "off_track", "#DA1D52", "#C4BC8E" )
 
--- ---------- status counts (assessment units: a split indicator counts once per landscape)
+-- status counts (each assessed indicator x landscape counts once)
 Units On Track =
-CALCULATE ( COUNTROWS ( Progress ), Progress[period] = [Selected Period], Progress[view_key] = "total|All",
-            Progress[status] IN { "on_track", "target_met" } )
-Units Watch =
-CALCULATE ( COUNTROWS ( Progress ), Progress[period] = [Selected Period], Progress[view_key] = "total|All", Progress[status] = "watch" )
+CALCULATE ( COUNTROWS ( Progress ), Progress[period] = [Selected Period], Progress[status] IN { "on_track", "target_met" } )
+Units At Risk =
+CALCULATE ( COUNTROWS ( Progress ), Progress[period] = [Selected Period], Progress[status] = "at_risk" )
 Units Off Track =
-CALCULATE ( COUNTROWS ( Progress ), Progress[period] = [Selected Period], Progress[view_key] = "total|All", Progress[status] = "off_track" )
-Units Assessed = [Units On Track] + [Units Watch] + [Units Off Track]
-Share On Track = DIVIDE ( [Units On Track], [Units Assessed] )
+CALCULATE ( COUNTROWS ( Progress ), Progress[period] = [Selected Period], Progress[status] = "off_track" )
+Units Assessed = [Units On Track] + [Units At Risk] + [Units Off Track]
 
--- ---------- who is reached (people indicators that add up)
-Women Result =
-CALCULATE ( MAX ( Progress[value] ), Progress[period] = [Selected Period], Progress[landscape] = [Selected Landscape], Progress[view_key] = "sex|Female" )
-Men Result =
-CALCULATE ( MAX ( Progress[value] ), Progress[period] = [Selected Period], Progress[landscape] = [Selected Landscape], Progress[view_key] = "sex|Male" )
-Youth Result =
-CALCULATE ( MAX ( Progress[value] ), Progress[period] = [Selected Period], Progress[landscape] = [Selected Landscape], Progress[view_key] = "youth|Youth" )
-Total People =
-CALCULATE ( MAX ( Progress[value] ), Progress[period] = [Selected Period], Progress[landscape] = [Selected Landscape], Progress[view_key] = "total|All" )
-Women Share = DIVIDE ( [Women Result], [Total People] )
-Youth Share = DIVIDE ( [Youth Result], [Total People] )
+-- women, men and youth (from tracker entries, cumulative to the selected quarter)
+Women =
+CALCULATE ( MAX ( Progress[women] ), Progress[period] = [Selected Period], Progress[landscape] = [Selected Landscape] )
+Men =
+CALCULATE ( MAX ( Progress[men] ), Progress[period] = [Selected Period], Progress[landscape] = [Selected Landscape] )
+Youth =
+CALCULATE ( MAX ( Progress[youth] ), Progress[period] = [Selected Period], Progress[landscape] = [Selected Landscape] )
+Women Share = DIVIDE ( [Women], [Women] + [Men] )
+Sex Split Coverage =
+CALCULATE ( MAX ( Progress[sex_coverage] ), Progress[period] = [Selected Period], Progress[landscape] = [Selected Landscape] )
 
--- Mau vs Tsavo side by side: put Progress[landscape] on Axis/Legend, filter it to MAU and TSV, and use this measure
-Result By Landscape =
-CALCULATE ( MAX ( Progress[value] ), Progress[period] = [Selected Period], Progress[view_key] = "total|All" )
+-- quarter-by-quarter results from the entries (use with Periods[short] on the axis)
+Reported In Quarter = SUM ( Entries[value] )
+Entries Count = COUNTROWS ( Entries )
+MoV Linked Share = DIVIDE ( CALCULATE ( COUNTROWS ( Entries ), Entries[mov_link] <> "" ), COUNTROWS ( Entries ) )
 
--- ---------- reporting
-Returns Received =
-CALCULATE ( COUNTROWS ( Reporting ), Reporting[status] = "Submitted" )
-Returns Expected = COUNTROWS ( Reporting )
-Return Completeness = AVERAGE ( Reporting[completeness] )
-Reporting Colour =
-VAR s = SELECTEDVALUE ( Reporting[status] )
-VAR c = SELECTEDVALUE ( Reporting[completeness], 0 )
-RETURN IF ( s = "Not submitted", "#DC3C3D", IF ( c >= 0.9, "#0AAC23", "#FBB315" ) )
-
--- ---------- data freshness
-Last Return Received = MAX ( Values[submitted_on] )
-Demo Share =
-DIVIDE ( CALCULATE ( COUNTROWS ( Values ), Values[is_demo] = "Y" ), COUNTROWS ( Values ) )
-Demo Banner = IF ( [Demo Share] > 0, "DEMO DATA: " & FORMAT ( [Demo Share], "0%" ) & " of figures are invented for demonstration", "" )
+-- reporting and data quality
+Partners Reported =
+CALCULATE ( DISTINCTCOUNT ( Reporting[partner] ), Reporting[entries] > 0, Reporting[period] = [Selected Period] )
+Open Checks = COUNTROWS ( DataChecks )

@@ -1,0 +1,37 @@
+kind,partner,period,indicator_code,item,issue
+Entry,WWF,Y1-Q4,IMP-2,"[DEMO] Annual land cover change, natural to anthropic",MoV link missing
+Entry,Rhino Ark,Y2-Q1,IMP-4,"[DEMO] Number of conflict events (natural resources / gender), per year",MoV link missing
+Entry,KWCA,Y1-Q3,IMP-4,"[DEMO] Number of conflict events (natural resources / gender), per year",MoV link missing
+Entry,WWF,Y1-Q3,SO1-1.4,[DEMO] Grants leveraged for SOK,MoV link missing
+Entry,Rhino Ark,Y1-Q2,SO2-2,[DEMO] Wildlife and forestry crime incidents per year (Mau: logged trees; Tsavo: incidents,MoV link missing
+Entry,Rhino Ark,Y2-Q2,SO2-2,[DEMO] Wildlife and forestry crime incidents per year (Mau: logged trees; Tsavo: incidents,MoV link missing
+Entry,KWCA,Y1-Q4,SO2-2,[DEMO] Wildlife and forestry crime incidents per year (Mau: logged trees; Tsavo: incidents,MoV link missing
+Entry,CIFOR-ICRAF,Y1-Q2,SO3-2,[DEMO] Green jobs created (50% women/youth),MoV link missing
+Entry,KWCA,Y2-Q2,SO3-2,[DEMO] Green jobs created (50% women/youth),MoV link missing
+Entry,KWCA,Y1-Q2,O1.1-1,[DEMO] CBOs with increased capacity (inclusive governance),MoV link missing
+Entry,KWCA,Y1-Q4,O1.2-1,[DEMO] Platforms established or formalised,MoV link missing
+Entry,WWF,Y1-Q3,O1.2-2,[DEMO] Coordinated actions undertaken by platforms,MoV link missing
+Entry,TTWCA,Y2-Q1,O1.2-2,[DEMO] Coordinated actions undertaken by platforms,MoV link missing
+Entry,KWCA,Y1-Q3,O1.3-1,[DEMO] People trained on human rights principles,MoV link missing
+Entry,TTWCA,Y2-Q1,O1.3-1,[DEMO] People trained on human rights principles,MoV link missing
+Entry,WWF,Y2-Q2,O1.3-1,[DEMO] People trained on human rights principles,MoV link missing
+Entry,TTWCA,Y1-Q4,O1.3-3,[DEMO] CBOs and associations adopting the ranger code of conduct,MoV link missing
+Entry,TTWCA,Y1-Q1,O1.1-4,[DEMO] FSTP sub-grant projects developed and implemented,MoV link missing
+Entry,Rhino Ark,Y1-Q2,O2.2-2,[DEMO] Rangers/scouts with improved HWC and crime-response capacity,MoV link missing
+Entry,WWF,Y1-Q4,O2.2-4,[DEMO] Ranger welfare satisfaction score,MoV link missing
+Entry,Rhino Ark,Y2-Q2,O2.3-1,[DEMO] Length of riparian zone restored,MoV link missing
+Entry,KWCA,Y1-Q3,O2.3-2,[DEMO] Area of rangeland under restoration,MoV link missing
+Entry,Rhino Ark,Y1-Q2,O2.3-3,[DEMO] Area of degraded forest under restoration,MoV link missing
+Entry,WWF,Y1-Q4,O2.3-3,[DEMO] Area of degraded forest under restoration,MoV link missing
+Entry,CIFOR-ICRAF,Y1-Q2,O3.1-2,[DEMO] People engaged in nature-positive production (50% women/youth),MoV link missing
+Entry,CIFOR-ICRAF,Y2-Q2,O3.1-2,[DEMO] People engaged in nature-positive production (50% women/youth),MoV link missing
+Entry,CIFOR-ICRAF,Y1-Q2,O3.1-3,[DEMO] Lead farmers implementing sustainable agriculture/livestock practices,MoV link missing
+Entry,CIFOR-ICRAF,Y2-Q1,O3.1-3,[DEMO] Lead farmers implementing sustainable agriculture/livestock practices,MoV link missing
+Entry,CIFOR-ICRAF,Y1-Q2,O3.1-4,[DEMO] Value chain actors supporting farmers,MoV link missing
+Entry,CIFOR-ICRAF,Y1-Q3,O3.1-4,[DEMO] Value chain actors supporting farmers,MoV link missing
+Entry,CIFOR-ICRAF,Y1-Q3,O3.3-2,[DEMO] Youth and women with new NBE skills,MoV link missing
+Disaggregation,,Y2-Q2,SO3-2,33% of the total has no women/men split,Sex disaggregation incomplete
+Disaggregation,,Y2-Q2,O1.1-2,18% of the total has no women/men split,Sex disaggregation incomplete
+Disaggregation,,Y2-Q2,O2.2-2,17% of the total has no women/men split,Sex disaggregation incomplete
+Disaggregation,,Y2-Q2,O3.1-3,16% of the total has no women/men split,Sex disaggregation incomplete
+Disaggregation,,Y2-Q2,O3.2-1,17% of the total has no women/men split,Sex disaggregation incomplete

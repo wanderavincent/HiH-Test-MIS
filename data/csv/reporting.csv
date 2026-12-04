@@ -1,0 +1,31 @@
+partner,period,entries,indicator_entries,with_value,with_mov,issues,status
+WWF,Y1-Q1,10,10,10,10,0,Reported
+WWF,Y1-Q2,3,3,3,3,0,Reported
+WWF,Y1-Q3,4,4,4,2,2,Reported
+WWF,Y1-Q4,12,12,12,9,3,Reported
+WWF,Y2-Q1,3,3,3,3,0,Reported
+WWF,Y2-Q2,4,4,4,3,1,Reported
+KWCA,Y1-Q1,10,10,10,10,0,Reported
+KWCA,Y1-Q2,7,7,7,6,1,Reported
+KWCA,Y1-Q3,10,10,10,7,3,Reported
+KWCA,Y1-Q4,8,8,8,6,2,Reported
+KWCA,Y2-Q1,2,2,2,2,0,Reported
+KWCA,Y2-Q2,11,11,11,10,1,Reported
+TTWCA,Y1-Q1,2,2,2,1,1,Reported
+TTWCA,Y1-Q2,1,1,1,1,0,Reported
+TTWCA,Y1-Q3,0,0,0,0,0,Nothing received
+TTWCA,Y1-Q4,4,4,4,3,1,Reported
+TTWCA,Y2-Q1,6,6,6,4,2,Reported
+TTWCA,Y2-Q2,1,1,1,1,0,Reported
+Rhino Ark,Y1-Q1,4,4,4,4,0,Reported
+Rhino Ark,Y1-Q2,5,5,5,2,3,Reported
+Rhino Ark,Y1-Q3,5,5,5,5,0,Reported
+Rhino Ark,Y1-Q4,2,2,2,2,0,Reported
+Rhino Ark,Y2-Q1,6,6,6,5,1,Reported
+Rhino Ark,Y2-Q2,4,4,4,2,2,Reported
+CIFOR-ICRAF,Y1-Q1,0,0,0,0,0,Nothing received
+CIFOR-ICRAF,Y1-Q2,8,8,8,4,4,Reported
+CIFOR-ICRAF,Y1-Q3,7,7,7,5,2,Reported
+CIFOR-ICRAF,Y1-Q4,10,10,10,10,0,Reported
+CIFOR-ICRAF,Y2-Q1,9,9,9,8,1,Reported
+CIFOR-ICRAF,Y2-Q2,5,5,5,4,1,Reported

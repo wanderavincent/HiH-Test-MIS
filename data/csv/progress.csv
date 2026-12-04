@@ -1,1242 +1,437 @@
-indicator_code,period,landscape,disagg_type,disagg_value,value,baseline,expected,milestone_2027,target_2030,pct_of_target,ratio_to_expected,obs_period,status,status_label
-IMP-1,2025-Q4,ALL,total,All,32.25,,,,,,,2025-Q4,,
-IMP-1,2026-Q1,ALL,total,All,32.25,,,,,,,2025-Q4,,
-IMP-1,2026-Q2,ALL,total,All,32.25,,,,,,,2025-Q4,,
-IMP-1,2026-Q3,ALL,total,All,32.25,,,,,,,2025-Q4,,
-IMP-1,2025-Q4,MAU,total,All,43.5,41,45.1553,,66,0.1,0.6016,2025-Q4,watch,Watch
-IMP-1,2026-Q1,MAU,total,All,43.5,41,45.1553,,66,0.1,0.6016,2025-Q4,watch,Watch
-IMP-1,2026-Q2,MAU,total,All,43.5,41,45.1553,,66,0.1,0.6016,2025-Q4,watch,Watch
-IMP-1,2026-Q3,MAU,total,All,43.5,41,45.1553,,66,0.1,0.6016,2025-Q4,watch,Watch
-IMP-1,2025-Q4,TSV,total,All,21.0,20,21.6621,,30,0.1,0.6016,2025-Q4,watch,Watch
-IMP-1,2026-Q1,TSV,total,All,21.0,20,21.6621,,30,0.1,0.6016,2025-Q4,watch,Watch
-IMP-1,2026-Q2,TSV,total,All,21.0,20,21.6621,,30,0.1,0.6016,2025-Q4,watch,Watch
-IMP-1,2026-Q3,TSV,total,All,21.0,20,21.6621,,30,0.1,0.6016,2025-Q4,watch,Watch
-IMP-2,2025-Q4,ALL,total,All,13.2,14.5,13.0027,10,5,0.1368,0.8683,2025-Q4,watch,Watch
-IMP-2,2026-Q1,ALL,total,All,13.2,14.5,13.0027,10,5,0.1368,0.8683,2025-Q4,watch,Watch
-IMP-2,2026-Q2,ALL,total,All,13.2,14.5,13.0027,10,5,0.1368,0.8683,2025-Q4,watch,Watch
-IMP-2,2026-Q3,ALL,total,All,13.2,14.5,13.0027,10,5,0.1368,0.8683,2025-Q4,watch,Watch
-IMP-4,2025-Q1,ALL,total,All,3.0,,,,,,,2025-Q1,,
-IMP-4,2025-Q2,ALL,total,All,6.0,,,,,,,2025-Q2,,
-IMP-4,2025-Q3,ALL,total,All,7.0,,,,,,,2025-Q3,,
-IMP-4,2025-Q4,ALL,total,All,11.0,,,,,,,2025-Q4,,
-IMP-4,2026-Q1,ALL,total,All,10.0,,,,,,,2026-Q1,,
-IMP-4,2026-Q2,ALL,total,All,9.0,,,,,,,2026-Q2,,
-IMP-4,2026-Q3,ALL,total,All,10.0,,,,,,,2026-Q3,,
-IMP-4,2025-Q1,MAU,total,All,2.0,,,,,,,2025-Q1,partial,12 months incomplete
-IMP-4,2025-Q2,MAU,total,All,5.0,,,,,,,2025-Q2,partial,12 months incomplete
-IMP-4,2025-Q3,MAU,total,All,6.0,,,,,,,2025-Q3,partial,12 months incomplete
-IMP-4,2025-Q4,MAU,total,All,8.0,,,,,,,2025-Q4,baseline_tbd,Baseline TBD
-IMP-4,2026-Q1,MAU,total,All,8.0,,,,,,,2026-Q1,baseline_tbd,Baseline TBD
-IMP-4,2026-Q2,MAU,total,All,6.0,,,,,,,2026-Q2,baseline_tbd,Baseline TBD
-IMP-4,2026-Q3,MAU,total,All,7.0,,,,,,,2026-Q3,baseline_tbd,Baseline TBD
-IMP-4,2025-Q1,TSV,total,All,1.0,3,,,,,,2025-Q1,partial,12 months incomplete
-IMP-4,2025-Q2,TSV,total,All,1.0,3,,,,,,2025-Q2,partial,12 months incomplete
-IMP-4,2025-Q3,TSV,total,All,1.0,3,,,,,,2025-Q3,partial,12 months incomplete
-IMP-4,2025-Q4,TSV,total,All,3.0,3,,,,,,2025-Q4,partial,12 months incomplete
-IMP-4,2026-Q1,TSV,total,All,2.0,3,,,,,,2026-Q1,partial,12 months incomplete
-IMP-4,2026-Q2,TSV,total,All,3.0,3,,,,,,2026-Q2,partial,12 months incomplete
-IMP-4,2026-Q3,TSV,total,All,3.0,3,,,,,,2026-Q3,partial,12 months incomplete
-SO1-1,2025-Q4,ALL,total,All,50.5,,,,,,,2025-Q4,,
-SO1-1,2026-Q1,ALL,total,All,50.5,,,,,,,2025-Q4,,
-SO1-1,2026-Q2,ALL,total,All,50.5,,,,,,,2025-Q4,,
-SO1-1,2026-Q3,ALL,total,All,50.5,,,,,,,2025-Q4,,
-SO1-1,2025-Q4,MAU,total,All,54.0,,,,,,,2025-Q4,baseline_tbd,Baseline TBD
-SO1-1,2026-Q1,MAU,total,All,54.0,,,,,,,2025-Q4,baseline_tbd,Baseline TBD
-SO1-1,2026-Q2,MAU,total,All,54.0,,,,,,,2025-Q4,baseline_tbd,Baseline TBD
-SO1-1,2026-Q3,MAU,total,All,54.0,,,,,,,2025-Q4,baseline_tbd,Baseline TBD
-SO1-1,2025-Q4,TSV,total,All,47.0,,,,,,,2025-Q4,baseline_tbd,Baseline TBD
-SO1-1,2026-Q1,TSV,total,All,47.0,,,,,,,2025-Q4,baseline_tbd,Baseline TBD
-SO1-1,2026-Q2,TSV,total,All,47.0,,,,,,,2025-Q4,baseline_tbd,Baseline TBD
-SO1-1,2026-Q3,TSV,total,All,47.0,,,,,,,2025-Q4,baseline_tbd,Baseline TBD
-SO1-1.3,2025-Q2,ALL,total,All,35.65,,,,50,,,2025-Q2,baseline_tbd,Baseline TBD
-SO1-1.3,2025-Q3,ALL,total,All,35.65,,,,50,,,2025-Q2,baseline_tbd,Baseline TBD
-SO1-1.3,2025-Q4,ALL,total,All,37.45,,,,50,,,2025-Q4,baseline_tbd,Baseline TBD
-SO1-1.3,2026-Q1,ALL,total,All,38.3,,,,50,,,2026-Q1,baseline_tbd,Baseline TBD
-SO1-1.3,2026-Q2,ALL,total,All,39.0,,,,50,,,2026-Q2,baseline_tbd,Baseline TBD
-SO1-1.3,2026-Q3,ALL,total,All,39.0,,,,50,,,2026-Q2,baseline_tbd,Baseline TBD
-SO1-1.3,2025-Q2,ALL,sex,Female,35.65,,,,50,,,2025-Q2,,
-SO1-1.3,2025-Q3,ALL,sex,Female,35.65,,,,50,,,2025-Q2,,
-SO1-1.3,2025-Q4,ALL,sex,Female,37.45,,,,50,,,2025-Q4,,
-SO1-1.3,2026-Q1,ALL,sex,Female,38.3,,,,50,,,2026-Q1,,
-SO1-1.3,2026-Q2,ALL,sex,Female,39.0,,,,50,,,2026-Q2,,
-SO1-1.3,2026-Q3,ALL,sex,Female,39.0,,,,50,,,2026-Q2,,
-SO1-1.3,2025-Q2,ALL,youth,Youth,13.2,,,,50,,,2025-Q2,,
-SO1-1.3,2025-Q3,ALL,youth,Youth,13.2,,,,50,,,2025-Q2,,
-SO1-1.3,2025-Q4,ALL,youth,Youth,15.25,,,,50,,,2025-Q4,,
-SO1-1.3,2026-Q1,ALL,youth,Youth,16.4,,,,50,,,2026-Q1,,
-SO1-1.3,2026-Q2,ALL,youth,Youth,18.65,,,,50,,,2026-Q2,,
-SO1-1.3,2026-Q3,ALL,youth,Youth,18.65,,,,50,,,2026-Q2,,
-SO1-1.3,2025-Q2,MAU,total,All,38.6,,,,,,,2025-Q2,,
-SO1-1.3,2025-Q3,MAU,total,All,38.6,,,,,,,2025-Q2,,
-SO1-1.3,2025-Q4,MAU,total,All,40.6,,,,,,,2025-Q4,,
-SO1-1.3,2026-Q1,MAU,total,All,41.3,,,,,,,2026-Q1,,
-SO1-1.3,2026-Q2,MAU,total,All,42.0,,,,,,,2026-Q2,,
-SO1-1.3,2026-Q3,MAU,total,All,42.0,,,,,,,2026-Q2,,
-SO1-1.3,2025-Q2,MAU,sex,Female,38.6,,,,,,,2025-Q2,,
-SO1-1.3,2025-Q3,MAU,sex,Female,38.6,,,,,,,2025-Q2,,
-SO1-1.3,2025-Q4,MAU,sex,Female,40.6,,,,,,,2025-Q4,,
-SO1-1.3,2026-Q1,MAU,sex,Female,41.3,,,,,,,2026-Q1,,
-SO1-1.3,2026-Q2,MAU,sex,Female,42.0,,,,,,,2026-Q2,,
-SO1-1.3,2026-Q3,MAU,sex,Female,42.0,,,,,,,2026-Q2,,
-SO1-1.3,2025-Q2,MAU,youth,Youth,15.8,,,,,,,2025-Q2,,
-SO1-1.3,2025-Q3,MAU,youth,Youth,15.8,,,,,,,2025-Q2,,
-SO1-1.3,2025-Q4,MAU,youth,Youth,18.0,,,,,,,2025-Q4,,
-SO1-1.3,2026-Q1,MAU,youth,Youth,18.9,,,,,,,2026-Q1,,
-SO1-1.3,2026-Q2,MAU,youth,Youth,21.7,,,,,,,2026-Q2,,
-SO1-1.3,2026-Q3,MAU,youth,Youth,21.7,,,,,,,2026-Q2,,
-SO1-1.3,2025-Q2,TSV,total,All,32.7,,,,,,,2025-Q2,,
-SO1-1.3,2025-Q3,TSV,total,All,32.7,,,,,,,2025-Q2,,
-SO1-1.3,2025-Q4,TSV,total,All,34.3,,,,,,,2025-Q4,,
-SO1-1.3,2026-Q1,TSV,total,All,35.3,,,,,,,2026-Q1,,
-SO1-1.3,2026-Q2,TSV,total,All,36.0,,,,,,,2026-Q2,,
-SO1-1.3,2026-Q3,TSV,total,All,36.0,,,,,,,2026-Q2,,
-SO1-1.3,2025-Q2,TSV,sex,Female,32.7,,,,,,,2025-Q2,,
-SO1-1.3,2025-Q3,TSV,sex,Female,32.7,,,,,,,2025-Q2,,
-SO1-1.3,2025-Q4,TSV,sex,Female,34.3,,,,,,,2025-Q4,,
-SO1-1.3,2026-Q1,TSV,sex,Female,35.3,,,,,,,2026-Q1,,
-SO1-1.3,2026-Q2,TSV,sex,Female,36.0,,,,,,,2026-Q2,,
-SO1-1.3,2026-Q3,TSV,sex,Female,36.0,,,,,,,2026-Q2,,
-SO1-1.3,2025-Q2,TSV,youth,Youth,10.6,,,,,,,2025-Q2,,
-SO1-1.3,2025-Q3,TSV,youth,Youth,10.6,,,,,,,2025-Q2,,
-SO1-1.3,2025-Q4,TSV,youth,Youth,12.5,,,,,,,2025-Q4,,
-SO1-1.3,2026-Q1,TSV,youth,Youth,13.9,,,,,,,2026-Q1,,
-SO1-1.3,2026-Q2,TSV,youth,Youth,15.6,,,,,,,2026-Q2,,
-SO1-1.3,2026-Q3,TSV,youth,Youth,15.6,,,,,,,2026-Q2,,
-SO1-1.4,2025-Q1,ALL,total,All,1249000.0,0,1219178.0822,,30000000,0.0416,1.0245,2025-Q1,on_track,On track
-SO1-1.4,2025-Q2,ALL,total,All,2520000.0,0,2465753.4247,,30000000,0.084,1.022,2025-Q2,on_track,On track
-SO1-1.4,2025-Q3,ALL,total,All,3534000.0,0,3726027.3973,,30000000,0.1178,0.9485,2025-Q3,on_track,On track
-SO1-1.4,2025-Q4,ALL,total,All,5067000.0,0,4986301.3699,,30000000,0.1689,1.0162,2025-Q4,on_track,On track
-SO1-1.4,2026-Q1,ALL,total,All,6245000.0,0,6219178.0822,,30000000,0.2082,1.0042,2026-Q1,on_track,On track
-SO1-1.4,2026-Q2,ALL,total,All,7237000.0,0,7465753.4247,,30000000,0.2412,0.9694,2026-Q2,on_track,On track
-SO1-1.4,2026-Q3,ALL,total,All,8687000.0,0,8726027.3973,,30000000,0.2896,0.9955,2026-Q3,on_track,On track
-SO2-1,2025-Q4,ALL,total,All,25.75,,,,,,,2025-Q4,,
-SO2-1,2026-Q1,ALL,total,All,25.75,,,,,,,2025-Q4,,
-SO2-1,2026-Q2,ALL,total,All,25.75,,,,,,,2025-Q4,,
-SO2-1,2026-Q3,ALL,total,All,25.75,,,,,,,2025-Q4,,
-SO2-1,2025-Q4,MAU,total,All,28.2,29.7,28.0878,,20,0.1546,0.9304,2025-Q4,on_track,On track
-SO2-1,2026-Q1,MAU,total,All,28.2,29.7,28.0878,,20,0.1546,0.9304,2025-Q4,on_track,On track
-SO2-1,2026-Q2,MAU,total,All,28.2,29.7,28.0878,,20,0.1546,0.9304,2025-Q4,on_track,On track
-SO2-1,2026-Q3,MAU,total,All,28.2,29.7,28.0878,,20,0.1546,0.9304,2025-Q4,on_track,On track
-SO2-1,2025-Q4,TSV,total,All,23.3,24.9,23.0883,,14,0.1468,0.8832,2025-Q4,watch,Watch
-SO2-1,2026-Q1,TSV,total,All,23.3,24.9,23.0883,,14,0.1468,0.8832,2025-Q4,watch,Watch
-SO2-1,2026-Q2,TSV,total,All,23.3,24.9,23.0883,,14,0.1468,0.8832,2025-Q4,watch,Watch
-SO2-1,2026-Q3,TSV,total,All,23.3,24.9,23.0883,,14,0.1468,0.8832,2025-Q4,watch,Watch
-SO2-2,2025-Q1,ALL,total,All,204.0,,,,,,,2025-Q1,,
-SO2-2,2025-Q2,ALL,total,All,392.0,,,,,,,2025-Q2,,
-SO2-2,2025-Q3,ALL,total,All,556.0,,,,,,,2025-Q3,,
-SO2-2,2025-Q4,ALL,total,All,560.0,,,,,,,2025-Q4,,
-SO2-2,2026-Q1,ALL,total,All,685.0,,,,,,,2026-Q1,,
-SO2-2,2026-Q2,ALL,total,All,658.0,,,,,,,2026-Q2,,
-SO2-2,2026-Q3,ALL,total,All,494.0,,,,,,,2026-Q3,,
-SO2-2,2025-Q1,MAU,total,All,201.0,763,,,300,,,2025-Q1,partial,12 months incomplete
-SO2-2,2025-Q2,MAU,total,All,387.0,763,,,300,,,2025-Q2,partial,12 months incomplete
-SO2-2,2025-Q3,MAU,total,All,551.0,763,,,300,,,2025-Q3,partial,12 months incomplete
-SO2-2,2025-Q4,MAU,total,All,551.0,763,,,300,,,2025-Q4,partial,12 months incomplete
-SO2-2,2026-Q1,MAU,total,All,678.0,763,,,300,,,2026-Q1,partial,12 months incomplete
-SO2-2,2026-Q2,MAU,total,All,651.0,763,,,300,,,2026-Q2,partial,12 months incomplete
-SO2-2,2026-Q3,MAU,total,All,487.0,763,,,300,,,2026-Q3,partial,12 months incomplete
-SO2-2,2025-Q1,TSV,total,All,3.0,10,,,2,,,2025-Q1,partial,12 months incomplete
-SO2-2,2025-Q2,TSV,total,All,5.0,10,,,2,,,2025-Q2,partial,12 months incomplete
-SO2-2,2025-Q3,TSV,total,All,5.0,10,,,2,,,2025-Q3,partial,12 months incomplete
-SO2-2,2025-Q4,TSV,total,All,9.0,10,,,2,,,2025-Q4,partial,12 months incomplete
-SO2-2,2026-Q1,TSV,total,All,7.0,10,,,2,,,2026-Q1,partial,12 months incomplete
-SO2-2,2026-Q2,TSV,total,All,7.0,10,,,2,,,2026-Q2,partial,12 months incomplete
-SO2-2,2026-Q3,TSV,total,All,7.0,10,,,2,,,2026-Q3,partial,12 months incomplete
-SO2-3,2025-Q4,ALL,total,All,59.5,,,,70,,,2025-Q4,baseline_tbd,Baseline TBD
-SO2-3,2026-Q1,ALL,total,All,59.5,,,,70,,,2025-Q4,baseline_tbd,Baseline TBD
-SO2-3,2026-Q2,ALL,total,All,59.5,,,,70,,,2025-Q4,baseline_tbd,Baseline TBD
-SO2-3,2026-Q3,ALL,total,All,59.5,,,,70,,,2025-Q4,baseline_tbd,Baseline TBD
-SO2-3,2025-Q4,MAU,total,All,58.0,,,,,,,2025-Q4,,
-SO2-3,2026-Q1,MAU,total,All,58.0,,,,,,,2025-Q4,,
-SO2-3,2026-Q2,MAU,total,All,58.0,,,,,,,2025-Q4,,
-SO2-3,2026-Q3,MAU,total,All,58.0,,,,,,,2025-Q4,,
-SO2-3,2025-Q4,TSV,total,All,61.0,,,,,,,2025-Q4,,
-SO2-3,2026-Q1,TSV,total,All,61.0,,,,,,,2025-Q4,,
-SO2-3,2026-Q2,TSV,total,All,61.0,,,,,,,2025-Q4,,
-SO2-3,2026-Q3,TSV,total,All,61.0,,,,,,,2025-Q4,,
-SO2-4,2025-Q4,ALL,total,All,-2.5,0,-4.1553,,-25,0.1,0.6016,2025-Q4,watch,Watch
-SO2-4,2026-Q1,ALL,total,All,-2.5,0,-4.1553,,-25,0.1,0.6016,2025-Q4,watch,Watch
-SO2-4,2026-Q2,ALL,total,All,-2.5,0,-4.1553,,-25,0.1,0.6016,2025-Q4,watch,Watch
-SO2-4,2026-Q3,ALL,total,All,-2.5,0,-4.1553,,-25,0.1,0.6016,2025-Q4,watch,Watch
-SO2-4,2025-Q4,MAU,total,All,-2.5,,,,,,,2025-Q4,,
-SO2-4,2026-Q1,MAU,total,All,-2.5,,,,,,,2025-Q4,,
-SO2-4,2026-Q2,MAU,total,All,-2.5,,,,,,,2025-Q4,,
-SO2-4,2026-Q3,MAU,total,All,-2.5,,,,,,,2025-Q4,,
-SO2-4,2025-Q4,TSV,total,All,-2.5,,,,,,,2025-Q4,,
-SO2-4,2026-Q1,TSV,total,All,-2.5,,,,,,,2025-Q4,,
-SO2-4,2026-Q2,TSV,total,All,-2.5,,,,,,,2025-Q4,,
-SO2-4,2026-Q3,TSV,total,All,-2.5,,,,,,,2025-Q4,,
-SO3-1,2025-Q4,ALL,total,All,45.45,,,,,,,2025-Q4,,
-SO3-1,2026-Q1,ALL,total,All,45.45,,,,,,,2025-Q4,,
-SO3-1,2026-Q2,ALL,total,All,45.45,,,,,,,2025-Q4,,
-SO3-1,2026-Q3,ALL,total,All,45.45,,,,,,,2025-Q4,,
-SO3-1,2025-Q4,MAU,total,All,49.2,,,,,,,2025-Q4,baseline_tbd,Baseline TBD
-SO3-1,2026-Q1,MAU,total,All,49.2,,,,,,,2025-Q4,baseline_tbd,Baseline TBD
-SO3-1,2026-Q2,MAU,total,All,49.2,,,,,,,2025-Q4,baseline_tbd,Baseline TBD
-SO3-1,2026-Q3,MAU,total,All,49.2,,,,,,,2025-Q4,baseline_tbd,Baseline TBD
-SO3-1,2025-Q4,TSV,total,All,41.7,,,,,,,2025-Q4,baseline_tbd,Baseline TBD
-SO3-1,2026-Q1,TSV,total,All,41.7,,,,,,,2025-Q4,baseline_tbd,Baseline TBD
-SO3-1,2026-Q2,TSV,total,All,41.7,,,,,,,2025-Q4,baseline_tbd,Baseline TBD
-SO3-1,2026-Q3,TSV,total,All,41.7,,,,,,,2025-Q4,baseline_tbd,Baseline TBD
-SO3-2,2025-Q1,ALL,total,All,4.0,0,8.1353,100,300,0.0133,0.4917,2025-Q1,off_track,Off track
-SO3-2,2025-Q2,ALL,total,All,19.0,0,16.4534,100,300,0.0633,1.1548,2025-Q2,on_track,On track
-SO3-2,2025-Q3,ALL,total,All,25.0,0,24.8629,100,300,0.0833,1.0055,2025-Q3,on_track,On track
-SO3-2,2025-Q4,ALL,total,All,37.0,0,33.2724,100,300,0.1233,1.112,2025-Q4,on_track,On track
-SO3-2,2026-Q1,ALL,total,All,49.0,0,41.4991,100,300,0.1633,1.1807,2026-Q1,on_track,On track
-SO3-2,2026-Q2,ALL,total,All,60.0,0,49.8172,100,300,0.2,1.2044,2026-Q2,on_track,On track
-SO3-2,2026-Q3,ALL,total,All,60.0,0,58.2267,100,300,0.2,1.0305,2026-Q3,on_track,On track
-SO3-2,2025-Q1,ALL,sex,Female,2.0,0,,100,300,,,2025-Q1,,
-SO3-2,2025-Q2,ALL,sex,Female,10.0,0,,100,300,,,2025-Q2,,
-SO3-2,2025-Q3,ALL,sex,Female,14.0,0,,100,300,,,2025-Q3,,
-SO3-2,2025-Q4,ALL,sex,Female,21.0,0,,100,300,,,2025-Q4,,
-SO3-2,2026-Q1,ALL,sex,Female,28.0,0,,100,300,,,2026-Q1,,
-SO3-2,2026-Q2,ALL,sex,Female,34.0,0,,100,300,,,2026-Q2,,
-SO3-2,2026-Q3,ALL,sex,Female,34.0,0,,100,300,,,2026-Q3,,
-SO3-2,2025-Q1,ALL,sex,Male,2.0,0,,100,300,,,2025-Q1,,
-SO3-2,2025-Q2,ALL,sex,Male,9.0,0,,100,300,,,2025-Q2,,
-SO3-2,2025-Q3,ALL,sex,Male,11.0,0,,100,300,,,2025-Q3,,
-SO3-2,2025-Q4,ALL,sex,Male,16.0,0,,100,300,,,2025-Q4,,
-SO3-2,2026-Q1,ALL,sex,Male,21.0,0,,100,300,,,2026-Q1,,
-SO3-2,2026-Q2,ALL,sex,Male,26.0,0,,100,300,,,2026-Q2,,
-SO3-2,2026-Q3,ALL,sex,Male,26.0,0,,100,300,,,2026-Q3,,
-SO3-2,2025-Q1,ALL,youth,Youth,2.0,0,,100,300,,,2025-Q1,,
-SO3-2,2025-Q2,ALL,youth,Youth,9.0,0,,100,300,,,2025-Q2,,
-SO3-2,2025-Q3,ALL,youth,Youth,11.0,0,,100,300,,,2025-Q3,,
-SO3-2,2025-Q4,ALL,youth,Youth,16.0,0,,100,300,,,2025-Q4,,
-SO3-2,2026-Q1,ALL,youth,Youth,21.0,0,,100,300,,,2026-Q1,,
-SO3-2,2026-Q2,ALL,youth,Youth,26.0,0,,100,300,,,2026-Q2,,
-SO3-2,2026-Q3,ALL,youth,Youth,26.0,0,,100,300,,,2026-Q3,,
-SO3-2,2025-Q1,MAU,total,All,2.0,,,,,,,2025-Q1,,
-SO3-2,2025-Q2,MAU,total,All,9.0,,,,,,,2025-Q2,,
-SO3-2,2025-Q3,MAU,total,All,12.0,,,,,,,2025-Q3,,
-SO3-2,2025-Q4,MAU,total,All,17.0,,,,,,,2025-Q4,,
-SO3-2,2026-Q1,MAU,total,All,22.0,,,,,,,2026-Q1,,
-SO3-2,2026-Q2,MAU,total,All,27.0,,,,,,,2026-Q2,,
-SO3-2,2026-Q3,MAU,total,All,27.0,,,,,,,2026-Q3,,
-SO3-2,2025-Q1,MAU,sex,Female,1.0,,,,,,,2025-Q1,,
-SO3-2,2025-Q2,MAU,sex,Female,5.0,,,,,,,2025-Q2,,
-SO3-2,2025-Q3,MAU,sex,Female,7.0,,,,,,,2025-Q3,,
-SO3-2,2025-Q4,MAU,sex,Female,10.0,,,,,,,2025-Q4,,
-SO3-2,2026-Q1,MAU,sex,Female,13.0,,,,,,,2026-Q1,,
-SO3-2,2026-Q2,MAU,sex,Female,16.0,,,,,,,2026-Q2,,
-SO3-2,2026-Q3,MAU,sex,Female,16.0,,,,,,,2026-Q3,,
-SO3-2,2025-Q1,MAU,sex,Male,1.0,,,,,,,2025-Q1,,
-SO3-2,2025-Q2,MAU,sex,Male,4.0,,,,,,,2025-Q2,,
-SO3-2,2025-Q3,MAU,sex,Male,5.0,,,,,,,2025-Q3,,
-SO3-2,2025-Q4,MAU,sex,Male,7.0,,,,,,,2025-Q4,,
-SO3-2,2026-Q1,MAU,sex,Male,9.0,,,,,,,2026-Q1,,
-SO3-2,2026-Q2,MAU,sex,Male,11.0,,,,,,,2026-Q2,,
-SO3-2,2026-Q3,MAU,sex,Male,11.0,,,,,,,2026-Q3,,
-SO3-2,2025-Q1,MAU,youth,Youth,1.0,,,,,,,2025-Q1,,
-SO3-2,2025-Q2,MAU,youth,Youth,4.0,,,,,,,2025-Q2,,
-SO3-2,2025-Q3,MAU,youth,Youth,5.0,,,,,,,2025-Q3,,
-SO3-2,2025-Q4,MAU,youth,Youth,7.0,,,,,,,2025-Q4,,
-SO3-2,2026-Q1,MAU,youth,Youth,9.0,,,,,,,2026-Q1,,
-SO3-2,2026-Q2,MAU,youth,Youth,11.0,,,,,,,2026-Q2,,
-SO3-2,2026-Q3,MAU,youth,Youth,11.0,,,,,,,2026-Q3,,
-SO3-2,2025-Q1,TSV,total,All,2.0,,,,,,,2025-Q1,,
-SO3-2,2025-Q2,TSV,total,All,10.0,,,,,,,2025-Q2,,
-SO3-2,2025-Q3,TSV,total,All,13.0,,,,,,,2025-Q3,,
-SO3-2,2025-Q4,TSV,total,All,20.0,,,,,,,2025-Q4,,
-SO3-2,2026-Q1,TSV,total,All,27.0,,,,,,,2026-Q1,,
-SO3-2,2026-Q2,TSV,total,All,33.0,,,,,,,2026-Q2,,
-SO3-2,2026-Q3,TSV,total,All,33.0,,,,,,,2026-Q3,,
-SO3-2,2025-Q1,TSV,sex,Female,1.0,,,,,,,2025-Q1,,
-SO3-2,2025-Q2,TSV,sex,Female,5.0,,,,,,,2025-Q2,,
-SO3-2,2025-Q3,TSV,sex,Female,7.0,,,,,,,2025-Q3,,
-SO3-2,2025-Q4,TSV,sex,Female,11.0,,,,,,,2025-Q4,,
-SO3-2,2026-Q1,TSV,sex,Female,15.0,,,,,,,2026-Q1,,
-SO3-2,2026-Q2,TSV,sex,Female,18.0,,,,,,,2026-Q2,,
-SO3-2,2026-Q3,TSV,sex,Female,18.0,,,,,,,2026-Q3,,
-SO3-2,2025-Q1,TSV,sex,Male,1.0,,,,,,,2025-Q1,,
-SO3-2,2025-Q2,TSV,sex,Male,5.0,,,,,,,2025-Q2,,
-SO3-2,2025-Q3,TSV,sex,Male,6.0,,,,,,,2025-Q3,,
-SO3-2,2025-Q4,TSV,sex,Male,9.0,,,,,,,2025-Q4,,
-SO3-2,2026-Q1,TSV,sex,Male,12.0,,,,,,,2026-Q1,,
-SO3-2,2026-Q2,TSV,sex,Male,15.0,,,,,,,2026-Q2,,
-SO3-2,2026-Q3,TSV,sex,Male,15.0,,,,,,,2026-Q3,,
-SO3-2,2025-Q1,TSV,youth,Youth,1.0,,,,,,,2025-Q1,,
-SO3-2,2025-Q2,TSV,youth,Youth,5.0,,,,,,,2025-Q2,,
-SO3-2,2025-Q3,TSV,youth,Youth,6.0,,,,,,,2025-Q3,,
-SO3-2,2025-Q4,TSV,youth,Youth,9.0,,,,,,,2025-Q4,,
-SO3-2,2026-Q1,TSV,youth,Youth,12.0,,,,,,,2026-Q1,,
-SO3-2,2026-Q2,TSV,youth,Youth,15.0,,,,,,,2026-Q2,,
-SO3-2,2026-Q3,TSV,youth,Youth,15.0,,,,,,,2026-Q3,,
-SO3-3,2025-Q1,ALL,total,All,151000.0,0,406392.6941,,10000000,0.0151,0.3716,2025-Q1,off_track,Off track
-SO3-3,2025-Q2,ALL,total,All,757000.0,0,821917.8082,,10000000,0.0757,0.921,2025-Q2,on_track,On track
-SO3-3,2025-Q3,ALL,total,All,1240000.0,0,1242009.1324,,10000000,0.124,0.9984,2025-Q3,on_track,On track
-SO3-3,2025-Q4,ALL,total,All,1569000.0,0,1662100.4566,,10000000,0.1569,0.944,2025-Q4,on_track,On track
-SO3-3,2026-Q1,ALL,total,All,2054000.0,0,2073059.3607,,10000000,0.2054,0.9908,2026-Q1,on_track,On track
-SO3-3,2026-Q2,ALL,total,All,2378000.0,0,2488584.4749,,10000000,0.2378,0.9556,2026-Q2,on_track,On track
-SO3-3,2026-Q3,ALL,total,All,2472000.0,0,2908675.7991,,10000000,0.2472,0.8499,2026-Q3,watch,Watch
-SO3-3,2025-Q1,MAU,total,All,73000.0,,,,,,,2025-Q1,,
-SO3-3,2025-Q2,MAU,total,All,365000.0,,,,,,,2025-Q2,,
-SO3-3,2025-Q3,MAU,total,All,598000.0,,,,,,,2025-Q3,,
-SO3-3,2025-Q4,MAU,total,All,757000.0,,,,,,,2025-Q4,,
-SO3-3,2026-Q1,MAU,total,All,991000.0,,,,,,,2026-Q1,,
-SO3-3,2026-Q2,MAU,total,All,1147000.0,,,,,,,2026-Q2,,
-SO3-3,2026-Q3,MAU,total,All,1192000.0,,,,,,,2026-Q3,,
-SO3-3,2025-Q1,TSV,total,All,78000.0,,,,,,,2025-Q1,,
-SO3-3,2025-Q2,TSV,total,All,392000.0,,,,,,,2025-Q2,,
-SO3-3,2025-Q3,TSV,total,All,642000.0,,,,,,,2025-Q3,,
-SO3-3,2025-Q4,TSV,total,All,812000.0,,,,,,,2025-Q4,,
-SO3-3,2026-Q1,TSV,total,All,1063000.0,,,,,,,2026-Q1,,
-SO3-3,2026-Q2,TSV,total,All,1231000.0,,,,,,,2026-Q2,,
-SO3-3,2026-Q3,TSV,total,All,1280000.0,,,,,,,2026-Q3,,
-O1.1-1,2025-Q1,ALL,total,All,1.0,0,1.0576,13,13,0.0769,0.9455,2025-Q1,on_track,On track
-O1.1-1,2025-Q2,ALL,total,All,2.0,0,2.1389,13,13,0.1538,0.935,2025-Q2,on_track,On track
-O1.1-1,2025-Q3,ALL,total,All,2.0,0,3.2322,13,13,0.1538,0.6188,2025-Q3,watch,Watch
-O1.1-1,2025-Q4,ALL,total,All,4.0,0,4.3254,13,13,0.3077,0.9248,2025-Q4,on_track,On track
-O1.1-1,2026-Q1,ALL,total,All,5.0,0,5.3949,13,13,0.3846,0.9268,2026-Q1,on_track,On track
-O1.1-1,2026-Q2,ALL,total,All,6.0,0,6.4762,13,13,0.4615,0.9265,2026-Q2,on_track,On track
-O1.1-1,2026-Q3,ALL,total,All,6.0,0,7.5695,13,13,0.4615,0.7927,2026-Q3,watch,Watch
-O1.1-1,2025-Q1,MAU,total,All,1.0,,,,,,,2025-Q1,,
-O1.1-1,2025-Q2,MAU,total,All,1.0,,,,,,,2025-Q2,,
-O1.1-1,2025-Q3,MAU,total,All,1.0,,,,,,,2025-Q3,,
-O1.1-1,2025-Q4,MAU,total,All,2.0,,,,,,,2025-Q4,,
-O1.1-1,2026-Q1,MAU,total,All,3.0,,,,,,,2026-Q1,,
-O1.1-1,2026-Q2,MAU,total,All,3.0,,,,,,,2026-Q2,,
-O1.1-1,2026-Q3,MAU,total,All,3.0,,,,,,,2026-Q3,,
-O1.1-1,2025-Q1,TSV,total,All,0.0,,,,,,,2025-Q1,,
-O1.1-1,2025-Q2,TSV,total,All,1.0,,,,,,,2025-Q2,,
-O1.1-1,2025-Q3,TSV,total,All,1.0,,,,,,,2025-Q3,,
-O1.1-1,2025-Q4,TSV,total,All,2.0,,,,,,,2025-Q4,,
-O1.1-1,2026-Q1,TSV,total,All,2.0,,,,,,,2026-Q1,,
-O1.1-1,2026-Q2,TSV,total,All,3.0,,,,,,,2026-Q2,,
-O1.1-1,2026-Q3,TSV,total,All,3.0,,,,,,,2026-Q3,,
-O1.1-2,2025-Q1,ALL,total,All,12.0,0,12.2029,150,300,0.04,0.9834,2025-Q1,on_track,On track
-O1.1-2,2025-Q2,ALL,total,All,24.0,0,24.6801,150,300,0.08,0.9724,2025-Q2,on_track,On track
-O1.1-2,2025-Q3,ALL,total,All,24.0,0,37.2943,150,300,0.08,0.6435,2025-Q3,watch,Watch
-O1.1-2,2025-Q4,ALL,total,All,49.0,0,49.9086,150,300,0.1633,0.9818,2025-Q4,on_track,On track
-O1.1-2,2026-Q1,ALL,total,All,56.0,0,62.2486,150,300,0.1867,0.8996,2026-Q1,watch,Watch
-O1.1-2,2026-Q2,ALL,total,All,74.0,0,74.7258,150,300,0.2467,0.9903,2026-Q2,on_track,On track
-O1.1-2,2026-Q3,ALL,total,All,74.0,0,87.34,150,300,0.2467,0.8473,2026-Q3,watch,Watch
-O1.1-2,2025-Q1,ALL,sex,Female,6.0,0,,150,300,,,2025-Q1,,
-O1.1-2,2025-Q2,ALL,sex,Female,11.0,0,,150,300,,,2025-Q2,,
-O1.1-2,2025-Q3,ALL,sex,Female,11.0,0,,150,300,,,2025-Q3,,
-O1.1-2,2025-Q4,ALL,sex,Female,23.0,0,,150,300,,,2025-Q4,,
-O1.1-2,2026-Q1,ALL,sex,Female,26.0,0,,150,300,,,2026-Q1,,
-O1.1-2,2026-Q2,ALL,sex,Female,34.0,0,,150,300,,,2026-Q2,,
-O1.1-2,2026-Q3,ALL,sex,Female,34.0,0,,150,300,,,2026-Q3,,
-O1.1-2,2025-Q1,ALL,sex,Male,6.0,0,,150,300,,,2025-Q1,,
-O1.1-2,2025-Q2,ALL,sex,Male,13.0,0,,150,300,,,2025-Q2,,
-O1.1-2,2025-Q3,ALL,sex,Male,13.0,0,,150,300,,,2025-Q3,,
-O1.1-2,2025-Q4,ALL,sex,Male,26.0,0,,150,300,,,2025-Q4,,
-O1.1-2,2026-Q1,ALL,sex,Male,30.0,0,,150,300,,,2026-Q1,,
-O1.1-2,2026-Q2,ALL,sex,Male,40.0,0,,150,300,,,2026-Q2,,
-O1.1-2,2026-Q3,ALL,sex,Male,40.0,0,,150,300,,,2026-Q3,,
-O1.1-2,2025-Q1,ALL,youth,Youth,6.0,0,,150,300,,,2025-Q1,,
-O1.1-2,2025-Q2,ALL,youth,Youth,12.0,0,,150,300,,,2025-Q2,,
-O1.1-2,2025-Q3,ALL,youth,Youth,12.0,0,,150,300,,,2025-Q3,,
-O1.1-2,2025-Q4,ALL,youth,Youth,24.0,0,,150,300,,,2025-Q4,,
-O1.1-2,2026-Q1,ALL,youth,Youth,27.0,0,,150,300,,,2026-Q1,,
-O1.1-2,2026-Q2,ALL,youth,Youth,36.0,0,,150,300,,,2026-Q2,,
-O1.1-2,2026-Q3,ALL,youth,Youth,36.0,0,,150,300,,,2026-Q3,,
-O1.1-2,2025-Q1,MAU,total,All,6.0,,,,,,,2025-Q1,,
-O1.1-2,2025-Q2,MAU,total,All,12.0,,,,,,,2025-Q2,,
-O1.1-2,2025-Q3,MAU,total,All,12.0,,,,,,,2025-Q3,,
-O1.1-2,2025-Q4,MAU,total,All,25.0,,,,,,,2025-Q4,,
-O1.1-2,2026-Q1,MAU,total,All,29.0,,,,,,,2026-Q1,,
-O1.1-2,2026-Q2,MAU,total,All,38.0,,,,,,,2026-Q2,,
-O1.1-2,2026-Q3,MAU,total,All,38.0,,,,,,,2026-Q3,,
-O1.1-2,2025-Q1,MAU,sex,Female,3.0,,,,,,,2025-Q1,,
-O1.1-2,2025-Q2,MAU,sex,Female,5.0,,,,,,,2025-Q2,,
-O1.1-2,2025-Q3,MAU,sex,Female,5.0,,,,,,,2025-Q3,,
-O1.1-2,2025-Q4,MAU,sex,Female,11.0,,,,,,,2025-Q4,,
-O1.1-2,2026-Q1,MAU,sex,Female,13.0,,,,,,,2026-Q1,,
-O1.1-2,2026-Q2,MAU,sex,Female,17.0,,,,,,,2026-Q2,,
-O1.1-2,2026-Q3,MAU,sex,Female,17.0,,,,,,,2026-Q3,,
-O1.1-2,2025-Q1,MAU,sex,Male,3.0,,,,,,,2025-Q1,,
-O1.1-2,2025-Q2,MAU,sex,Male,7.0,,,,,,,2025-Q2,,
-O1.1-2,2025-Q3,MAU,sex,Male,7.0,,,,,,,2025-Q3,,
-O1.1-2,2025-Q4,MAU,sex,Male,14.0,,,,,,,2025-Q4,,
-O1.1-2,2026-Q1,MAU,sex,Male,16.0,,,,,,,2026-Q1,,
-O1.1-2,2026-Q2,MAU,sex,Male,21.0,,,,,,,2026-Q2,,
-O1.1-2,2026-Q3,MAU,sex,Male,21.0,,,,,,,2026-Q3,,
-O1.1-2,2025-Q1,MAU,youth,Youth,3.0,,,,,,,2025-Q1,,
-O1.1-2,2025-Q2,MAU,youth,Youth,6.0,,,,,,,2025-Q2,,
-O1.1-2,2025-Q3,MAU,youth,Youth,6.0,,,,,,,2025-Q3,,
-O1.1-2,2025-Q4,MAU,youth,Youth,12.0,,,,,,,2025-Q4,,
-O1.1-2,2026-Q1,MAU,youth,Youth,14.0,,,,,,,2026-Q1,,
-O1.1-2,2026-Q2,MAU,youth,Youth,19.0,,,,,,,2026-Q2,,
-O1.1-2,2026-Q3,MAU,youth,Youth,19.0,,,,,,,2026-Q3,,
-O1.1-2,2025-Q1,TSV,total,All,6.0,,,,,,,2025-Q1,,
-O1.1-2,2025-Q2,TSV,total,All,12.0,,,,,,,2025-Q2,,
-O1.1-2,2025-Q3,TSV,total,All,12.0,,,,,,,2025-Q3,,
-O1.1-2,2025-Q4,TSV,total,All,24.0,,,,,,,2025-Q4,,
-O1.1-2,2026-Q1,TSV,total,All,27.0,,,,,,,2026-Q1,,
-O1.1-2,2026-Q2,TSV,total,All,36.0,,,,,,,2026-Q2,,
-O1.1-2,2026-Q3,TSV,total,All,36.0,,,,,,,2026-Q3,,
-O1.1-2,2025-Q1,TSV,sex,Female,3.0,,,,,,,2025-Q1,,
-O1.1-2,2025-Q2,TSV,sex,Female,6.0,,,,,,,2025-Q2,,
-O1.1-2,2025-Q3,TSV,sex,Female,6.0,,,,,,,2025-Q3,,
-O1.1-2,2025-Q4,TSV,sex,Female,12.0,,,,,,,2025-Q4,,
-O1.1-2,2026-Q1,TSV,sex,Female,13.0,,,,,,,2026-Q1,,
-O1.1-2,2026-Q2,TSV,sex,Female,17.0,,,,,,,2026-Q2,,
-O1.1-2,2026-Q3,TSV,sex,Female,17.0,,,,,,,2026-Q3,,
-O1.1-2,2025-Q1,TSV,sex,Male,3.0,,,,,,,2025-Q1,,
-O1.1-2,2025-Q2,TSV,sex,Male,6.0,,,,,,,2025-Q2,,
-O1.1-2,2025-Q3,TSV,sex,Male,6.0,,,,,,,2025-Q3,,
-O1.1-2,2025-Q4,TSV,sex,Male,12.0,,,,,,,2025-Q4,,
-O1.1-2,2026-Q1,TSV,sex,Male,14.0,,,,,,,2026-Q1,,
-O1.1-2,2026-Q2,TSV,sex,Male,19.0,,,,,,,2026-Q2,,
-O1.1-2,2026-Q3,TSV,sex,Male,19.0,,,,,,,2026-Q3,,
-O1.1-2,2025-Q1,TSV,youth,Youth,3.0,,,,,,,2025-Q1,,
-O1.1-2,2025-Q2,TSV,youth,Youth,6.0,,,,,,,2025-Q2,,
-O1.1-2,2025-Q3,TSV,youth,Youth,6.0,,,,,,,2025-Q3,,
-O1.1-2,2025-Q4,TSV,youth,Youth,12.0,,,,,,,2025-Q4,,
-O1.1-2,2026-Q1,TSV,youth,Youth,13.0,,,,,,,2026-Q1,,
-O1.1-2,2026-Q2,TSV,youth,Youth,17.0,,,,,,,2026-Q2,,
-O1.1-2,2026-Q3,TSV,youth,Youth,17.0,,,,,,,2026-Q3,,
-O1.1-3,2025-Q1,ALL,total,All,182.0,0,203.1963,,5000,0.0364,0.8957,2025-Q1,watch,Watch
-O1.1-3,2025-Q2,ALL,total,All,330.0,0,410.9589,,5000,0.066,0.803,2025-Q2,watch,Watch
-O1.1-3,2025-Q3,ALL,total,All,330.0,0,621.0046,,5000,0.066,0.5314,2025-Q3,off_track,Off track
-O1.1-3,2025-Q4,ALL,total,All,722.0,0,831.0502,,5000,0.1444,0.8688,2025-Q4,watch,Watch
-O1.1-3,2026-Q1,ALL,total,All,899.0,0,1036.5297,,5000,0.1798,0.8673,2026-Q1,watch,Watch
-O1.1-3,2026-Q2,ALL,total,All,1039.0,0,1244.2922,,5000,0.2078,0.835,2026-Q2,watch,Watch
-O1.1-3,2026-Q3,ALL,total,All,1039.0,0,1454.3379,,5000,0.2078,0.7144,2026-Q3,watch,Watch
-O1.1-3,2025-Q1,ALL,sex,Female,86.0,0,,,5000,,,2025-Q1,,
-O1.1-3,2025-Q2,ALL,sex,Female,162.0,0,,,5000,,,2025-Q2,,
-O1.1-3,2025-Q3,ALL,sex,Female,162.0,0,,,5000,,,2025-Q3,,
-O1.1-3,2025-Q4,ALL,sex,Female,340.0,0,,,5000,,,2025-Q4,,
-O1.1-3,2026-Q1,ALL,sex,Female,431.0,0,,,5000,,,2026-Q1,,
-O1.1-3,2026-Q2,ALL,sex,Female,497.0,0,,,5000,,,2026-Q2,,
-O1.1-3,2026-Q3,ALL,sex,Female,497.0,0,,,5000,,,2026-Q3,,
-O1.1-3,2025-Q1,ALL,sex,Male,96.0,0,,,5000,,,2025-Q1,,
-O1.1-3,2025-Q2,ALL,sex,Male,168.0,0,,,5000,,,2025-Q2,,
-O1.1-3,2025-Q3,ALL,sex,Male,168.0,0,,,5000,,,2025-Q3,,
-O1.1-3,2025-Q4,ALL,sex,Male,382.0,0,,,5000,,,2025-Q4,,
-O1.1-3,2026-Q1,ALL,sex,Male,468.0,0,,,5000,,,2026-Q1,,
-O1.1-3,2026-Q2,ALL,sex,Male,542.0,0,,,5000,,,2026-Q2,,
-O1.1-3,2026-Q3,ALL,sex,Male,542.0,0,,,5000,,,2026-Q3,,
-O1.1-3,2025-Q1,ALL,youth,Youth,92.0,0,,,5000,,,2025-Q1,,
-O1.1-3,2025-Q2,ALL,youth,Youth,165.0,0,,,5000,,,2025-Q2,,
-O1.1-3,2025-Q3,ALL,youth,Youth,165.0,0,,,5000,,,2025-Q3,,
-O1.1-3,2025-Q4,ALL,youth,Youth,343.0,0,,,5000,,,2025-Q4,,
-O1.1-3,2026-Q1,ALL,youth,Youth,436.0,0,,,5000,,,2026-Q1,,
-O1.1-3,2026-Q2,ALL,youth,Youth,504.0,0,,,5000,,,2026-Q2,,
-O1.1-3,2026-Q3,ALL,youth,Youth,504.0,0,,,5000,,,2026-Q3,,
-O1.1-3,2025-Q1,MAU,total,All,83.0,,,,,,,2025-Q1,,
-O1.1-3,2025-Q2,MAU,total,All,151.0,,,,,,,2025-Q2,,
-O1.1-3,2025-Q3,MAU,total,All,151.0,,,,,,,2025-Q3,,
-O1.1-3,2025-Q4,MAU,total,All,330.0,,,,,,,2025-Q4,,
-O1.1-3,2026-Q1,MAU,total,All,411.0,,,,,,,2026-Q1,,
-O1.1-3,2026-Q2,MAU,total,All,475.0,,,,,,,2026-Q2,,
-O1.1-3,2026-Q3,MAU,total,All,475.0,,,,,,,2026-Q3,,
-O1.1-3,2025-Q1,MAU,sex,Female,42.0,,,,,,,2025-Q1,,
-O1.1-3,2025-Q2,MAU,sex,Female,77.0,,,,,,,2025-Q2,,
-O1.1-3,2025-Q3,MAU,sex,Female,77.0,,,,,,,2025-Q3,,
-O1.1-3,2025-Q4,MAU,sex,Female,161.0,,,,,,,2025-Q4,,
-O1.1-3,2026-Q1,MAU,sex,Female,203.0,,,,,,,2026-Q1,,
-O1.1-3,2026-Q2,MAU,sex,Female,232.0,,,,,,,2026-Q2,,
-O1.1-3,2026-Q3,MAU,sex,Female,232.0,,,,,,,2026-Q3,,
-O1.1-3,2025-Q1,MAU,sex,Male,41.0,,,,,,,2025-Q1,,
-O1.1-3,2025-Q2,MAU,sex,Male,74.0,,,,,,,2025-Q2,,
-O1.1-3,2025-Q3,MAU,sex,Male,74.0,,,,,,,2025-Q3,,
-O1.1-3,2025-Q4,MAU,sex,Male,169.0,,,,,,,2025-Q4,,
-O1.1-3,2026-Q1,MAU,sex,Male,208.0,,,,,,,2026-Q1,,
-O1.1-3,2026-Q2,MAU,sex,Male,243.0,,,,,,,2026-Q2,,
-O1.1-3,2026-Q3,MAU,sex,Male,243.0,,,,,,,2026-Q3,,
-O1.1-3,2025-Q1,MAU,youth,Youth,44.0,,,,,,,2025-Q1,,
-O1.1-3,2025-Q2,MAU,youth,Youth,79.0,,,,,,,2025-Q2,,
-O1.1-3,2025-Q3,MAU,youth,Youth,79.0,,,,,,,2025-Q3,,
-O1.1-3,2025-Q4,MAU,youth,Youth,160.0,,,,,,,2025-Q4,,
-O1.1-3,2026-Q1,MAU,youth,Youth,202.0,,,,,,,2026-Q1,,
-O1.1-3,2026-Q2,MAU,youth,Youth,234.0,,,,,,,2026-Q2,,
-O1.1-3,2026-Q3,MAU,youth,Youth,234.0,,,,,,,2026-Q3,,
-O1.1-3,2025-Q1,TSV,total,All,99.0,,,,,,,2025-Q1,,
-O1.1-3,2025-Q2,TSV,total,All,179.0,,,,,,,2025-Q2,,
-O1.1-3,2025-Q3,TSV,total,All,179.0,,,,,,,2025-Q3,,
-O1.1-3,2025-Q4,TSV,total,All,392.0,,,,,,,2025-Q4,,
-O1.1-3,2026-Q1,TSV,total,All,488.0,,,,,,,2026-Q1,,
-O1.1-3,2026-Q2,TSV,total,All,564.0,,,,,,,2026-Q2,,
-O1.1-3,2026-Q3,TSV,total,All,564.0,,,,,,,2026-Q3,,
-O1.1-3,2025-Q1,TSV,sex,Female,44.0,,,,,,,2025-Q1,,
-O1.1-3,2025-Q2,TSV,sex,Female,85.0,,,,,,,2025-Q2,,
-O1.1-3,2025-Q3,TSV,sex,Female,85.0,,,,,,,2025-Q3,,
-O1.1-3,2025-Q4,TSV,sex,Female,179.0,,,,,,,2025-Q4,,
-O1.1-3,2026-Q1,TSV,sex,Female,228.0,,,,,,,2026-Q1,,
-O1.1-3,2026-Q2,TSV,sex,Female,265.0,,,,,,,2026-Q2,,
-O1.1-3,2026-Q3,TSV,sex,Female,265.0,,,,,,,2026-Q3,,
-O1.1-3,2025-Q1,TSV,sex,Male,55.0,,,,,,,2025-Q1,,
-O1.1-3,2025-Q2,TSV,sex,Male,94.0,,,,,,,2025-Q2,,
-O1.1-3,2025-Q3,TSV,sex,Male,94.0,,,,,,,2025-Q3,,
-O1.1-3,2025-Q4,TSV,sex,Male,213.0,,,,,,,2025-Q4,,
-O1.1-3,2026-Q1,TSV,sex,Male,260.0,,,,,,,2026-Q1,,
-O1.1-3,2026-Q2,TSV,sex,Male,299.0,,,,,,,2026-Q2,,
-O1.1-3,2026-Q3,TSV,sex,Male,299.0,,,,,,,2026-Q3,,
-O1.1-3,2025-Q1,TSV,youth,Youth,48.0,,,,,,,2025-Q1,,
-O1.1-3,2025-Q2,TSV,youth,Youth,86.0,,,,,,,2025-Q2,,
-O1.1-3,2025-Q3,TSV,youth,Youth,86.0,,,,,,,2025-Q3,,
-O1.1-3,2025-Q4,TSV,youth,Youth,183.0,,,,,,,2025-Q4,,
-O1.1-3,2026-Q1,TSV,youth,Youth,234.0,,,,,,,2026-Q1,,
-O1.1-3,2026-Q2,TSV,youth,Youth,270.0,,,,,,,2026-Q2,,
-O1.1-3,2026-Q3,TSV,youth,Youth,270.0,,,,,,,2026-Q3,,
-O1.2-1,2025-Q1,ALL,total,All,1.0,1,1.1627,3,3,0.0,0.0,2025-Q1,off_track,Off track
-O1.2-1,2025-Q2,ALL,total,All,1.0,1,1.3291,3,3,0.0,0.0,2025-Q2,off_track,Off track
-O1.2-1,2025-Q3,ALL,total,All,1.0,1,1.4973,3,3,0.0,0.0,2025-Q3,off_track,Off track
-O1.2-1,2025-Q4,ALL,total,All,1.0,1,1.6654,3,3,0.0,0.0,2025-Q4,off_track,Off track
-O1.2-1,2026-Q1,ALL,total,All,1.0,1,1.83,3,3,0.0,0.0,2026-Q1,off_track,Off track
-O1.2-1,2026-Q2,ALL,total,All,1.0,1,1.9963,3,3,0.0,0.0,2026-Q2,off_track,Off track
-O1.2-1,2026-Q3,ALL,total,All,1.0,1,2.1645,3,3,0.0,0.0,2026-Q3,off_track,Off track
-O1.2-2,2025-Q1,ALL,total,All,2.0,0,1.4644,18,30,0.0667,1.3658,2025-Q1,on_track,On track
-O1.2-2,2025-Q2,ALL,total,All,3.0,0,2.9616,18,30,0.1,1.013,2025-Q2,on_track,On track
-O1.2-2,2025-Q3,ALL,total,All,4.0,0,4.4753,18,30,0.1333,0.8938,2025-Q3,watch,Watch
-O1.2-2,2025-Q4,ALL,total,All,6.0,0,5.989,18,30,0.2,1.0018,2025-Q4,on_track,On track
-O1.2-2,2026-Q1,ALL,total,All,7.0,0,7.4698,18,30,0.2333,0.9371,2026-Q1,on_track,On track
-O1.2-2,2026-Q2,ALL,total,All,10.0,0,8.9671,18,30,0.3333,1.1152,2026-Q2,on_track,On track
-O1.2-2,2026-Q3,ALL,total,All,10.0,0,10.4808,18,30,0.3333,0.9541,2026-Q3,on_track,On track
-O1.2-3,2025-Q2,ALL,total,All,33.3,32,32.0822,,33,1.3,,2025-Q2,target_met,Target met
-O1.2-3,2025-Q3,ALL,total,All,34.2,32,32.1242,,33,2.2,,2025-Q3,target_met,Target met
-O1.2-3,2025-Q4,ALL,total,All,35.3,32,32.1662,,33,3.3,,2025-Q4,target_met,Target met
-O1.2-3,2026-Q1,ALL,total,All,35.5,32,32.2073,,33,3.5,,2026-Q1,target_met,Target met
-O1.2-3,2026-Q2,ALL,total,All,36.7,32,32.2489,,33,4.7,,2026-Q2,target_met,Target met
-O1.2-3,2026-Q3,ALL,total,All,37.6,32,32.2909,,33,5.6,,2026-Q3,target_met,Target met
-O1.2-3,2025-Q2,ALL,sex,Female,33.3,32,,,33,,,2025-Q2,,
-O1.2-3,2025-Q3,ALL,sex,Female,34.2,32,,,33,,,2025-Q3,,
-O1.2-3,2025-Q4,ALL,sex,Female,35.3,32,,,33,,,2025-Q4,,
-O1.2-3,2026-Q1,ALL,sex,Female,35.5,32,,,33,,,2026-Q1,,
-O1.2-3,2026-Q2,ALL,sex,Female,36.7,32,,,33,,,2026-Q2,,
-O1.2-3,2026-Q3,ALL,sex,Female,37.6,32,,,33,,,2026-Q3,,
-O1.2-3,2025-Q2,ALL,youth,Youth,12.8,32,,,33,,,2025-Q2,,
-O1.2-3,2025-Q3,ALL,youth,Youth,13.2,32,,,33,,,2025-Q3,,
-O1.2-3,2025-Q4,ALL,youth,Youth,15.4,32,,,33,,,2025-Q4,,
-O1.2-3,2026-Q1,ALL,youth,Youth,16.8,32,,,33,,,2026-Q1,,
-O1.2-3,2026-Q2,ALL,youth,Youth,18.0,32,,,33,,,2026-Q2,,
-O1.2-3,2026-Q3,ALL,youth,Youth,18.6,32,,,33,,,2026-Q3,,
-O1.3-1,2025-Q1,ALL,total,All,85.0,0,81.3528,1000,2000,0.0425,1.0448,2025-Q1,on_track,On track
-O1.3-1,2025-Q2,ALL,total,All,175.0,0,164.5338,1000,2000,0.0875,1.0636,2025-Q2,on_track,On track
-O1.3-1,2025-Q3,ALL,total,All,214.0,0,248.6289,1000,2000,0.107,0.8607,2025-Q3,watch,Watch
-O1.3-1,2025-Q4,ALL,total,All,333.0,0,332.7239,1000,2000,0.1665,1.0008,2025-Q4,on_track,On track
-O1.3-1,2026-Q1,ALL,total,All,416.0,0,414.9909,1000,2000,0.208,1.0024,2026-Q1,on_track,On track
-O1.3-1,2026-Q2,ALL,total,All,521.0,0,498.1718,1000,2000,0.2605,1.0458,2026-Q2,on_track,On track
-O1.3-1,2026-Q3,ALL,total,All,558.0,0,582.2669,1000,2000,0.279,0.9583,2026-Q3,on_track,On track
-O1.3-1,2025-Q1,ALL,sex,Female,47.0,0,,1000,2000,,,2025-Q1,,
-O1.3-1,2025-Q2,ALL,sex,Female,98.0,0,,1000,2000,,,2025-Q2,,
-O1.3-1,2025-Q3,ALL,sex,Female,118.0,0,,1000,2000,,,2025-Q3,,
-O1.3-1,2025-Q4,ALL,sex,Female,184.0,0,,1000,2000,,,2025-Q4,,
-O1.3-1,2026-Q1,ALL,sex,Female,230.0,0,,1000,2000,,,2026-Q1,,
-O1.3-1,2026-Q2,ALL,sex,Female,286.0,0,,1000,2000,,,2026-Q2,,
-O1.3-1,2026-Q3,ALL,sex,Female,306.0,0,,1000,2000,,,2026-Q3,,
-O1.3-1,2025-Q1,ALL,sex,Male,38.0,0,,1000,2000,,,2025-Q1,,
-O1.3-1,2025-Q2,ALL,sex,Male,77.0,0,,1000,2000,,,2025-Q2,,
-O1.3-1,2025-Q3,ALL,sex,Male,96.0,0,,1000,2000,,,2025-Q3,,
-O1.3-1,2025-Q4,ALL,sex,Male,149.0,0,,1000,2000,,,2025-Q4,,
-O1.3-1,2026-Q1,ALL,sex,Male,186.0,0,,1000,2000,,,2026-Q1,,
-O1.3-1,2026-Q2,ALL,sex,Male,235.0,0,,1000,2000,,,2026-Q2,,
-O1.3-1,2026-Q3,ALL,sex,Male,252.0,0,,1000,2000,,,2026-Q3,,
-O1.3-1,2025-Q1,ALL,youth,Youth,36.0,0,,1000,2000,,,2025-Q1,,
-O1.3-1,2025-Q2,ALL,youth,Youth,76.0,0,,1000,2000,,,2025-Q2,,
-O1.3-1,2025-Q3,ALL,youth,Youth,92.0,0,,1000,2000,,,2025-Q3,,
-O1.3-1,2025-Q4,ALL,youth,Youth,144.0,0,,1000,2000,,,2025-Q4,,
-O1.3-1,2026-Q1,ALL,youth,Youth,181.0,0,,1000,2000,,,2026-Q1,,
-O1.3-1,2026-Q2,ALL,youth,Youth,226.0,0,,1000,2000,,,2026-Q2,,
-O1.3-1,2026-Q3,ALL,youth,Youth,241.0,0,,1000,2000,,,2026-Q3,,
-O1.3-1,2025-Q1,MAU,total,All,42.0,,,,,,,2025-Q1,,
-O1.3-1,2025-Q2,MAU,total,All,85.0,,,,,,,2025-Q2,,
-O1.3-1,2025-Q3,MAU,total,All,104.0,,,,,,,2025-Q3,,
-O1.3-1,2025-Q4,MAU,total,All,162.0,,,,,,,2025-Q4,,
-O1.3-1,2026-Q1,MAU,total,All,203.0,,,,,,,2026-Q1,,
-O1.3-1,2026-Q2,MAU,total,All,254.0,,,,,,,2026-Q2,,
-O1.3-1,2026-Q3,MAU,total,All,272.0,,,,,,,2026-Q3,,
-O1.3-1,2025-Q1,MAU,sex,Female,23.0,,,,,,,2025-Q1,,
-O1.3-1,2025-Q2,MAU,sex,Female,47.0,,,,,,,2025-Q2,,
-O1.3-1,2025-Q3,MAU,sex,Female,57.0,,,,,,,2025-Q3,,
-O1.3-1,2025-Q4,MAU,sex,Female,91.0,,,,,,,2025-Q4,,
-O1.3-1,2026-Q1,MAU,sex,Female,114.0,,,,,,,2026-Q1,,
-O1.3-1,2026-Q2,MAU,sex,Female,142.0,,,,,,,2026-Q2,,
-O1.3-1,2026-Q3,MAU,sex,Female,152.0,,,,,,,2026-Q3,,
-O1.3-1,2025-Q1,MAU,sex,Male,19.0,,,,,,,2025-Q1,,
-O1.3-1,2025-Q2,MAU,sex,Male,38.0,,,,,,,2025-Q2,,
-O1.3-1,2025-Q3,MAU,sex,Male,47.0,,,,,,,2025-Q3,,
-O1.3-1,2025-Q4,MAU,sex,Male,71.0,,,,,,,2025-Q4,,
-O1.3-1,2026-Q1,MAU,sex,Male,89.0,,,,,,,2026-Q1,,
-O1.3-1,2026-Q2,MAU,sex,Male,112.0,,,,,,,2026-Q2,,
-O1.3-1,2026-Q3,MAU,sex,Male,120.0,,,,,,,2026-Q3,,
-O1.3-1,2025-Q1,MAU,youth,Youth,17.0,,,,,,,2025-Q1,,
-O1.3-1,2025-Q2,MAU,youth,Youth,36.0,,,,,,,2025-Q2,,
-O1.3-1,2025-Q3,MAU,youth,Youth,44.0,,,,,,,2025-Q3,,
-O1.3-1,2025-Q4,MAU,youth,Youth,69.0,,,,,,,2025-Q4,,
-O1.3-1,2026-Q1,MAU,youth,Youth,87.0,,,,,,,2026-Q1,,
-O1.3-1,2026-Q2,MAU,youth,Youth,110.0,,,,,,,2026-Q2,,
-O1.3-1,2026-Q3,MAU,youth,Youth,118.0,,,,,,,2026-Q3,,
-O1.3-1,2025-Q1,TSV,total,All,43.0,,,,,,,2025-Q1,,
-O1.3-1,2025-Q2,TSV,total,All,90.0,,,,,,,2025-Q2,,
-O1.3-1,2025-Q3,TSV,total,All,110.0,,,,,,,2025-Q3,,
-O1.3-1,2025-Q4,TSV,total,All,171.0,,,,,,,2025-Q4,,
-O1.3-1,2026-Q1,TSV,total,All,213.0,,,,,,,2026-Q1,,
-O1.3-1,2026-Q2,TSV,total,All,267.0,,,,,,,2026-Q2,,
-O1.3-1,2026-Q3,TSV,total,All,286.0,,,,,,,2026-Q3,,
-O1.3-1,2025-Q1,TSV,sex,Female,24.0,,,,,,,2025-Q1,,
-O1.3-1,2025-Q2,TSV,sex,Female,51.0,,,,,,,2025-Q2,,
-O1.3-1,2025-Q3,TSV,sex,Female,61.0,,,,,,,2025-Q3,,
-O1.3-1,2025-Q4,TSV,sex,Female,93.0,,,,,,,2025-Q4,,
-O1.3-1,2026-Q1,TSV,sex,Female,116.0,,,,,,,2026-Q1,,
-O1.3-1,2026-Q2,TSV,sex,Female,144.0,,,,,,,2026-Q2,,
-O1.3-1,2026-Q3,TSV,sex,Female,154.0,,,,,,,2026-Q3,,
-O1.3-1,2025-Q1,TSV,sex,Male,19.0,,,,,,,2025-Q1,,
-O1.3-1,2025-Q2,TSV,sex,Male,39.0,,,,,,,2025-Q2,,
-O1.3-1,2025-Q3,TSV,sex,Male,49.0,,,,,,,2025-Q3,,
-O1.3-1,2025-Q4,TSV,sex,Male,78.0,,,,,,,2025-Q4,,
-O1.3-1,2026-Q1,TSV,sex,Male,97.0,,,,,,,2026-Q1,,
-O1.3-1,2026-Q2,TSV,sex,Male,123.0,,,,,,,2026-Q2,,
-O1.3-1,2026-Q3,TSV,sex,Male,132.0,,,,,,,2026-Q3,,
-O1.3-1,2025-Q1,TSV,youth,Youth,19.0,,,,,,,2025-Q1,,
-O1.3-1,2025-Q2,TSV,youth,Youth,40.0,,,,,,,2025-Q2,,
-O1.3-1,2025-Q3,TSV,youth,Youth,48.0,,,,,,,2025-Q3,,
-O1.3-1,2025-Q4,TSV,youth,Youth,75.0,,,,,,,2025-Q4,,
-O1.3-1,2026-Q1,TSV,youth,Youth,94.0,,,,,,,2026-Q1,,
-O1.3-1,2026-Q2,TSV,youth,Youth,116.0,,,,,,,2026-Q2,,
-O1.3-1,2026-Q3,TSV,youth,Youth,123.0,,,,,,,2026-Q3,,
-O1.3-2,2025-Q1,ALL,total,All,0.0,0,0.1627,2,3,0.0,0.0,2025-Q1,off_track,Off track
-O1.3-2,2025-Q2,ALL,total,All,0.0,0,0.3291,2,3,0.0,0.0,2025-Q2,off_track,Off track
-O1.3-2,2025-Q3,ALL,total,All,0.0,0,0.4973,2,3,0.0,0.0,2025-Q3,off_track,Off track
-O1.3-2,2025-Q4,ALL,total,All,0.0,0,0.6654,2,3,0.0,0.0,2025-Q4,off_track,Off track
-O1.3-2,2026-Q1,ALL,total,All,0.0,0,0.83,2,3,0.0,0.0,2026-Q1,off_track,Off track
-O1.3-2,2026-Q2,ALL,total,All,0.0,0,0.9963,2,3,0.0,0.0,2026-Q2,off_track,Off track
-O1.3-2,2026-Q3,ALL,total,All,0.0,0,1.1645,2,3,0.0,0.0,2026-Q3,off_track,Off track
-O1.3-2,2025-Q1,MAU,total,All,0.0,,,,,,,2025-Q1,,
-O1.3-2,2025-Q2,MAU,total,All,0.0,,,,,,,2025-Q2,,
-O1.3-2,2025-Q3,MAU,total,All,0.0,,,,,,,2025-Q3,,
-O1.3-2,2025-Q4,MAU,total,All,0.0,,,,,,,2025-Q4,,
-O1.3-2,2026-Q1,MAU,total,All,0.0,,,,,,,2026-Q1,,
-O1.3-2,2026-Q2,MAU,total,All,0.0,,,,,,,2026-Q2,,
-O1.3-2,2026-Q3,MAU,total,All,0.0,,,,,,,2026-Q3,,
-O1.3-2,2025-Q1,TSV,total,All,0.0,,,,,,,2025-Q1,,
-O1.3-2,2025-Q2,TSV,total,All,0.0,,,,,,,2025-Q2,,
-O1.3-2,2025-Q3,TSV,total,All,0.0,,,,,,,2025-Q3,,
-O1.3-2,2025-Q4,TSV,total,All,0.0,,,,,,,2025-Q4,,
-O1.3-2,2026-Q1,TSV,total,All,0.0,,,,,,,2026-Q1,,
-O1.3-2,2026-Q2,TSV,total,All,0.0,,,,,,,2026-Q2,,
-O1.3-2,2026-Q3,TSV,total,All,0.0,,,,,,,2026-Q3,,
-O1.3-3,2025-Q1,ALL,total,All,0.0,0,1.2203,15,15,0.0,0.0,2025-Q1,off_track,Off track
-O1.3-3,2025-Q2,ALL,total,All,3.0,0,2.468,15,15,0.2,1.2156,2025-Q2,on_track,On track
-O1.3-3,2025-Q3,ALL,total,All,4.0,0,3.7294,15,15,0.2667,1.0725,2025-Q3,on_track,On track
-O1.3-3,2025-Q4,ALL,total,All,5.0,0,4.9909,15,15,0.3333,1.0018,2025-Q4,on_track,On track
-O1.3-3,2026-Q1,ALL,total,All,6.0,0,6.2249,15,15,0.4,0.9639,2026-Q1,on_track,On track
-O1.3-3,2026-Q2,ALL,total,All,7.0,0,7.4726,15,15,0.4667,0.9368,2026-Q2,on_track,On track
-O1.3-3,2026-Q3,ALL,total,All,7.0,0,8.734,15,15,0.4667,0.8015,2026-Q3,watch,Watch
-O1.3-3,2025-Q1,MAU,total,All,0.0,,,,,,,2025-Q1,,
-O1.3-3,2025-Q2,MAU,total,All,1.0,,,,,,,2025-Q2,,
-O1.3-3,2025-Q3,MAU,total,All,2.0,,,,,,,2025-Q3,,
-O1.3-3,2025-Q4,MAU,total,All,2.0,,,,,,,2025-Q4,,
-O1.3-3,2026-Q1,MAU,total,All,3.0,,,,,,,2026-Q1,,
-O1.3-3,2026-Q2,MAU,total,All,3.0,,,,,,,2026-Q2,,
-O1.3-3,2026-Q3,MAU,total,All,3.0,,,,,,,2026-Q3,,
-O1.3-3,2025-Q1,TSV,total,All,0.0,,,,,,,2025-Q1,,
-O1.3-3,2025-Q2,TSV,total,All,2.0,,,,,,,2025-Q2,,
-O1.3-3,2025-Q3,TSV,total,All,2.0,,,,,,,2025-Q3,,
-O1.3-3,2025-Q4,TSV,total,All,3.0,,,,,,,2025-Q4,,
-O1.3-3,2026-Q1,TSV,total,All,3.0,,,,,,,2026-Q1,,
-O1.3-3,2026-Q2,TSV,total,All,4.0,,,,,,,2026-Q2,,
-O1.3-3,2026-Q3,TSV,total,All,4.0,,,,,,,2026-Q3,,
-O2.1-1,2025-Q1,ALL,total,All,0.0,0,0.1627,2,2,0.0,0.0,2025-Q1,off_track,Off track
-O2.1-1,2025-Q2,ALL,total,All,0.0,0,0.3291,2,2,0.0,0.0,2025-Q2,off_track,Off track
-O2.1-1,2025-Q3,ALL,total,All,0.0,0,0.4973,2,2,0.0,0.0,2025-Q3,off_track,Off track
-O2.1-1,2025-Q4,ALL,total,All,0.0,0,0.6654,2,2,0.0,0.0,2025-Q4,off_track,Off track
-O2.1-1,2026-Q1,ALL,total,All,0.0,0,0.83,2,2,0.0,0.0,2026-Q1,off_track,Off track
-O2.1-1,2026-Q2,ALL,total,All,1.0,0,0.9963,2,2,0.5,1.0037,2026-Q2,on_track,On track
-O2.1-1,2026-Q3,ALL,total,All,1.0,0,1.1645,2,2,0.5,0.8587,2026-Q3,watch,Watch
-O2.1-1,2025-Q1,MAU,total,All,0.0,,,,,,,2025-Q1,,
-O2.1-1,2025-Q2,MAU,total,All,0.0,,,,,,,2025-Q2,,
-O2.1-1,2025-Q3,MAU,total,All,0.0,,,,,,,2025-Q3,,
-O2.1-1,2025-Q4,MAU,total,All,0.0,,,,,,,2025-Q4,,
-O2.1-1,2026-Q1,MAU,total,All,0.0,,,,,,,2026-Q1,,
-O2.1-1,2026-Q2,MAU,total,All,1.0,,,,,,,2026-Q2,,
-O2.1-1,2026-Q3,MAU,total,All,1.0,,,,,,,2026-Q3,,
-O2.1-1,2025-Q1,TSV,total,All,0.0,,,,,,,2025-Q1,,
-O2.1-1,2025-Q2,TSV,total,All,0.0,,,,,,,2025-Q2,,
-O2.1-1,2025-Q3,TSV,total,All,0.0,,,,,,,2025-Q3,,
-O2.1-1,2025-Q4,TSV,total,All,0.0,,,,,,,2025-Q4,,
-O2.1-1,2026-Q1,TSV,total,All,0.0,,,,,,,2026-Q1,,
-O2.1-1,2026-Q2,TSV,total,All,0.0,,,,,,,2026-Q2,,
-O2.1-1,2026-Q3,TSV,total,All,0.0,,,,,,,2026-Q3,,
-O2.1-2,2025-Q1,ALL,total,All,0.0,0,0.5695,7,13,0.0,0.0,2025-Q1,off_track,Off track
-O2.1-2,2025-Q2,ALL,total,All,0.0,0,1.1517,7,13,0.0,0.0,2025-Q2,off_track,Off track
-O2.1-2,2025-Q3,ALL,total,All,0.0,0,1.7404,7,13,0.0,0.0,2025-Q3,off_track,Off track
-O2.1-2,2025-Q4,ALL,total,All,2.0,0,2.3291,7,13,0.1538,0.8587,2025-Q4,watch,Watch
-O2.1-2,2026-Q1,ALL,total,All,4.0,0,2.9049,7,13,0.3077,1.377,2026-Q1,on_track,On track
-O2.1-2,2026-Q2,ALL,total,All,4.0,0,3.4872,7,13,0.3077,1.1471,2026-Q2,on_track,On track
-O2.1-2,2026-Q3,ALL,total,All,4.0,0,4.0759,7,13,0.3077,0.9814,2026-Q3,on_track,On track
-O2.1-2,2025-Q1,MAU,total,All,0.0,,,,,,,2025-Q1,,
-O2.1-2,2025-Q2,MAU,total,All,0.0,,,,,,,2025-Q2,,
-O2.1-2,2025-Q3,MAU,total,All,0.0,,,,,,,2025-Q3,,
-O2.1-2,2025-Q4,MAU,total,All,1.0,,,,,,,2025-Q4,,
-O2.1-2,2026-Q1,MAU,total,All,2.0,,,,,,,2026-Q1,,
-O2.1-2,2026-Q2,MAU,total,All,2.0,,,,,,,2026-Q2,,
-O2.1-2,2026-Q3,MAU,total,All,2.0,,,,,,,2026-Q3,,
-O2.1-2,2025-Q1,TSV,total,All,0.0,,,,,,,2025-Q1,,
-O2.1-2,2025-Q2,TSV,total,All,0.0,,,,,,,2025-Q2,,
-O2.1-2,2025-Q3,TSV,total,All,0.0,,,,,,,2025-Q3,,
-O2.1-2,2025-Q4,TSV,total,All,1.0,,,,,,,2025-Q4,,
-O2.1-2,2026-Q1,TSV,total,All,2.0,,,,,,,2026-Q1,,
-O2.1-2,2026-Q2,TSV,total,All,2.0,,,,,,,2026-Q2,,
-O2.1-2,2026-Q3,TSV,total,All,2.0,,,,,,,2026-Q3,,
-O2.1-3,2025-Q1,ALL,total,All,0.0,0,0.5695,7,13,0.0,0.0,2025-Q1,off_track,Off track
-O2.1-3,2025-Q2,ALL,total,All,0.0,0,1.1517,7,13,0.0,0.0,2025-Q2,off_track,Off track
-O2.1-3,2025-Q3,ALL,total,All,0.0,0,1.7404,7,13,0.0,0.0,2025-Q3,off_track,Off track
-O2.1-3,2025-Q4,ALL,total,All,1.0,0,2.3291,7,13,0.0769,0.4294,2025-Q4,off_track,Off track
-O2.1-3,2026-Q1,ALL,total,All,1.0,0,2.9049,7,13,0.0769,0.3442,2026-Q1,off_track,Off track
-O2.1-3,2026-Q2,ALL,total,All,3.0,0,3.4872,7,13,0.2308,0.8603,2026-Q2,watch,Watch
-O2.1-3,2026-Q3,ALL,total,All,3.0,0,4.0759,7,13,0.2308,0.736,2026-Q3,watch,Watch
-O2.1-3,2025-Q1,MAU,total,All,0.0,,,,,,,2025-Q1,,
-O2.1-3,2025-Q2,MAU,total,All,0.0,,,,,,,2025-Q2,,
-O2.1-3,2025-Q3,MAU,total,All,0.0,,,,,,,2025-Q3,,
-O2.1-3,2025-Q4,MAU,total,All,1.0,,,,,,,2025-Q4,,
-O2.1-3,2026-Q1,MAU,total,All,1.0,,,,,,,2026-Q1,,
-O2.1-3,2026-Q2,MAU,total,All,2.0,,,,,,,2026-Q2,,
-O2.1-3,2026-Q3,MAU,total,All,2.0,,,,,,,2026-Q3,,
-O2.1-3,2025-Q1,TSV,total,All,0.0,,,,,,,2025-Q1,,
-O2.1-3,2025-Q2,TSV,total,All,0.0,,,,,,,2025-Q2,,
-O2.1-3,2025-Q3,TSV,total,All,0.0,,,,,,,2025-Q3,,
-O2.1-3,2025-Q4,TSV,total,All,0.0,,,,,,,2025-Q4,,
-O2.1-3,2026-Q1,TSV,total,All,0.0,,,,,,,2026-Q1,,
-O2.1-3,2026-Q2,TSV,total,All,1.0,,,,,,,2026-Q2,,
-O2.1-3,2026-Q3,TSV,total,All,1.0,,,,,,,2026-Q3,,
-O2.2-1,2025-Q1,ALL,total,All,1.0,1,1.0814,2,2,0.0,0.0,2025-Q1,off_track,Off track
-O2.2-1,2025-Q2,ALL,total,All,1.0,1,1.1645,2,2,0.0,0.0,2025-Q2,off_track,Off track
-O2.2-1,2025-Q3,ALL,total,All,1.0,1,1.2486,2,2,0.0,0.0,2025-Q3,off_track,Off track
-O2.2-1,2025-Q4,ALL,total,All,1.0,1,1.3327,2,2,0.0,0.0,2025-Q4,off_track,Off track
-O2.2-1,2026-Q1,ALL,total,All,1.0,1,1.415,2,2,0.0,0.0,2026-Q1,off_track,Off track
-O2.2-1,2026-Q2,ALL,total,All,1.0,1,1.4982,2,2,0.0,0.0,2026-Q2,off_track,Off track
-O2.2-1,2026-Q3,ALL,total,All,1.0,1,1.5823,2,2,0.0,0.0,2026-Q3,off_track,Off track
-O2.2-1,2025-Q1,MAU,total,All,0.0,,,,,,,2025-Q1,,
-O2.2-1,2025-Q2,MAU,total,All,0.0,,,,,,,2025-Q2,,
-O2.2-1,2025-Q3,MAU,total,All,0.0,,,,,,,2025-Q3,,
-O2.2-1,2025-Q4,MAU,total,All,0.0,,,,,,,2025-Q4,,
-O2.2-1,2026-Q1,MAU,total,All,0.0,,,,,,,2026-Q1,,
-O2.2-1,2026-Q2,MAU,total,All,0.0,,,,,,,2026-Q2,,
-O2.2-1,2026-Q3,MAU,total,All,0.0,,,,,,,2026-Q3,,
-O2.2-1,2025-Q1,TSV,total,All,0.0,,,,,,,2025-Q1,,
-O2.2-1,2025-Q2,TSV,total,All,0.0,,,,,,,2025-Q2,,
-O2.2-1,2025-Q3,TSV,total,All,0.0,,,,,,,2025-Q3,,
-O2.2-1,2025-Q4,TSV,total,All,0.0,,,,,,,2025-Q4,,
-O2.2-1,2026-Q1,TSV,total,All,0.0,,,,,,,2026-Q1,,
-O2.2-1,2026-Q2,TSV,total,All,0.0,,,,,,,2026-Q2,,
-O2.2-1,2026-Q3,TSV,total,All,0.0,,,,,,,2026-Q3,,
-O2.2-2,2025-Q1,ALL,total,All,4.0,0,7.3218,90,180,0.0222,0.5463,2025-Q1,off_track,Off track
-O2.2-2,2025-Q2,ALL,total,All,6.0,0,14.808,90,180,0.0333,0.4052,2025-Q2,off_track,Off track
-O2.2-2,2025-Q3,ALL,total,All,8.0,0,22.3766,90,180,0.0444,0.3575,2025-Q3,off_track,Off track
-O2.2-2,2025-Q4,ALL,total,All,13.0,0,29.9452,90,180,0.0722,0.4341,2025-Q4,off_track,Off track
-O2.2-2,2026-Q1,ALL,total,All,18.0,0,37.3492,90,180,0.1,0.4819,2026-Q1,off_track,Off track
-O2.2-2,2026-Q2,ALL,total,All,19.0,0,44.8355,90,180,0.1056,0.4238,2026-Q2,off_track,Off track
-O2.2-2,2026-Q3,ALL,total,All,19.0,0,52.404,90,180,0.1056,0.3626,2026-Q3,off_track,Off track
-O2.2-2,2025-Q1,ALL,sex,Female,3.0,0,,90,180,,,2025-Q1,,
-O2.2-2,2025-Q2,ALL,sex,Female,4.0,0,,90,180,,,2025-Q2,,
-O2.2-2,2025-Q3,ALL,sex,Female,6.0,0,,90,180,,,2025-Q3,,
-O2.2-2,2025-Q4,ALL,sex,Female,8.0,0,,90,180,,,2025-Q4,,
-O2.2-2,2026-Q1,ALL,sex,Female,11.0,0,,90,180,,,2026-Q1,,
-O2.2-2,2026-Q2,ALL,sex,Female,12.0,0,,90,180,,,2026-Q2,,
-O2.2-2,2026-Q3,ALL,sex,Female,12.0,0,,90,180,,,2026-Q3,,
-O2.2-2,2025-Q1,ALL,sex,Male,1.0,0,,90,180,,,2025-Q1,,
-O2.2-2,2025-Q2,ALL,sex,Male,2.0,0,,90,180,,,2025-Q2,,
-O2.2-2,2025-Q3,ALL,sex,Male,2.0,0,,90,180,,,2025-Q3,,
-O2.2-2,2025-Q4,ALL,sex,Male,5.0,0,,90,180,,,2025-Q4,,
-O2.2-2,2026-Q1,ALL,sex,Male,7.0,0,,90,180,,,2026-Q1,,
-O2.2-2,2026-Q2,ALL,sex,Male,7.0,0,,90,180,,,2026-Q2,,
-O2.2-2,2026-Q3,ALL,sex,Male,7.0,0,,90,180,,,2026-Q3,,
-O2.2-2,2025-Q1,ALL,youth,Youth,0.0,0,,90,180,,,2025-Q1,,
-O2.2-2,2025-Q2,ALL,youth,Youth,0.0,0,,90,180,,,2025-Q2,,
-O2.2-2,2025-Q3,ALL,youth,Youth,0.0,0,,90,180,,,2025-Q3,,
-O2.2-2,2025-Q4,ALL,youth,Youth,2.0,0,,90,180,,,2025-Q4,,
-O2.2-2,2026-Q1,ALL,youth,Youth,3.0,0,,90,180,,,2026-Q1,,
-O2.2-2,2026-Q2,ALL,youth,Youth,3.0,0,,90,180,,,2026-Q2,,
-O2.2-2,2026-Q3,ALL,youth,Youth,3.0,0,,90,180,,,2026-Q3,,
-O2.2-2,2025-Q1,MAU,total,All,2.0,,,,,,,2025-Q1,,
-O2.2-2,2025-Q2,MAU,total,All,3.0,,,,,,,2025-Q2,,
-O2.2-2,2025-Q3,MAU,total,All,4.0,,,,,,,2025-Q3,,
-O2.2-2,2025-Q4,MAU,total,All,7.0,,,,,,,2025-Q4,,
-O2.2-2,2026-Q1,MAU,total,All,10.0,,,,,,,2026-Q1,,
-O2.2-2,2026-Q2,MAU,total,All,11.0,,,,,,,2026-Q2,,
-O2.2-2,2026-Q3,MAU,total,All,11.0,,,,,,,2026-Q3,,
-O2.2-2,2025-Q1,MAU,sex,Female,2.0,,,,,,,2025-Q1,,
-O2.2-2,2025-Q2,MAU,sex,Female,2.0,,,,,,,2025-Q2,,
-O2.2-2,2025-Q3,MAU,sex,Female,3.0,,,,,,,2025-Q3,,
-O2.2-2,2025-Q4,MAU,sex,Female,4.0,,,,,,,2025-Q4,,
-O2.2-2,2026-Q1,MAU,sex,Female,5.0,,,,,,,2026-Q1,,
-O2.2-2,2026-Q2,MAU,sex,Female,6.0,,,,,,,2026-Q2,,
-O2.2-2,2026-Q3,MAU,sex,Female,6.0,,,,,,,2026-Q3,,
-O2.2-2,2025-Q1,MAU,sex,Male,0.0,,,,,,,2025-Q1,,
-O2.2-2,2025-Q2,MAU,sex,Male,1.0,,,,,,,2025-Q2,,
-O2.2-2,2025-Q3,MAU,sex,Male,1.0,,,,,,,2025-Q3,,
-O2.2-2,2025-Q4,MAU,sex,Male,3.0,,,,,,,2025-Q4,,
-O2.2-2,2026-Q1,MAU,sex,Male,5.0,,,,,,,2026-Q1,,
-O2.2-2,2026-Q2,MAU,sex,Male,5.0,,,,,,,2026-Q2,,
-O2.2-2,2026-Q3,MAU,sex,Male,5.0,,,,,,,2026-Q3,,
-O2.2-2,2025-Q1,MAU,youth,Youth,0.0,,,,,,,2025-Q1,,
-O2.2-2,2025-Q2,MAU,youth,Youth,0.0,,,,,,,2025-Q2,,
-O2.2-2,2025-Q3,MAU,youth,Youth,0.0,,,,,,,2025-Q3,,
-O2.2-2,2025-Q4,MAU,youth,Youth,1.0,,,,,,,2025-Q4,,
-O2.2-2,2026-Q1,MAU,youth,Youth,2.0,,,,,,,2026-Q1,,
-O2.2-2,2026-Q2,MAU,youth,Youth,2.0,,,,,,,2026-Q2,,
-O2.2-2,2026-Q3,MAU,youth,Youth,2.0,,,,,,,2026-Q3,,
-O2.2-2,2025-Q1,TSV,total,All,2.0,,,,,,,2025-Q1,,
-O2.2-2,2025-Q2,TSV,total,All,3.0,,,,,,,2025-Q2,,
-O2.2-2,2025-Q3,TSV,total,All,4.0,,,,,,,2025-Q3,,
-O2.2-2,2025-Q4,TSV,total,All,6.0,,,,,,,2025-Q4,,
-O2.2-2,2026-Q1,TSV,total,All,8.0,,,,,,,2026-Q1,,
-O2.2-2,2026-Q2,TSV,total,All,8.0,,,,,,,2026-Q2,,
-O2.2-2,2026-Q3,TSV,total,All,8.0,,,,,,,2026-Q3,,
-O2.2-2,2025-Q1,TSV,sex,Female,1.0,,,,,,,2025-Q1,,
-O2.2-2,2025-Q2,TSV,sex,Female,2.0,,,,,,,2025-Q2,,
-O2.2-2,2025-Q3,TSV,sex,Female,3.0,,,,,,,2025-Q3,,
-O2.2-2,2025-Q4,TSV,sex,Female,4.0,,,,,,,2025-Q4,,
-O2.2-2,2026-Q1,TSV,sex,Female,6.0,,,,,,,2026-Q1,,
-O2.2-2,2026-Q2,TSV,sex,Female,6.0,,,,,,,2026-Q2,,
-O2.2-2,2026-Q3,TSV,sex,Female,6.0,,,,,,,2026-Q3,,
-O2.2-2,2025-Q1,TSV,sex,Male,1.0,,,,,,,2025-Q1,,
-O2.2-2,2025-Q2,TSV,sex,Male,1.0,,,,,,,2025-Q2,,
-O2.2-2,2025-Q3,TSV,sex,Male,1.0,,,,,,,2025-Q3,,
-O2.2-2,2025-Q4,TSV,sex,Male,2.0,,,,,,,2025-Q4,,
-O2.2-2,2026-Q1,TSV,sex,Male,2.0,,,,,,,2026-Q1,,
-O2.2-2,2026-Q2,TSV,sex,Male,2.0,,,,,,,2026-Q2,,
-O2.2-2,2026-Q3,TSV,sex,Male,2.0,,,,,,,2026-Q3,,
-O2.2-2,2025-Q1,TSV,youth,Youth,0.0,,,,,,,2025-Q1,,
-O2.2-2,2025-Q2,TSV,youth,Youth,0.0,,,,,,,2025-Q2,,
-O2.2-2,2025-Q3,TSV,youth,Youth,0.0,,,,,,,2025-Q3,,
-O2.2-2,2025-Q4,TSV,youth,Youth,1.0,,,,,,,2025-Q4,,
-O2.2-2,2026-Q1,TSV,youth,Youth,1.0,,,,,,,2026-Q1,,
-O2.2-2,2026-Q2,TSV,youth,Youth,1.0,,,,,,,2026-Q2,,
-O2.2-2,2026-Q3,TSV,youth,Youth,1.0,,,,,,,2026-Q3,,
-O2.2-3,2025-Q1,ALL,total,All,0.0,0,0.1627,2,3,0.0,0.0,2025-Q1,off_track,Off track
-O2.2-3,2025-Q2,ALL,total,All,0.0,0,0.3291,2,3,0.0,0.0,2025-Q2,off_track,Off track
-O2.2-3,2025-Q3,ALL,total,All,0.0,0,0.4973,2,3,0.0,0.0,2025-Q3,off_track,Off track
-O2.2-3,2025-Q4,ALL,total,All,0.0,0,0.6654,2,3,0.0,0.0,2025-Q4,off_track,Off track
-O2.2-3,2026-Q1,ALL,total,All,0.0,0,0.83,2,3,0.0,0.0,2026-Q1,off_track,Off track
-O2.2-3,2026-Q2,ALL,total,All,0.0,0,0.9963,2,3,0.0,0.0,2026-Q2,off_track,Off track
-O2.2-3,2026-Q3,ALL,total,All,0.0,0,1.1645,2,3,0.0,0.0,2026-Q3,off_track,Off track
-O2.2-3,2025-Q1,MAU,total,All,0.0,,,,,,,2025-Q1,,
-O2.2-3,2025-Q2,MAU,total,All,0.0,,,,,,,2025-Q2,,
-O2.2-3,2025-Q3,MAU,total,All,0.0,,,,,,,2025-Q3,,
-O2.2-3,2025-Q4,MAU,total,All,0.0,,,,,,,2025-Q4,,
-O2.2-3,2026-Q1,MAU,total,All,0.0,,,,,,,2026-Q1,,
-O2.2-3,2026-Q2,MAU,total,All,0.0,,,,,,,2026-Q2,,
-O2.2-3,2026-Q3,MAU,total,All,0.0,,,,,,,2026-Q3,,
-O2.2-3,2025-Q1,TSV,total,All,0.0,,,,,,,2025-Q1,,
-O2.2-3,2025-Q2,TSV,total,All,0.0,,,,,,,2025-Q2,,
-O2.2-3,2025-Q3,TSV,total,All,0.0,,,,,,,2025-Q3,,
-O2.2-3,2025-Q4,TSV,total,All,0.0,,,,,,,2025-Q4,,
-O2.2-3,2026-Q1,TSV,total,All,0.0,,,,,,,2026-Q1,,
-O2.2-3,2026-Q2,TSV,total,All,0.0,,,,,,,2026-Q2,,
-O2.2-3,2026-Q3,TSV,total,All,0.0,,,,,,,2026-Q3,,
-O2.2-4,2025-Q4,ALL,total,All,55.6,53,55.3291,60,70,0.1529,1.1163,2025-Q4,on_track,On track
-O2.2-4,2026-Q1,ALL,total,All,55.6,53,55.3291,60,70,0.1529,1.1163,2025-Q4,on_track,On track
-O2.2-4,2026-Q2,ALL,total,All,55.6,53,55.3291,60,70,0.1529,1.1163,2025-Q4,on_track,On track
-O2.2-4,2026-Q3,ALL,total,All,55.6,53,55.3291,60,70,0.1529,1.1163,2025-Q4,on_track,On track
-O2.2-4,2025-Q4,MAU,total,All,55.6,,,,,,,2025-Q4,,
-O2.2-4,2026-Q1,MAU,total,All,55.6,,,,,,,2025-Q4,,
-O2.2-4,2026-Q2,MAU,total,All,55.6,,,,,,,2025-Q4,,
-O2.2-4,2026-Q3,MAU,total,All,55.6,,,,,,,2025-Q4,,
-O2.2-4,2025-Q4,TSV,total,All,55.6,,,,,,,2025-Q4,,
-O2.2-4,2026-Q1,TSV,total,All,55.6,,,,,,,2025-Q4,,
-O2.2-4,2026-Q2,TSV,total,All,55.6,,,,,,,2025-Q4,,
-O2.2-4,2026-Q3,TSV,total,All,55.6,,,,,,,2025-Q4,,
-O2.3-1,2025-Q1,ALL,total,All,1.0,0,0.8135,10,20,0.05,1.2292,2025-Q1,on_track,On track
-O2.3-1,2025-Q2,ALL,total,All,2.0,0,1.6453,10,20,0.1,1.2156,2025-Q2,on_track,On track
-O2.3-1,2025-Q3,ALL,total,All,2.8,0,2.4863,10,20,0.14,1.1262,2025-Q3,on_track,On track
-O2.3-1,2025-Q4,ALL,total,All,2.8,0,3.3272,10,20,0.14,0.8415,2025-Q4,watch,Watch
-O2.3-1,2026-Q1,ALL,total,All,4.8,0,4.1499,10,20,0.24,1.1567,2026-Q1,on_track,On track
-O2.3-1,2026-Q2,ALL,total,All,5.4,0,4.9817,10,20,0.27,1.084,2026-Q2,on_track,On track
-O2.3-1,2026-Q3,ALL,total,All,5.4,0,5.8227,10,20,0.27,0.9274,2026-Q3,on_track,On track
-O2.3-2,2025-Q1,ALL,total,All,128.8,0,284.7349,3500,7000,0.0184,0.4524,2025-Q1,off_track,Off track
-O2.3-2,2025-Q2,ALL,total,All,646.0,0,575.8684,3500,7000,0.0923,1.1218,2025-Q2,on_track,On track
-O2.3-2,2025-Q3,ALL,total,All,873.2,0,870.2011,3500,7000,0.1247,1.0034,2025-Q3,on_track,On track
-O2.3-2,2025-Q4,ALL,total,All,1262.4,0,1164.5338,3500,7000,0.1803,1.084,2025-Q4,on_track,On track
-O2.3-2,2026-Q1,ALL,total,All,1736.5,0,1452.468,3500,7000,0.2481,1.1956,2026-Q1,on_track,On track
-O2.3-2,2026-Q2,ALL,total,All,1980.0,0,1743.6015,3500,7000,0.2829,1.1356,2026-Q2,on_track,On track
-O2.3-2,2026-Q3,ALL,total,All,1980.0,0,2037.9342,3500,7000,0.2829,0.9716,2026-Q3,on_track,On track
-O2.3-3,2025-Q1,ALL,total,All,31.3,0,28.4735,350,700,0.0447,1.0993,2025-Q1,on_track,On track
-O2.3-3,2025-Q2,ALL,total,All,69.5,0,57.5868,350,700,0.0993,1.2069,2025-Q2,on_track,On track
-O2.3-3,2025-Q3,ALL,total,All,98.0,0,87.0201,350,700,0.14,1.1262,2025-Q3,on_track,On track
-O2.3-3,2025-Q4,ALL,total,All,98.0,0,116.4534,350,700,0.14,0.8415,2025-Q4,watch,Watch
-O2.3-3,2026-Q1,ALL,total,All,161.0,0,145.2468,350,700,0.23,1.1085,2026-Q1,on_track,On track
-O2.3-3,2026-Q2,ALL,total,All,207.4,0,174.3601,350,700,0.2963,1.1895,2026-Q2,on_track,On track
-O2.3-3,2026-Q3,ALL,total,All,207.4,0,203.7934,350,700,0.2963,1.0177,2026-Q3,on_track,On track
-O3.1-1,2025-Q2,ALL,total,All,0.0,0,0.6581,4,4,0.0,0.0,2025-Q2,off_track,Off track
-O3.1-1,2025-Q3,ALL,total,All,1.0,0,0.9945,4,4,0.25,1.0055,2025-Q3,on_track,On track
-O3.1-1,2025-Q4,ALL,total,All,2.0,0,1.3309,4,4,0.5,1.5027,2025-Q4,on_track,On track
-O3.1-1,2026-Q1,ALL,total,All,2.0,0,1.66,4,4,0.5,1.2048,2026-Q1,on_track,On track
-O3.1-1,2026-Q2,ALL,total,All,2.0,0,1.9927,4,4,0.5,1.0037,2026-Q2,on_track,On track
-O3.1-1,2026-Q3,ALL,total,All,2.0,0,2.3291,4,4,0.5,0.8587,2026-Q3,watch,Watch
-O3.1-1,2025-Q2,MAU,total,All,0.0,,,,,,,2025-Q2,,
-O3.1-1,2025-Q3,MAU,total,All,1.0,,,,,,,2025-Q3,,
-O3.1-1,2025-Q4,MAU,total,All,1.0,,,,,,,2025-Q4,,
-O3.1-1,2026-Q1,MAU,total,All,1.0,,,,,,,2026-Q1,,
-O3.1-1,2026-Q2,MAU,total,All,1.0,,,,,,,2026-Q2,,
-O3.1-1,2026-Q3,MAU,total,All,1.0,,,,,,,2026-Q3,,
-O3.1-1,2025-Q2,TSV,total,All,0.0,,,,,,,2025-Q2,,
-O3.1-1,2025-Q3,TSV,total,All,0.0,,,,,,,2025-Q3,,
-O3.1-1,2025-Q4,TSV,total,All,1.0,,,,,,,2025-Q4,,
-O3.1-1,2026-Q1,TSV,total,All,1.0,,,,,,,2026-Q1,,
-O3.1-1,2026-Q2,TSV,total,All,1.0,,,,,,,2026-Q2,,
-O3.1-1,2026-Q3,TSV,total,All,1.0,,,,,,,2026-Q3,,
-O3.1-2,2025-Q2,ALL,total,All,2071.0,0,1974.4059,12000,24000,0.0863,1.0489,2025-Q2,on_track,On track
-O3.1-2,2025-Q3,ALL,total,All,2913.0,0,2983.5466,12000,24000,0.1214,0.9764,2025-Q3,on_track,On track
-O3.1-2,2025-Q4,ALL,total,All,3948.0,0,3992.6874,12000,24000,0.1645,0.9888,2025-Q4,on_track,On track
-O3.1-2,2026-Q1,ALL,total,All,4764.0,0,4979.8903,12000,24000,0.1985,0.9566,2026-Q1,on_track,On track
-O3.1-2,2026-Q2,ALL,total,All,6298.0,0,5978.0622,12000,24000,0.2624,1.0535,2026-Q2,on_track,On track
-O3.1-2,2026-Q3,ALL,total,All,6298.0,0,6987.2029,12000,24000,0.2624,0.9014,2026-Q3,on_track,On track
-O3.1-2,2025-Q2,ALL,sex,Female,972.0,0,,12000,24000,,,2025-Q2,,
-O3.1-2,2025-Q3,ALL,sex,Female,1350.0,0,,12000,24000,,,2025-Q3,,
-O3.1-2,2025-Q4,ALL,sex,Female,1830.0,0,,12000,24000,,,2025-Q4,,
-O3.1-2,2026-Q1,ALL,sex,Female,2194.0,0,,12000,24000,,,2026-Q1,,
-O3.1-2,2026-Q2,ALL,sex,Female,2864.0,0,,12000,24000,,,2026-Q2,,
-O3.1-2,2026-Q3,ALL,sex,Female,2864.0,0,,12000,24000,,,2026-Q3,,
-O3.1-2,2025-Q2,ALL,sex,Male,1099.0,0,,12000,24000,,,2025-Q2,,
-O3.1-2,2025-Q3,ALL,sex,Male,1563.0,0,,12000,24000,,,2025-Q3,,
-O3.1-2,2025-Q4,ALL,sex,Male,2118.0,0,,12000,24000,,,2025-Q4,,
-O3.1-2,2026-Q1,ALL,sex,Male,2570.0,0,,12000,24000,,,2026-Q1,,
-O3.1-2,2026-Q2,ALL,sex,Male,3434.0,0,,12000,24000,,,2026-Q2,,
-O3.1-2,2026-Q3,ALL,sex,Male,3434.0,0,,12000,24000,,,2026-Q3,,
-O3.1-2,2025-Q2,ALL,youth,Youth,587.0,0,,12000,24000,,,2025-Q2,,
-O3.1-2,2025-Q3,ALL,youth,Youth,857.0,0,,12000,24000,,,2025-Q3,,
-O3.1-2,2025-Q4,ALL,youth,Youth,1127.0,0,,12000,24000,,,2025-Q4,,
-O3.1-2,2026-Q1,ALL,youth,Youth,1353.0,0,,12000,24000,,,2026-Q1,,
-O3.1-2,2026-Q2,ALL,youth,Youth,1820.0,0,,12000,24000,,,2026-Q2,,
-O3.1-2,2026-Q3,ALL,youth,Youth,1820.0,0,,12000,24000,,,2026-Q3,,
-O3.1-2,2025-Q2,MAU,total,All,1254.0,,,,,,,2025-Q2,,
-O3.1-2,2025-Q3,MAU,total,All,1764.0,,,,,,,2025-Q3,,
-O3.1-2,2025-Q4,MAU,total,All,2391.0,,,,,,,2025-Q4,,
-O3.1-2,2026-Q1,MAU,total,All,2885.0,,,,,,,2026-Q1,,
-O3.1-2,2026-Q2,MAU,total,All,3814.0,,,,,,,2026-Q2,,
-O3.1-2,2026-Q3,MAU,total,All,3814.0,,,,,,,2026-Q3,,
-O3.1-2,2025-Q2,MAU,sex,Female,570.0,,,,,,,2025-Q2,,
-O3.1-2,2025-Q3,MAU,sex,Female,800.0,,,,,,,2025-Q3,,
-O3.1-2,2025-Q4,MAU,sex,Female,1098.0,,,,,,,2025-Q4,,
-O3.1-2,2026-Q1,MAU,sex,Female,1307.0,,,,,,,2026-Q1,,
-O3.1-2,2026-Q2,MAU,sex,Female,1695.0,,,,,,,2026-Q2,,
-O3.1-2,2026-Q3,MAU,sex,Female,1695.0,,,,,,,2026-Q3,,
-O3.1-2,2025-Q2,MAU,sex,Male,684.0,,,,,,,2025-Q2,,
-O3.1-2,2025-Q3,MAU,sex,Male,964.0,,,,,,,2025-Q3,,
-O3.1-2,2025-Q4,MAU,sex,Male,1293.0,,,,,,,2025-Q4,,
-O3.1-2,2026-Q1,MAU,sex,Male,1578.0,,,,,,,2026-Q1,,
-O3.1-2,2026-Q2,MAU,sex,Male,2119.0,,,,,,,2026-Q2,,
-O3.1-2,2026-Q3,MAU,sex,Male,2119.0,,,,,,,2026-Q3,,
-O3.1-2,2025-Q2,MAU,youth,Youth,318.0,,,,,,,2025-Q2,,
-O3.1-2,2025-Q3,MAU,youth,Youth,477.0,,,,,,,2025-Q3,,
-O3.1-2,2025-Q4,MAU,youth,Youth,640.0,,,,,,,2025-Q4,,
-O3.1-2,2026-Q1,MAU,youth,Youth,785.0,,,,,,,2026-Q1,,
-O3.1-2,2026-Q2,MAU,youth,Youth,1046.0,,,,,,,2026-Q2,,
-O3.1-2,2026-Q3,MAU,youth,Youth,1046.0,,,,,,,2026-Q3,,
-O3.1-2,2025-Q2,TSV,total,All,817.0,,,,,,,2025-Q2,,
-O3.1-2,2025-Q3,TSV,total,All,1149.0,,,,,,,2025-Q3,,
-O3.1-2,2025-Q4,TSV,total,All,1557.0,,,,,,,2025-Q4,,
-O3.1-2,2026-Q1,TSV,total,All,1879.0,,,,,,,2026-Q1,,
-O3.1-2,2026-Q2,TSV,total,All,2484.0,,,,,,,2026-Q2,,
-O3.1-2,2026-Q3,TSV,total,All,2484.0,,,,,,,2026-Q3,,
-O3.1-2,2025-Q2,TSV,sex,Female,402.0,,,,,,,2025-Q2,,
-O3.1-2,2025-Q3,TSV,sex,Female,550.0,,,,,,,2025-Q3,,
-O3.1-2,2025-Q4,TSV,sex,Female,732.0,,,,,,,2025-Q4,,
-O3.1-2,2026-Q1,TSV,sex,Female,887.0,,,,,,,2026-Q1,,
-O3.1-2,2026-Q2,TSV,sex,Female,1169.0,,,,,,,2026-Q2,,
-O3.1-2,2026-Q3,TSV,sex,Female,1169.0,,,,,,,2026-Q3,,
-O3.1-2,2025-Q2,TSV,sex,Male,415.0,,,,,,,2025-Q2,,
-O3.1-2,2025-Q3,TSV,sex,Male,599.0,,,,,,,2025-Q3,,
-O3.1-2,2025-Q4,TSV,sex,Male,825.0,,,,,,,2025-Q4,,
-O3.1-2,2026-Q1,TSV,sex,Male,992.0,,,,,,,2026-Q1,,
-O3.1-2,2026-Q2,TSV,sex,Male,1315.0,,,,,,,2026-Q2,,
-O3.1-2,2026-Q3,TSV,sex,Male,1315.0,,,,,,,2026-Q3,,
-O3.1-2,2025-Q2,TSV,youth,Youth,269.0,,,,,,,2025-Q2,,
-O3.1-2,2025-Q3,TSV,youth,Youth,380.0,,,,,,,2025-Q3,,
-O3.1-2,2025-Q4,TSV,youth,Youth,487.0,,,,,,,2025-Q4,,
-O3.1-2,2026-Q1,TSV,youth,Youth,568.0,,,,,,,2026-Q1,,
-O3.1-2,2026-Q2,TSV,youth,Youth,774.0,,,,,,,2026-Q2,,
-O3.1-2,2026-Q3,TSV,youth,Youth,774.0,,,,,,,2026-Q3,,
-O3.1-3,2025-Q2,ALL,total,All,51.0,0,49.3601,300,570,0.0895,1.0332,2025-Q2,on_track,On track
-O3.1-3,2025-Q3,ALL,total,All,72.0,0,74.5887,300,570,0.1263,0.9653,2025-Q3,on_track,On track
-O3.1-3,2025-Q4,ALL,total,All,96.0,0,99.8172,300,570,0.1684,0.9618,2025-Q4,on_track,On track
-O3.1-3,2026-Q1,ALL,total,All,130.0,0,124.4973,300,570,0.2281,1.0442,2026-Q1,on_track,On track
-O3.1-3,2026-Q2,ALL,total,All,146.0,0,149.4516,300,570,0.2561,0.9769,2026-Q2,on_track,On track
-O3.1-3,2026-Q3,ALL,total,All,146.0,0,174.6801,300,570,0.2561,0.8358,2026-Q3,watch,Watch
-O3.1-3,2025-Q2,ALL,sex,Female,23.0,0,,300,570,,,2025-Q2,,
-O3.1-3,2025-Q3,ALL,sex,Female,32.0,0,,300,570,,,2025-Q3,,
-O3.1-3,2025-Q4,ALL,sex,Female,43.0,0,,300,570,,,2025-Q4,,
-O3.1-3,2026-Q1,ALL,sex,Female,58.0,0,,300,570,,,2026-Q1,,
-O3.1-3,2026-Q2,ALL,sex,Female,65.0,0,,300,570,,,2026-Q2,,
-O3.1-3,2026-Q3,ALL,sex,Female,65.0,0,,300,570,,,2026-Q3,,
-O3.1-3,2025-Q2,ALL,sex,Male,28.0,0,,300,570,,,2025-Q2,,
-O3.1-3,2025-Q3,ALL,sex,Male,40.0,0,,300,570,,,2025-Q3,,
-O3.1-3,2025-Q4,ALL,sex,Male,53.0,0,,300,570,,,2025-Q4,,
-O3.1-3,2026-Q1,ALL,sex,Male,72.0,0,,300,570,,,2026-Q1,,
-O3.1-3,2026-Q2,ALL,sex,Male,81.0,0,,300,570,,,2026-Q2,,
-O3.1-3,2026-Q3,ALL,sex,Male,81.0,0,,300,570,,,2026-Q3,,
-O3.1-3,2025-Q2,ALL,youth,Youth,18.0,0,,300,570,,,2025-Q2,,
-O3.1-3,2025-Q3,ALL,youth,Youth,27.0,0,,300,570,,,2025-Q3,,
-O3.1-3,2025-Q4,ALL,youth,Youth,36.0,0,,300,570,,,2025-Q4,,
-O3.1-3,2026-Q1,ALL,youth,Youth,51.0,0,,300,570,,,2026-Q1,,
-O3.1-3,2026-Q2,ALL,youth,Youth,57.0,0,,300,570,,,2026-Q2,,
-O3.1-3,2026-Q3,ALL,youth,Youth,57.0,0,,300,570,,,2026-Q3,,
-O3.1-3,2025-Q2,MAU,total,All,25.0,,,,,,,2025-Q2,,
-O3.1-3,2025-Q3,MAU,total,All,35.0,,,,,,,2025-Q3,,
-O3.1-3,2025-Q4,MAU,total,All,47.0,,,,,,,2025-Q4,,
-O3.1-3,2026-Q1,MAU,total,All,64.0,,,,,,,2026-Q1,,
-O3.1-3,2026-Q2,MAU,total,All,72.0,,,,,,,2026-Q2,,
-O3.1-3,2026-Q3,MAU,total,All,72.0,,,,,,,2026-Q3,,
-O3.1-3,2025-Q2,MAU,sex,Female,12.0,,,,,,,2025-Q2,,
-O3.1-3,2025-Q3,MAU,sex,Female,16.0,,,,,,,2025-Q3,,
-O3.1-3,2025-Q4,MAU,sex,Female,22.0,,,,,,,2025-Q4,,
-O3.1-3,2026-Q1,MAU,sex,Female,30.0,,,,,,,2026-Q1,,
-O3.1-3,2026-Q2,MAU,sex,Female,33.0,,,,,,,2026-Q2,,
-O3.1-3,2026-Q3,MAU,sex,Female,33.0,,,,,,,2026-Q3,,
-O3.1-3,2025-Q2,MAU,sex,Male,13.0,,,,,,,2025-Q2,,
-O3.1-3,2025-Q3,MAU,sex,Male,19.0,,,,,,,2025-Q3,,
-O3.1-3,2025-Q4,MAU,sex,Male,25.0,,,,,,,2025-Q4,,
-O3.1-3,2026-Q1,MAU,sex,Male,34.0,,,,,,,2026-Q1,,
-O3.1-3,2026-Q2,MAU,sex,Male,39.0,,,,,,,2026-Q2,,
-O3.1-3,2026-Q3,MAU,sex,Male,39.0,,,,,,,2026-Q3,,
-O3.1-3,2025-Q2,MAU,youth,Youth,9.0,,,,,,,2025-Q2,,
-O3.1-3,2025-Q3,MAU,youth,Youth,13.0,,,,,,,2025-Q3,,
-O3.1-3,2025-Q4,MAU,youth,Youth,17.0,,,,,,,2025-Q4,,
-O3.1-3,2026-Q1,MAU,youth,Youth,24.0,,,,,,,2026-Q1,,
-O3.1-3,2026-Q2,MAU,youth,Youth,27.0,,,,,,,2026-Q2,,
-O3.1-3,2026-Q3,MAU,youth,Youth,27.0,,,,,,,2026-Q3,,
-O3.1-3,2025-Q2,TSV,total,All,26.0,,,,,,,2025-Q2,,
-O3.1-3,2025-Q3,TSV,total,All,37.0,,,,,,,2025-Q3,,
-O3.1-3,2025-Q4,TSV,total,All,49.0,,,,,,,2025-Q4,,
-O3.1-3,2026-Q1,TSV,total,All,66.0,,,,,,,2026-Q1,,
-O3.1-3,2026-Q2,TSV,total,All,74.0,,,,,,,2026-Q2,,
-O3.1-3,2026-Q3,TSV,total,All,74.0,,,,,,,2026-Q3,,
-O3.1-3,2025-Q2,TSV,sex,Female,11.0,,,,,,,2025-Q2,,
-O3.1-3,2025-Q3,TSV,sex,Female,16.0,,,,,,,2025-Q3,,
-O3.1-3,2025-Q4,TSV,sex,Female,21.0,,,,,,,2025-Q4,,
-O3.1-3,2026-Q1,TSV,sex,Female,28.0,,,,,,,2026-Q1,,
-O3.1-3,2026-Q2,TSV,sex,Female,32.0,,,,,,,2026-Q2,,
-O3.1-3,2026-Q3,TSV,sex,Female,32.0,,,,,,,2026-Q3,,
-O3.1-3,2025-Q2,TSV,sex,Male,15.0,,,,,,,2025-Q2,,
-O3.1-3,2025-Q3,TSV,sex,Male,21.0,,,,,,,2025-Q3,,
-O3.1-3,2025-Q4,TSV,sex,Male,28.0,,,,,,,2025-Q4,,
-O3.1-3,2026-Q1,TSV,sex,Male,38.0,,,,,,,2026-Q1,,
-O3.1-3,2026-Q2,TSV,sex,Male,42.0,,,,,,,2026-Q2,,
-O3.1-3,2026-Q3,TSV,sex,Male,42.0,,,,,,,2026-Q3,,
-O3.1-3,2025-Q2,TSV,youth,Youth,9.0,,,,,,,2025-Q2,,
-O3.1-3,2025-Q3,TSV,youth,Youth,14.0,,,,,,,2025-Q3,,
-O3.1-3,2025-Q4,TSV,youth,Youth,19.0,,,,,,,2025-Q4,,
-O3.1-3,2026-Q1,TSV,youth,Youth,27.0,,,,,,,2026-Q1,,
-O3.1-3,2026-Q2,TSV,youth,Youth,30.0,,,,,,,2026-Q2,,
-O3.1-3,2026-Q3,TSV,youth,Youth,30.0,,,,,,,2026-Q3,,
-O3.1-4,2025-Q2,ALL,total,All,2.0,0,2.468,15,30,0.0667,0.8104,2025-Q2,watch,Watch
-O3.1-4,2025-Q3,ALL,total,All,4.0,0,3.7294,15,30,0.1333,1.0725,2025-Q3,on_track,On track
-O3.1-4,2025-Q4,ALL,total,All,6.0,0,4.9909,15,30,0.2,1.2022,2025-Q4,on_track,On track
-O3.1-4,2026-Q1,ALL,total,All,7.0,0,6.2249,15,30,0.2333,1.1245,2026-Q1,on_track,On track
-O3.1-4,2026-Q2,ALL,total,All,9.0,0,7.4726,15,30,0.3,1.2044,2026-Q2,on_track,On track
-O3.1-4,2026-Q3,ALL,total,All,9.0,0,8.734,15,30,0.3,1.0305,2026-Q3,on_track,On track
-O3.1-4,2025-Q2,MAU,total,All,1.0,,,,,,,2025-Q2,,
-O3.1-4,2025-Q3,MAU,total,All,2.0,,,,,,,2025-Q3,,
-O3.1-4,2025-Q4,MAU,total,All,3.0,,,,,,,2025-Q4,,
-O3.1-4,2026-Q1,MAU,total,All,3.0,,,,,,,2026-Q1,,
-O3.1-4,2026-Q2,MAU,total,All,4.0,,,,,,,2026-Q2,,
-O3.1-4,2026-Q3,MAU,total,All,4.0,,,,,,,2026-Q3,,
-O3.1-4,2025-Q2,TSV,total,All,1.0,,,,,,,2025-Q2,,
-O3.1-4,2025-Q3,TSV,total,All,2.0,,,,,,,2025-Q3,,
-O3.1-4,2025-Q4,TSV,total,All,3.0,,,,,,,2025-Q4,,
-O3.1-4,2026-Q1,TSV,total,All,4.0,,,,,,,2026-Q1,,
-O3.1-4,2026-Q2,TSV,total,All,5.0,,,,,,,2026-Q2,,
-O3.1-4,2026-Q3,TSV,total,All,5.0,,,,,,,2026-Q3,,
-O3.2-1,2025-Q1,ALL,total,All,8.0,0,20.3382,250,500,0.016,0.3933,2025-Q1,off_track,Off track
-O3.2-1,2025-Q2,ALL,total,All,44.0,0,41.1335,250,500,0.088,1.0697,2025-Q2,on_track,On track
-O3.2-1,2025-Q3,ALL,total,All,56.0,0,62.1572,250,500,0.112,0.9009,2025-Q3,on_track,On track
-O3.2-1,2025-Q4,ALL,total,All,83.0,0,83.181,250,500,0.166,0.9978,2025-Q4,on_track,On track
-O3.2-1,2026-Q1,ALL,total,All,108.0,0,103.7477,250,500,0.216,1.041,2026-Q1,on_track,On track
-O3.2-1,2026-Q2,ALL,total,All,135.0,0,124.543,250,500,0.27,1.084,2026-Q2,on_track,On track
-O3.2-1,2026-Q3,ALL,total,All,135.0,0,145.5667,250,500,0.27,0.9274,2026-Q3,on_track,On track
-O3.2-1,2025-Q1,ALL,sex,Female,4.0,0,,250,500,,,2025-Q1,,
-O3.2-1,2025-Q2,ALL,sex,Female,20.0,0,,250,500,,,2025-Q2,,
-O3.2-1,2025-Q3,ALL,sex,Female,26.0,0,,250,500,,,2025-Q3,,
-O3.2-1,2025-Q4,ALL,sex,Female,39.0,0,,250,500,,,2025-Q4,,
-O3.2-1,2026-Q1,ALL,sex,Female,50.0,0,,250,500,,,2026-Q1,,
-O3.2-1,2026-Q2,ALL,sex,Female,61.0,0,,250,500,,,2026-Q2,,
-O3.2-1,2026-Q3,ALL,sex,Female,61.0,0,,250,500,,,2026-Q3,,
-O3.2-1,2025-Q1,ALL,sex,Male,4.0,0,,250,500,,,2025-Q1,,
-O3.2-1,2025-Q2,ALL,sex,Male,24.0,0,,250,500,,,2025-Q2,,
-O3.2-1,2025-Q3,ALL,sex,Male,30.0,0,,250,500,,,2025-Q3,,
-O3.2-1,2025-Q4,ALL,sex,Male,44.0,0,,250,500,,,2025-Q4,,
-O3.2-1,2026-Q1,ALL,sex,Male,58.0,0,,250,500,,,2026-Q1,,
-O3.2-1,2026-Q2,ALL,sex,Male,74.0,0,,250,500,,,2026-Q2,,
-O3.2-1,2026-Q3,ALL,sex,Male,74.0,0,,250,500,,,2026-Q3,,
-O3.2-1,2025-Q1,ALL,youth,Youth,4.0,0,,250,500,,,2025-Q1,,
-O3.2-1,2025-Q2,ALL,youth,Youth,21.0,0,,250,500,,,2025-Q2,,
-O3.2-1,2025-Q3,ALL,youth,Youth,27.0,0,,250,500,,,2025-Q3,,
-O3.2-1,2025-Q4,ALL,youth,Youth,40.0,0,,250,500,,,2025-Q4,,
-O3.2-1,2026-Q1,ALL,youth,Youth,52.0,0,,250,500,,,2026-Q1,,
-O3.2-1,2026-Q2,ALL,youth,Youth,65.0,0,,250,500,,,2026-Q2,,
-O3.2-1,2026-Q3,ALL,youth,Youth,65.0,0,,250,500,,,2026-Q3,,
-O3.2-1,2025-Q1,MAU,total,All,4.0,,,,,,,2025-Q1,,
-O3.2-1,2025-Q2,MAU,total,All,22.0,,,,,,,2025-Q2,,
-O3.2-1,2025-Q3,MAU,total,All,28.0,,,,,,,2025-Q3,,
-O3.2-1,2025-Q4,MAU,total,All,42.0,,,,,,,2025-Q4,,
-O3.2-1,2026-Q1,MAU,total,All,55.0,,,,,,,2026-Q1,,
-O3.2-1,2026-Q2,MAU,total,All,68.0,,,,,,,2026-Q2,,
-O3.2-1,2026-Q3,MAU,total,All,68.0,,,,,,,2026-Q3,,
-O3.2-1,2025-Q1,MAU,sex,Female,2.0,,,,,,,2025-Q1,,
-O3.2-1,2025-Q2,MAU,sex,Female,10.0,,,,,,,2025-Q2,,
-O3.2-1,2025-Q3,MAU,sex,Female,13.0,,,,,,,2025-Q3,,
-O3.2-1,2025-Q4,MAU,sex,Female,20.0,,,,,,,2025-Q4,,
-O3.2-1,2026-Q1,MAU,sex,Female,26.0,,,,,,,2026-Q1,,
-O3.2-1,2026-Q2,MAU,sex,Female,31.0,,,,,,,2026-Q2,,
-O3.2-1,2026-Q3,MAU,sex,Female,31.0,,,,,,,2026-Q3,,
-O3.2-1,2025-Q1,MAU,sex,Male,2.0,,,,,,,2025-Q1,,
-O3.2-1,2025-Q2,MAU,sex,Male,12.0,,,,,,,2025-Q2,,
-O3.2-1,2025-Q3,MAU,sex,Male,15.0,,,,,,,2025-Q3,,
-O3.2-1,2025-Q4,MAU,sex,Male,22.0,,,,,,,2025-Q4,,
-O3.2-1,2026-Q1,MAU,sex,Male,29.0,,,,,,,2026-Q1,,
-O3.2-1,2026-Q2,MAU,sex,Male,37.0,,,,,,,2026-Q2,,
-O3.2-1,2026-Q3,MAU,sex,Male,37.0,,,,,,,2026-Q3,,
-O3.2-1,2025-Q1,MAU,youth,Youth,2.0,,,,,,,2025-Q1,,
-O3.2-1,2025-Q2,MAU,youth,Youth,10.0,,,,,,,2025-Q2,,
-O3.2-1,2025-Q3,MAU,youth,Youth,13.0,,,,,,,2025-Q3,,
-O3.2-1,2025-Q4,MAU,youth,Youth,20.0,,,,,,,2025-Q4,,
-O3.2-1,2026-Q1,MAU,youth,Youth,27.0,,,,,,,2026-Q1,,
-O3.2-1,2026-Q2,MAU,youth,Youth,33.0,,,,,,,2026-Q2,,
-O3.2-1,2026-Q3,MAU,youth,Youth,33.0,,,,,,,2026-Q3,,
-O3.2-1,2025-Q1,TSV,total,All,4.0,,,,,,,2025-Q1,,
-O3.2-1,2025-Q2,TSV,total,All,22.0,,,,,,,2025-Q2,,
-O3.2-1,2025-Q3,TSV,total,All,28.0,,,,,,,2025-Q3,,
-O3.2-1,2025-Q4,TSV,total,All,41.0,,,,,,,2025-Q4,,
-O3.2-1,2026-Q1,TSV,total,All,53.0,,,,,,,2026-Q1,,
-O3.2-1,2026-Q2,TSV,total,All,67.0,,,,,,,2026-Q2,,
-O3.2-1,2026-Q3,TSV,total,All,67.0,,,,,,,2026-Q3,,
-O3.2-1,2025-Q1,TSV,sex,Female,2.0,,,,,,,2025-Q1,,
-O3.2-1,2025-Q2,TSV,sex,Female,10.0,,,,,,,2025-Q2,,
-O3.2-1,2025-Q3,TSV,sex,Female,13.0,,,,,,,2025-Q3,,
-O3.2-1,2025-Q4,TSV,sex,Female,19.0,,,,,,,2025-Q4,,
-O3.2-1,2026-Q1,TSV,sex,Female,24.0,,,,,,,2026-Q1,,
-O3.2-1,2026-Q2,TSV,sex,Female,30.0,,,,,,,2026-Q2,,
-O3.2-1,2026-Q3,TSV,sex,Female,30.0,,,,,,,2026-Q3,,
-O3.2-1,2025-Q1,TSV,sex,Male,2.0,,,,,,,2025-Q1,,
-O3.2-1,2025-Q2,TSV,sex,Male,12.0,,,,,,,2025-Q2,,
-O3.2-1,2025-Q3,TSV,sex,Male,15.0,,,,,,,2025-Q3,,
-O3.2-1,2025-Q4,TSV,sex,Male,22.0,,,,,,,2025-Q4,,
-O3.2-1,2026-Q1,TSV,sex,Male,29.0,,,,,,,2026-Q1,,
-O3.2-1,2026-Q2,TSV,sex,Male,37.0,,,,,,,2026-Q2,,
-O3.2-1,2026-Q3,TSV,sex,Male,37.0,,,,,,,2026-Q3,,
-O3.2-1,2025-Q1,TSV,youth,Youth,2.0,,,,,,,2025-Q1,,
-O3.2-1,2025-Q2,TSV,youth,Youth,11.0,,,,,,,2025-Q2,,
-O3.2-1,2025-Q3,TSV,youth,Youth,14.0,,,,,,,2025-Q3,,
-O3.2-1,2025-Q4,TSV,youth,Youth,20.0,,,,,,,2025-Q4,,
-O3.2-1,2026-Q1,TSV,youth,Youth,25.0,,,,,,,2026-Q1,,
-O3.2-1,2026-Q2,TSV,youth,Youth,32.0,,,,,,,2026-Q2,,
-O3.2-1,2026-Q3,TSV,youth,Youth,32.0,,,,,,,2026-Q3,,
-O3.2-2,2025-Q2,ALL,total,All,0.0,0,0.4936,3,6,0.0,0.0,2025-Q2,off_track,Off track
-O3.2-2,2025-Q3,ALL,total,All,0.0,0,0.7459,3,6,0.0,0.0,2025-Q3,off_track,Off track
-O3.2-2,2025-Q4,ALL,total,All,0.0,0,0.9982,3,6,0.0,0.0,2025-Q4,off_track,Off track
-O3.2-2,2026-Q1,ALL,total,All,1.0,0,1.245,3,6,0.1667,0.8032,2026-Q1,watch,Watch
-O3.2-2,2026-Q2,ALL,total,All,2.0,0,1.4945,3,6,0.3333,1.3382,2026-Q2,on_track,On track
-O3.2-2,2026-Q3,ALL,total,All,2.0,0,1.7468,3,6,0.3333,1.145,2026-Q3,on_track,On track
-O3.2-2,2025-Q2,MAU,total,All,0.0,,,,,,,2025-Q2,,
-O3.2-2,2025-Q3,MAU,total,All,0.0,,,,,,,2025-Q3,,
-O3.2-2,2025-Q4,MAU,total,All,0.0,,,,,,,2025-Q4,,
-O3.2-2,2026-Q1,MAU,total,All,1.0,,,,,,,2026-Q1,,
-O3.2-2,2026-Q2,MAU,total,All,1.0,,,,,,,2026-Q2,,
-O3.2-2,2026-Q3,MAU,total,All,1.0,,,,,,,2026-Q3,,
-O3.2-2,2025-Q2,TSV,total,All,0.0,,,,,,,2025-Q2,,
-O3.2-2,2025-Q3,TSV,total,All,0.0,,,,,,,2025-Q3,,
-O3.2-2,2025-Q4,TSV,total,All,0.0,,,,,,,2025-Q4,,
-O3.2-2,2026-Q1,TSV,total,All,0.0,,,,,,,2026-Q1,,
-O3.2-2,2026-Q2,TSV,total,All,1.0,,,,,,,2026-Q2,,
-O3.2-2,2026-Q3,TSV,total,All,1.0,,,,,,,2026-Q3,,
-O3.3-1,2025-Q1,ALL,total,All,0.0,0,0.4068,5,9,0.0,0.0,2025-Q1,off_track,Off track
-O3.3-1,2025-Q2,ALL,total,All,0.0,0,0.8227,5,9,0.0,0.0,2025-Q2,off_track,Off track
-O3.3-1,2025-Q3,ALL,total,All,0.0,0,1.2431,5,9,0.0,0.0,2025-Q3,off_track,Off track
-O3.3-1,2025-Q4,ALL,total,All,0.0,0,1.6636,5,9,0.0,0.0,2025-Q4,off_track,Off track
-O3.3-1,2026-Q1,ALL,total,All,0.0,0,2.075,5,9,0.0,0.0,2026-Q1,off_track,Off track
-O3.3-1,2026-Q2,ALL,total,All,0.0,0,2.4909,5,9,0.0,0.0,2026-Q2,off_track,Off track
-O3.3-1,2026-Q3,ALL,total,All,0.0,0,2.9113,5,9,0.0,0.0,2026-Q3,off_track,Off track
-O3.3-1,2025-Q1,MAU,total,All,0.0,,,,,,,2025-Q1,,
-O3.3-1,2025-Q2,MAU,total,All,0.0,,,,,,,2025-Q2,,
-O3.3-1,2025-Q3,MAU,total,All,0.0,,,,,,,2025-Q3,,
-O3.3-1,2025-Q4,MAU,total,All,0.0,,,,,,,2025-Q4,,
-O3.3-1,2026-Q1,MAU,total,All,0.0,,,,,,,2026-Q1,,
-O3.3-1,2026-Q2,MAU,total,All,0.0,,,,,,,2026-Q2,,
-O3.3-1,2026-Q3,MAU,total,All,0.0,,,,,,,2026-Q3,,
-O3.3-1,2025-Q1,TSV,total,All,0.0,,,,,,,2025-Q1,,
-O3.3-1,2025-Q2,TSV,total,All,0.0,,,,,,,2025-Q2,,
-O3.3-1,2025-Q3,TSV,total,All,0.0,,,,,,,2025-Q3,,
-O3.3-1,2025-Q4,TSV,total,All,0.0,,,,,,,2025-Q4,,
-O3.3-1,2026-Q1,TSV,total,All,0.0,,,,,,,2026-Q1,,
-O3.3-1,2026-Q2,TSV,total,All,0.0,,,,,,,2026-Q2,,
-O3.3-1,2026-Q3,TSV,total,All,0.0,,,,,,,2026-Q3,,
-O3.3-2,2025-Q1,ALL,total,All,2.0,0,4.0676,50,100,0.02,0.4917,2025-Q1,off_track,Off track
-O3.3-2,2025-Q2,ALL,total,All,10.0,0,8.2267,50,100,0.1,1.2156,2025-Q2,on_track,On track
-O3.3-2,2025-Q3,ALL,total,All,12.0,0,12.4314,50,100,0.12,0.9653,2025-Q3,on_track,On track
-O3.3-2,2025-Q4,ALL,total,All,19.0,0,16.6362,50,100,0.19,1.1421,2025-Q4,on_track,On track
-O3.3-2,2026-Q1,ALL,total,All,22.0,0,20.7495,50,100,0.22,1.0603,2026-Q1,on_track,On track
-O3.3-2,2026-Q2,ALL,total,All,29.0,0,24.9086,50,100,0.29,1.1643,2026-Q2,on_track,On track
-O3.3-2,2026-Q3,ALL,total,All,29.0,0,29.1133,50,100,0.29,0.9961,2026-Q3,on_track,On track
-O3.3-2,2025-Q1,ALL,sex,Female,0.0,0,,50,100,,,2025-Q1,,
-O3.3-2,2025-Q2,ALL,sex,Female,2.0,0,,50,100,,,2025-Q2,,
-O3.3-2,2025-Q3,ALL,sex,Female,2.0,0,,50,100,,,2025-Q3,,
-O3.3-2,2025-Q4,ALL,sex,Female,5.0,0,,50,100,,,2025-Q4,,
-O3.3-2,2026-Q1,ALL,sex,Female,6.0,0,,50,100,,,2026-Q1,,
-O3.3-2,2026-Q2,ALL,sex,Female,9.0,0,,50,100,,,2026-Q2,,
-O3.3-2,2026-Q3,ALL,sex,Female,9.0,0,,50,100,,,2026-Q3,,
-O3.3-2,2025-Q1,ALL,sex,Male,2.0,0,,50,100,,,2025-Q1,,
-O3.3-2,2025-Q2,ALL,sex,Male,8.0,0,,50,100,,,2025-Q2,,
-O3.3-2,2025-Q3,ALL,sex,Male,10.0,0,,50,100,,,2025-Q3,,
-O3.3-2,2025-Q4,ALL,sex,Male,14.0,0,,50,100,,,2025-Q4,,
-O3.3-2,2026-Q1,ALL,sex,Male,16.0,0,,50,100,,,2026-Q1,,
-O3.3-2,2026-Q2,ALL,sex,Male,20.0,0,,50,100,,,2026-Q2,,
-O3.3-2,2026-Q3,ALL,sex,Male,20.0,0,,50,100,,,2026-Q3,,
-O3.3-2,2025-Q1,ALL,youth,Youth,0.0,0,,50,100,,,2025-Q1,,
-O3.3-2,2025-Q2,ALL,youth,Youth,2.0,0,,50,100,,,2025-Q2,,
-O3.3-2,2025-Q3,ALL,youth,Youth,2.0,0,,50,100,,,2025-Q3,,
-O3.3-2,2025-Q4,ALL,youth,Youth,5.0,0,,50,100,,,2025-Q4,,
-O3.3-2,2026-Q1,ALL,youth,Youth,5.0,0,,50,100,,,2026-Q1,,
-O3.3-2,2026-Q2,ALL,youth,Youth,8.0,0,,50,100,,,2026-Q2,,
-O3.3-2,2026-Q3,ALL,youth,Youth,8.0,0,,50,100,,,2026-Q3,,
-O3.3-2,2025-Q1,MAU,total,All,1.0,,,,,,,2025-Q1,,
-O3.3-2,2025-Q2,MAU,total,All,5.0,,,,,,,2025-Q2,,
-O3.3-2,2025-Q3,MAU,total,All,6.0,,,,,,,2025-Q3,,
-O3.3-2,2025-Q4,MAU,total,All,10.0,,,,,,,2025-Q4,,
-O3.3-2,2026-Q1,MAU,total,All,12.0,,,,,,,2026-Q1,,
-O3.3-2,2026-Q2,MAU,total,All,15.0,,,,,,,2026-Q2,,
-O3.3-2,2026-Q3,MAU,total,All,15.0,,,,,,,2026-Q3,,
-O3.3-2,2025-Q1,MAU,sex,Female,0.0,,,,,,,2025-Q1,,
-O3.3-2,2025-Q2,MAU,sex,Female,1.0,,,,,,,2025-Q2,,
-O3.3-2,2025-Q3,MAU,sex,Female,1.0,,,,,,,2025-Q3,,
-O3.3-2,2025-Q4,MAU,sex,Female,3.0,,,,,,,2025-Q4,,
-O3.3-2,2026-Q1,MAU,sex,Female,3.0,,,,,,,2026-Q1,,
-O3.3-2,2026-Q2,MAU,sex,Female,4.0,,,,,,,2026-Q2,,
-O3.3-2,2026-Q3,MAU,sex,Female,4.0,,,,,,,2026-Q3,,
-O3.3-2,2025-Q1,MAU,sex,Male,1.0,,,,,,,2025-Q1,,
-O3.3-2,2025-Q2,MAU,sex,Male,4.0,,,,,,,2025-Q2,,
-O3.3-2,2025-Q3,MAU,sex,Male,5.0,,,,,,,2025-Q3,,
-O3.3-2,2025-Q4,MAU,sex,Male,7.0,,,,,,,2025-Q4,,
-O3.3-2,2026-Q1,MAU,sex,Male,9.0,,,,,,,2026-Q1,,
-O3.3-2,2026-Q2,MAU,sex,Male,11.0,,,,,,,2026-Q2,,
-O3.3-2,2026-Q3,MAU,sex,Male,11.0,,,,,,,2026-Q3,,
-O3.3-2,2025-Q1,MAU,youth,Youth,0.0,,,,,,,2025-Q1,,
-O3.3-2,2025-Q2,MAU,youth,Youth,1.0,,,,,,,2025-Q2,,
-O3.3-2,2025-Q3,MAU,youth,Youth,1.0,,,,,,,2025-Q3,,
-O3.3-2,2025-Q4,MAU,youth,Youth,3.0,,,,,,,2025-Q4,,
-O3.3-2,2026-Q1,MAU,youth,Youth,3.0,,,,,,,2026-Q1,,
-O3.3-2,2026-Q2,MAU,youth,Youth,4.0,,,,,,,2026-Q2,,
-O3.3-2,2026-Q3,MAU,youth,Youth,4.0,,,,,,,2026-Q3,,
-O3.3-2,2025-Q1,TSV,total,All,1.0,,,,,,,2025-Q1,,
-O3.3-2,2025-Q2,TSV,total,All,5.0,,,,,,,2025-Q2,,
-O3.3-2,2025-Q3,TSV,total,All,6.0,,,,,,,2025-Q3,,
-O3.3-2,2025-Q4,TSV,total,All,9.0,,,,,,,2025-Q4,,
-O3.3-2,2026-Q1,TSV,total,All,10.0,,,,,,,2026-Q1,,
-O3.3-2,2026-Q2,TSV,total,All,14.0,,,,,,,2026-Q2,,
-O3.3-2,2026-Q3,TSV,total,All,14.0,,,,,,,2026-Q3,,
-O3.3-2,2025-Q1,TSV,sex,Female,0.0,,,,,,,2025-Q1,,
-O3.3-2,2025-Q2,TSV,sex,Female,1.0,,,,,,,2025-Q2,,
-O3.3-2,2025-Q3,TSV,sex,Female,1.0,,,,,,,2025-Q3,,
-O3.3-2,2025-Q4,TSV,sex,Female,2.0,,,,,,,2025-Q4,,
-O3.3-2,2026-Q1,TSV,sex,Female,3.0,,,,,,,2026-Q1,,
-O3.3-2,2026-Q2,TSV,sex,Female,5.0,,,,,,,2026-Q2,,
-O3.3-2,2026-Q3,TSV,sex,Female,5.0,,,,,,,2026-Q3,,
-O3.3-2,2025-Q1,TSV,sex,Male,1.0,,,,,,,2025-Q1,,
-O3.3-2,2025-Q2,TSV,sex,Male,4.0,,,,,,,2025-Q2,,
-O3.3-2,2025-Q3,TSV,sex,Male,5.0,,,,,,,2025-Q3,,
-O3.3-2,2025-Q4,TSV,sex,Male,7.0,,,,,,,2025-Q4,,
-O3.3-2,2026-Q1,TSV,sex,Male,7.0,,,,,,,2026-Q1,,
-O3.3-2,2026-Q2,TSV,sex,Male,9.0,,,,,,,2026-Q2,,
-O3.3-2,2026-Q3,TSV,sex,Male,9.0,,,,,,,2026-Q3,,
-O3.3-2,2025-Q1,TSV,youth,Youth,0.0,,,,,,,2025-Q1,,
-O3.3-2,2025-Q2,TSV,youth,Youth,1.0,,,,,,,2025-Q2,,
-O3.3-2,2025-Q3,TSV,youth,Youth,1.0,,,,,,,2025-Q3,,
-O3.3-2,2025-Q4,TSV,youth,Youth,2.0,,,,,,,2025-Q4,,
-O3.3-2,2026-Q1,TSV,youth,Youth,2.0,,,,,,,2026-Q1,,
-O3.3-2,2026-Q2,TSV,youth,Youth,4.0,,,,,,,2026-Q2,,
-O3.3-2,2026-Q3,TSV,youth,Youth,4.0,,,,,,,2026-Q3,,
-IMP-3,2026-Q3,ALL,total,All,,,,,,,,,no_data,No data yet
+indicator_code,period,landscape,value,entries_value,verified,women,men,youth,ip,sex_coverage,youth_coverage,baseline,expected,target2026,milestone_2027,target_2030,pct_of_target,ratio_to_expected,obs_period,status,status_label
+IMP-1,Y1-Q4,ALL,30.46,30.46,N,,,,,,,,,,,,,,Y1-Q4,project_level,Judged project-wide
+IMP-1,Y2-Q1,ALL,30.46,30.46,N,,,,,,,,,,,,,,Y1-Q4,project_level,Judged project-wide
+IMP-1,Y2-Q2,ALL,30.46,30.46,N,,,,,,,,,,,,,,Y1-Q4,project_level,Judged project-wide
+IMP-1,Y1-Q4,MAU,41.24,41.24,N,,,,,,,41,45.333333333333336,,,66,0.009600000000000079,0.055384615384615817,Y1-Q4,off_track,Off track
+IMP-1,Y2-Q1,MAU,41.24,41.24,N,,,,,,,41,45.333333333333336,,,66,0.009600000000000079,0.055384615384615817,Y1-Q4,off_track,Off track
+IMP-1,Y2-Q2,MAU,41.24,41.24,N,,,,,,,41,45.333333333333336,,,66,0.009600000000000079,0.055384615384615817,Y1-Q4,off_track,Off track
+IMP-1,Y1-Q4,TSV,19.68,19.68,N,,,,,,,20,21.733333333333334,,,30,-0.03200000000000003,-0.18461538461538468,Y1-Q4,off_track,Off track
+IMP-1,Y2-Q1,TSV,19.68,19.68,N,,,,,,,20,21.733333333333334,,,30,-0.03200000000000003,-0.18461538461538468,Y1-Q4,off_track,Off track
+IMP-1,Y2-Q2,TSV,19.68,19.68,N,,,,,,,20,21.733333333333334,,,30,-0.03200000000000003,-0.18461538461538468,Y1-Q4,off_track,Off track
+IMP-2,Y1-Q4,ALL,14.28,14.28,N,,,,,,,14.5,12.868525896414342,,10,5,0.023157894736842172,0.13484737484737516,Y1-Q4,off_track,Off track
+IMP-2,Y2-Q1,ALL,14.28,14.28,N,,,,,,,14.5,12.868525896414342,,10,5,0.023157894736842172,0.13484737484737516,Y1-Q4,off_track,Off track
+IMP-2,Y2-Q2,ALL,14.28,14.28,N,,,,,,,14.5,12.868525896414342,,10,5,0.023157894736842172,0.13484737484737516,Y1-Q4,off_track,Off track
+IMP-2,Y1-Q4,MAU,14.28,14.28,N,,,,,,,,,,,,,,Y1-Q4,project_level,Judged project-wide
+IMP-2,Y2-Q1,MAU,14.28,14.28,N,,,,,,,,,,,,,,Y1-Q4,project_level,Judged project-wide
+IMP-2,Y2-Q2,MAU,14.28,14.28,N,,,,,,,,,,,,,,Y1-Q4,project_level,Judged project-wide
+IMP-4,Y1-Q1,ALL,2.0,2.0,N,,,,,,,,,,,,,,,project_level,Judged project-wide
+IMP-4,Y1-Q2,ALL,4.0,4.0,N,,,,,,,,,,,,,,,project_level,Judged project-wide
+IMP-4,Y1-Q3,ALL,6.0,6.0,N,,,,,,,,,,,,,,,project_level,Judged project-wide
+IMP-4,Y1-Q4,ALL,8.0,8.0,N,,,,,,,,,,,,,,,project_level,Judged project-wide
+IMP-4,Y2-Q1,ALL,8.0,8.0,N,,,,,,,,,,,,,,,project_level,Judged project-wide
+IMP-4,Y2-Q2,ALL,8.0,8.0,N,,,,,,,,,,,,,,,project_level,Judged project-wide
+IMP-4,Y1-Q1,MAU,1.0,1.0,N,,,,,,,,,,,,,,,partial,12 months incomplete
+IMP-4,Y1-Q2,MAU,2.0,2.0,N,,,,,,,,,,,,,,,partial,12 months incomplete
+IMP-4,Y1-Q3,MAU,3.0,3.0,N,,,,,,,,,,,,,,,partial,12 months incomplete
+IMP-4,Y1-Q4,MAU,4.0,4.0,N,,,,,,,,,,,,,,,baseline_tbd,Baseline TBD
+IMP-4,Y2-Q1,MAU,4.0,4.0,N,,,,,,,,,,,,,,,baseline_tbd,Baseline TBD
+IMP-4,Y2-Q2,MAU,4.0,4.0,N,,,,,,,,,,,,,,,baseline_tbd,Baseline TBD
+IMP-4,Y1-Q1,TSV,1.0,1.0,N,,,,,,,3,,,,,,,,partial,12 months incomplete
+IMP-4,Y1-Q2,TSV,2.0,2.0,N,,,,,,,3,,,,,,,,partial,12 months incomplete
+IMP-4,Y1-Q3,TSV,3.0,3.0,N,,,,,,,3,,,,,,,,partial,12 months incomplete
+IMP-4,Y1-Q4,TSV,4.0,4.0,N,,,,,,,3,,,,,,,,target_tbd,Target TBD
+IMP-4,Y2-Q1,TSV,4.0,4.0,N,,,,,,,3,,,,,,,,target_tbd,Target TBD
+IMP-4,Y2-Q2,TSV,4.0,4.0,N,,,,,,,3,,,,,,,,target_tbd,Target TBD
+SO1-1.4,Y1-Q1,ALL,900000.0,900000.0,N,,,,,,,0,1285714.2857142857,,,30000000,0.03,0.7000000000000001,,at_risk,At risk
+SO1-1.4,Y1-Q2,ALL,1820000.0,1820000.0,N,,,,,,,0,2600000.0,,,30000000,0.06066666666666667,0.7,,at_risk,At risk
+SO1-1.4,Y1-Q3,ALL,2740000.0,2740000.0,N,,,,,,,0,3914285.714285714,,,30000000,0.09133333333333334,0.7000000000000001,,at_risk,At risk
+SO1-1.4,Y1-Q4,ALL,3640000.0,3640000.0,N,,,,,,,0,5200000.0,,,30000000,0.12133333333333333,0.7,,at_risk,At risk
+SO1-1.4,Y2-Q1,ALL,4550000.0,4550000.0,N,,,,,,,0,6500000.0,,,30000000,0.15166666666666667,0.7,,at_risk,At risk
+SO1-1.4,Y2-Q2,ALL,5470000.0,5470000.0,N,,,,,,,0,7814285.714285715,,,30000000,0.18233333333333332,0.7,,at_risk,At risk
+SO2-1,Y1-Q4,ALL,27.94,27.94,N,,,,,,,,,,,,,,Y1-Q4,project_level,Judged project-wide
+SO2-1,Y2-Q1,ALL,27.94,27.94,N,,,,,,,,,,,,,,Y1-Q4,project_level,Judged project-wide
+SO2-1,Y2-Q2,ALL,27.94,27.94,N,,,,,,,,,,,,,,Y1-Q4,project_level,Judged project-wide
+SO2-1,Y1-Q4,MAU,31.35,31.35,N,,,,,,,29.7,28.018666666666665,,,20,-0.17010309278350538,-0.9813639968279149,Y1-Q4,off_track,Off track
+SO2-1,Y2-Q1,MAU,31.35,31.35,N,,,,,,,29.7,28.018666666666665,,,20,-0.17010309278350538,-0.9813639968279149,Y1-Q4,off_track,Off track
+SO2-1,Y2-Q2,MAU,31.35,31.35,N,,,,,,,29.7,28.018666666666665,,,20,-0.17010309278350538,-0.9813639968279149,Y1-Q4,off_track,Off track
+SO2-1,Y1-Q4,TSV,24.53,24.53,N,,,,,,,24.9,23.010666666666665,,,14,0.03394495412844014,0.19583627381792387,Y1-Q4,off_track,Off track
+SO2-1,Y2-Q1,TSV,24.53,24.53,N,,,,,,,24.9,23.010666666666665,,,14,0.03394495412844014,0.19583627381792387,Y1-Q4,off_track,Off track
+SO2-1,Y2-Q2,TSV,24.53,24.53,N,,,,,,,24.9,23.010666666666665,,,14,0.03394495412844014,0.19583627381792387,Y1-Q4,off_track,Off track
+SO2-2,Y1-Q1,ALL,55.0,55.0,N,,,,,,,,,,,,,,,project_level,Judged project-wide
+SO2-2,Y1-Q2,ALL,98.0,98.0,N,,,,,,,,,,,,,,,project_level,Judged project-wide
+SO2-2,Y1-Q3,ALL,141.0,141.0,N,,,,,,,,,,,,,,,project_level,Judged project-wide
+SO2-2,Y1-Q4,ALL,183.0,183.0,N,,,,,,,,,,,,,,,project_level,Judged project-wide
+SO2-2,Y2-Q1,ALL,163.0,163.0,N,,,,,,,,,,,,,,,project_level,Judged project-wide
+SO2-2,Y2-Q2,ALL,166.0,166.0,N,,,,,,,,,,,,,,,project_level,Judged project-wide
+SO2-2,Y1-Q1,MAU,54.0,54.0,N,,,,,,,763,,,,300,,,,partial,12 months incomplete
+SO2-2,Y1-Q2,MAU,96.0,96.0,N,,,,,,,763,,,,300,,,,partial,12 months incomplete
+SO2-2,Y1-Q3,MAU,138.0,138.0,N,,,,,,,763,,,,300,,,,partial,12 months incomplete
+SO2-2,Y1-Q4,MAU,179.0,179.0,N,,,,,,,763,682.7466666666667,,,300,1.2613390928725703,,,target_met,Target met
+SO2-2,Y2-Q1,MAU,159.0,159.0,N,,,,,,,763,662.6833333333334,,,300,1.304535637149028,,,target_met,Target met
+SO2-2,Y2-Q2,MAU,162.0,162.0,N,,,,,,,763,642.3995238095238,,,300,1.2980561555075594,,,target_met,Target met
+SO2-2,Y1-Q1,TSV,1.0,1.0,N,,,,,,,10,,,,2,,,,partial,12 months incomplete
+SO2-2,Y1-Q2,TSV,2.0,2.0,N,,,,,,,10,,,,2,,,,partial,12 months incomplete
+SO2-2,Y1-Q3,TSV,3.0,3.0,N,,,,,,,10,,,,2,,,,partial,12 months incomplete
+SO2-2,Y1-Q4,TSV,4.0,4.0,N,,,,,,,10,8.613333333333333,,,2,0.75,4.326923076923077,,on_track,On track
+SO2-2,Y2-Q1,TSV,4.0,4.0,N,,,,,,,10,8.266666666666666,,,2,0.75,3.4615384615384595,,on_track,On track
+SO2-2,Y2-Q2,TSV,4.0,4.0,N,,,,,,,10,7.916190476190476,,,2,0.75,2.879341864716636,,on_track,On track
+SO2-4,Y1-Q4,ALL,0.0,0.0,N,,,,,,,0,,,,-25,,,Y1-Q4,baseline_only,Baseline only
+SO2-4,Y2-Q1,ALL,0.0,0.0,N,,,,,,,0,,,,-25,,,Y1-Q4,baseline_only,Baseline only
+SO2-4,Y2-Q2,ALL,0.0,0.0,N,,,,,,,0,,,,-25,,,Y1-Q4,baseline_only,Baseline only
+SO2-4,Y1-Q4,MAU,0.0,0.0,N,,,,,,,,,,,,,,Y1-Q4,project_level,Judged project-wide
+SO2-4,Y2-Q1,MAU,0.0,0.0,N,,,,,,,,,,,,,,Y1-Q4,project_level,Judged project-wide
+SO2-4,Y2-Q2,MAU,0.0,0.0,N,,,,,,,,,,,,,,Y1-Q4,project_level,Judged project-wide
+SO2-4,Y1-Q4,TSV,0.0,0.0,N,,,,,,,,,,,,,,Y1-Q4,project_level,Judged project-wide
+SO2-4,Y2-Q1,TSV,0.0,0.0,N,,,,,,,,,,,,,,Y1-Q4,project_level,Judged project-wide
+SO2-4,Y2-Q2,TSV,0.0,0.0,N,,,,,,,,,,,,,,Y1-Q4,project_level,Judged project-wide
+SO3-2,Y1-Q1,ALL,9.0,9.0,N,5.0,4.0,4.0,1.0,1.0,1.0,0,8.96414342629482,,100,300,0.03,1.004,,on_track,On track
+SO3-2,Y1-Q2,ALL,19.0,19.0,N,10.0,9.0,7.0,2.0,1.0,1.0,0,18.127490039840637,,100,300,0.06333333333333334,1.048131868131868,,on_track,On track
+SO3-2,Y1-Q3,ALL,29.0,29.0,N,10.0,9.0,9.0,2.0,0.655,1.0,0,27.290836653386453,,100,300,0.09666666666666666,1.0626277372262773,,on_track,On track
+SO3-2,Y1-Q4,ALL,38.0,38.0,N,10.0,9.0,11.0,2.0,0.5,1.0,0,36.254980079681275,,100,300,0.12666666666666668,1.048131868131868,,on_track,On track
+SO3-2,Y2-Q1,ALL,48.0,48.0,N,16.0,13.0,14.0,2.0,0.604,1.0,0,45.31872509960159,,100,300,0.16,1.059164835164835,,on_track,On track
+SO3-2,Y2-Q2,ALL,57.0,57.0,N,21.0,17.0,16.0,3.0,0.667,1.0,0,54.48207171314741,,100,300,0.19,1.046215722120658,,on_track,On track
+SO3-2,Y1-Q1,MAU,9.0,9.0,N,5.0,4.0,4.0,1.0,1.0,1.0,,,,,,,,,project_level,Judged project-wide
+SO3-2,Y1-Q2,MAU,9.0,9.0,N,5.0,4.0,4.0,1.0,1.0,1.0,,,,,,,,,project_level,Judged project-wide
+SO3-2,Y1-Q3,MAU,9.0,9.0,N,5.0,4.0,4.0,1.0,1.0,1.0,,,,,,,,,project_level,Judged project-wide
+SO3-2,Y1-Q4,MAU,18.0,18.0,N,5.0,4.0,6.0,1.0,0.5,1.0,,,,,,,,,project_level,Judged project-wide
+SO3-2,Y2-Q1,MAU,28.0,28.0,N,11.0,8.0,9.0,1.0,0.679,1.0,,,,,,,,,project_level,Judged project-wide
+SO3-2,Y2-Q2,MAU,28.0,28.0,N,11.0,8.0,9.0,1.0,0.679,1.0,,,,,,,,,project_level,Judged project-wide
+SO3-2,Y1-Q2,TSV,10.0,10.0,N,5.0,5.0,3.0,1.0,1.0,1.0,,,,,,,,,project_level,Judged project-wide
+SO3-2,Y1-Q3,TSV,20.0,20.0,N,5.0,5.0,5.0,1.0,0.5,1.0,,,,,,,,,project_level,Judged project-wide
+SO3-2,Y1-Q4,TSV,20.0,20.0,N,5.0,5.0,5.0,1.0,0.5,1.0,,,,,,,,,project_level,Judged project-wide
+SO3-2,Y2-Q1,TSV,20.0,20.0,N,5.0,5.0,5.0,1.0,0.5,1.0,,,,,,,,,project_level,Judged project-wide
+SO3-2,Y2-Q2,TSV,29.0,29.0,N,10.0,9.0,7.0,2.0,0.655,1.0,,,,,,,,,project_level,Judged project-wide
+SO3-3,Y1-Q1,ALL,450000.0,450000.0,N,,,,,,,0,428571.4285714286,,,10000000,0.045,1.05,,on_track,On track
+SO3-3,Y1-Q2,ALL,910000.0,910000.0,N,,,,,,,0,866666.6666666666,,,10000000,0.091,1.05,,on_track,On track
+SO3-3,Y1-Q3,ALL,1370000.0,1370000.0,N,,,,,,,0,1304761.9047619049,,,10000000,0.137,1.0499999999999998,,on_track,On track
+SO3-3,Y1-Q4,ALL,1820000.0,1820000.0,N,,,,,,,0,1733333.3333333333,,,10000000,0.182,1.05,,on_track,On track
+SO3-3,Y2-Q1,ALL,2275000.0,2275000.0,N,,,,,,,0,2166666.6666666665,,,10000000,0.2275,1.05,,on_track,On track
+SO3-3,Y2-Q2,ALL,2735000.0,2735000.0,N,,,,,,,0,2604761.904761905,,,10000000,0.2735,1.05,,on_track,On track
+SO3-3,Y1-Q1,MAU,450000.0,450000.0,N,,,,,,,,,,,,,,,project_level,Judged project-wide
+SO3-3,Y1-Q2,MAU,450000.0,450000.0,N,,,,,,,,,,,,,,,project_level,Judged project-wide
+SO3-3,Y1-Q3,MAU,910000.0,910000.0,N,,,,,,,,,,,,,,,project_level,Judged project-wide
+SO3-3,Y1-Q4,MAU,1360000.0,1360000.0,N,,,,,,,,,,,,,,,project_level,Judged project-wide
+SO3-3,Y2-Q1,MAU,1815000.0,1815000.0,N,,,,,,,,,,,,,,,project_level,Judged project-wide
+SO3-3,Y2-Q2,MAU,2275000.0,2275000.0,N,,,,,,,,,,,,,,,project_level,Judged project-wide
+SO3-3,Y1-Q2,TSV,460000.0,460000.0,N,,,,,,,,,,,,,,,project_level,Judged project-wide
+SO3-3,Y1-Q3,TSV,460000.0,460000.0,N,,,,,,,,,,,,,,,project_level,Judged project-wide
+SO3-3,Y1-Q4,TSV,460000.0,460000.0,N,,,,,,,,,,,,,,,project_level,Judged project-wide
+SO3-3,Y2-Q1,TSV,460000.0,460000.0,N,,,,,,,,,,,,,,,project_level,Judged project-wide
+SO3-3,Y2-Q2,TSV,460000.0,460000.0,N,,,,,,,,,,,,,,,project_level,Judged project-wide
+O1.1-1,Y1-Q1,ALL,1.0,1.0,N,,,,,,,0,1.1653386454183268,,13,13,0.07692307692307693,0.8581196581196581,,at_risk,At risk
+O1.1-1,Y1-Q2,ALL,2.0,2.0,N,,,,,,,0,2.356573705179283,,13,13,0.15384615384615385,0.8486897717666948,,at_risk,At risk
+O1.1-1,Y1-Q3,ALL,2.0,2.0,N,,,,,,,0,3.547808764940239,,13,13,0.15384615384615385,0.5637282425603594,,off_track,Off track
+O1.1-1,Y1-Q4,ALL,3.0,3.0,N,,,,,,,0,4.713147410358566,,13,13,0.23076923076923078,0.6365173288250211,,at_risk,At risk
+O1.1-1,Y2-Q1,ALL,4.0,4.0,N,,,,,,,0,5.8914342629482075,,13,13,0.3076923076923077,0.6789518174133559,,at_risk,At risk
+O1.1-1,Y2-Q2,ALL,5.0,5.0,N,,,,,,,0,7.0826693227091635,,13,13,0.38461538461538464,0.7059485304457882,,at_risk,At risk
+O1.1-1,Y2-Q1,MAU,1.0,1.0,N,,,,,,,,,,,,,,,project_level,Judged project-wide
+O1.1-1,Y2-Q2,MAU,2.0,2.0,N,,,,,,,,,,,,,,,project_level,Judged project-wide
+O1.1-1,Y1-Q1,TSV,1.0,1.0,N,,,,,,,,,,,,,,,project_level,Judged project-wide
+O1.1-1,Y1-Q2,TSV,2.0,2.0,N,,,,,,,,,,,,,,,project_level,Judged project-wide
+O1.1-1,Y1-Q3,TSV,2.0,2.0,N,,,,,,,,,,,,,,,project_level,Judged project-wide
+O1.1-1,Y1-Q4,TSV,3.0,3.0,N,,,,,,,,,,,,,,,project_level,Judged project-wide
+O1.1-1,Y2-Q1,TSV,3.0,3.0,N,,,,,,,,,,,,,,,project_level,Judged project-wide
+O1.1-1,Y2-Q2,TSV,3.0,3.0,N,,,,,,,,,,,,,,,project_level,Judged project-wide
+O1.1-2,Y1-Q1,ALL,9.0,9.0,N,4.0,5.0,2.0,1.0,1.0,1.0,0,13.44621513944223,,150,300,0.03,0.6693333333333333,,at_risk,At risk
+O1.1-2,Y1-Q2,ALL,19.0,19.0,N,4.0,5.0,4.0,2.0,0.474,1.0,0,27.191235059760956,,150,300,0.06333333333333334,0.6987545787545788,,at_risk,At risk
+O1.1-2,Y1-Q3,ALL,29.0,29.0,N,8.0,11.0,6.0,3.0,0.655,1.0,0,40.93625498007968,,150,300,0.09666666666666666,0.7084184914841849,,at_risk,At risk
+O1.1-2,Y1-Q4,ALL,38.0,38.0,N,13.0,15.0,10.0,3.0,0.737,1.0,0,54.38247011952191,,150,300,0.12666666666666668,0.6987545787545788,,at_risk,At risk
+O1.1-2,Y2-Q1,ALL,48.0,48.0,N,17.0,21.0,12.0,4.0,0.792,1.0,0,67.9780876494024,,150,300,0.16,0.70610989010989,,at_risk,At risk
+O1.1-2,Y2-Q2,ALL,57.0,57.0,N,21.0,26.0,14.0,4.0,0.825,1.0,0,81.72310756972112,,150,300,0.19,0.6974771480804387,,at_risk,At risk
+O1.1-2,Y1-Q2,MAU,10.0,10.0,N,,,2.0,1.0,0.0,1.0,,,,,,,,,project_level,Judged project-wide
+O1.1-2,Y1-Q3,MAU,10.0,10.0,N,,,2.0,1.0,0.0,1.0,,,,,,,,,project_level,Judged project-wide
+O1.1-2,Y1-Q4,MAU,19.0,19.0,N,5.0,4.0,6.0,1.0,0.474,1.0,,,,,,,,,project_level,Judged project-wide
+O1.1-2,Y2-Q1,MAU,29.0,29.0,N,9.0,10.0,8.0,2.0,0.655,1.0,,,,,,,,,project_level,Judged project-wide
+O1.1-2,Y2-Q2,MAU,29.0,29.0,N,9.0,10.0,8.0,2.0,0.655,1.0,,,,,,,,,project_level,Judged project-wide
+O1.1-2,Y1-Q1,TSV,9.0,9.0,N,4.0,5.0,2.0,1.0,1.0,1.0,,,,,,,,,project_level,Judged project-wide
+O1.1-2,Y1-Q2,TSV,9.0,9.0,N,4.0,5.0,2.0,1.0,1.0,1.0,,,,,,,,,project_level,Judged project-wide
+O1.1-2,Y1-Q3,TSV,19.0,19.0,N,8.0,11.0,4.0,2.0,1.0,1.0,,,,,,,,,project_level,Judged project-wide
+O1.1-2,Y1-Q4,TSV,19.0,19.0,N,8.0,11.0,4.0,2.0,1.0,1.0,,,,,,,,,project_level,Judged project-wide
+O1.1-2,Y2-Q1,TSV,19.0,19.0,N,8.0,11.0,4.0,2.0,1.0,1.0,,,,,,,,,project_level,Judged project-wide
+O1.1-2,Y2-Q2,TSV,28.0,28.0,N,12.0,16.0,6.0,2.0,1.0,1.0,,,,,,,,,project_level,Judged project-wide
+O1.1-3,Y1-Q1,ALL,150.0,150.0,N,70.0,80.0,55.0,5.0,1.0,1.0,0,214.28571428571428,,,5000,0.03,0.7000000000000001,,at_risk,At risk
+O1.1-3,Y1-Q2,ALL,303.0,303.0,N,133.0,170.0,121.0,13.0,1.0,1.0,0,433.3333333333333,,,5000,0.0606,0.6992307692307692,,at_risk,At risk
+O1.1-3,Y1-Q3,ALL,457.0,457.0,N,199.0,258.0,180.0,16.0,1.0,1.0,0,652.3809523809524,,,5000,0.0914,0.7005109489051095,,at_risk,At risk
+O1.1-3,Y1-Q4,ALL,607.0,607.0,N,278.0,329.0,252.0,20.0,1.0,1.0,0,866.6666666666666,,,5000,0.1214,0.7003846153846154,,at_risk,At risk
+O1.1-3,Y2-Q1,ALL,758.0,758.0,N,335.0,423.0,285.0,24.0,1.0,1.0,0,1083.3333333333333,,,5000,0.1516,0.6996923076923077,,at_risk,At risk
+O1.1-3,Y2-Q2,ALL,912.0,912.0,N,423.0,489.0,349.0,34.0,1.0,1.0,0,1302.3809523809523,,,5000,0.1824,0.700255941499086,,at_risk,At risk
+O1.1-3,Y1-Q1,MAU,150.0,150.0,N,70.0,80.0,55.0,5.0,1.0,1.0,,,,,,,,,project_level,Judged project-wide
+O1.1-3,Y1-Q2,MAU,303.0,303.0,N,133.0,170.0,121.0,13.0,1.0,1.0,,,,,,,,,project_level,Judged project-wide
+O1.1-3,Y1-Q3,MAU,457.0,457.0,N,199.0,258.0,180.0,16.0,1.0,1.0,,,,,,,,,project_level,Judged project-wide
+O1.1-3,Y1-Q4,MAU,457.0,457.0,N,199.0,258.0,180.0,16.0,1.0,1.0,,,,,,,,,project_level,Judged project-wide
+O1.1-3,Y2-Q1,MAU,608.0,608.0,N,256.0,352.0,213.0,20.0,1.0,1.0,,,,,,,,,project_level,Judged project-wide
+O1.1-3,Y2-Q2,MAU,608.0,608.0,N,256.0,352.0,213.0,20.0,1.0,1.0,,,,,,,,,project_level,Judged project-wide
+O1.1-3,Y1-Q4,TSV,150.0,150.0,N,79.0,71.0,72.0,4.0,1.0,1.0,,,,,,,,,project_level,Judged project-wide
+O1.1-3,Y2-Q1,TSV,150.0,150.0,N,79.0,71.0,72.0,4.0,1.0,1.0,,,,,,,,,project_level,Judged project-wide
+O1.1-3,Y2-Q2,TSV,304.0,304.0,N,167.0,137.0,136.0,14.0,1.0,1.0,,,,,,,,,project_level,Judged project-wide
+O1.2-1,Y1-Q1,ALL,1.0,1.0,N,,,,,,,1,1.1792828685258965,,3,3,0.0,0.0,,off_track,Off track
+O1.2-1,Y1-Q2,ALL,1.0,1.0,N,,,,,,,1,1.3625498007968129,,3,3,0.0,0.0,,off_track,Off track
+O1.2-1,Y1-Q3,ALL,1.0,1.0,N,,,,,,,1,1.545816733067729,,3,3,0.0,0.0,,off_track,Off track
+O1.2-1,Y1-Q4,ALL,2.0,2.0,N,,,,,,,1,1.7250996015936255,,3,3,0.5,1.379120879120879,,on_track,On track
+O1.2-1,Y2-Q1,ALL,2.0,2.0,N,,,,,,,1,1.906374501992032,,3,3,0.5,1.1032967032967032,,on_track,On track
+O1.2-1,Y2-Q2,ALL,2.0,2.0,N,,,,,,,1,2.089641434262948,,3,3,0.5,0.9177330895795247,,on_track,On track
+O1.2-2,Y1-Q1,ALL,2.0,2.0,N,,,,,,,0,1.6135458167330676,,18,30,0.06666666666666667,1.2395061728395063,,on_track,On track
+O1.2-2,Y1-Q2,ALL,4.0,4.0,N,,,,,,,0,3.262948207171315,,18,30,0.13333333333333333,1.2258852258852257,,on_track,On track
+O1.2-2,Y1-Q3,ALL,6.0,6.0,N,,,,,,,0,4.912350597609562,,18,30,0.2,1.221411192214112,,on_track,On track
+O1.2-2,Y1-Q4,ALL,8.0,8.0,N,,,,,,,0,6.52589641434263,,18,30,0.26666666666666666,1.2258852258852257,,on_track,On track
+O1.2-2,Y2-Q1,ALL,10.0,10.0,N,,,,,,,0,8.157370517928287,,18,30,0.3333333333333333,1.2258852258852257,,on_track,On track
+O1.2-2,Y2-Q2,ALL,12.0,12.0,N,,,,,,,0,9.806772908366534,,18,30,0.4,1.2236441194393661,,on_track,On track
+O1.2-3,Y1-Q4,ALL,32.3,32.3,N,,,,,,,32,32.17333333333333,,,33,0.29999999999999716,1.7307692307692275,Y1-Q4,on_track,On track
+O1.2-3,Y2-Q1,ALL,33.7,33.7,N,,,,,,,32,32.21666666666667,,,33,1.7000000000000028,,Y2-Q1,target_met,Target met
+O1.2-3,Y2-Q2,ALL,36.0,36.0,N,,,,,,,32,32.26047619047619,,,33,4.0,,Y2-Q2,target_met,Target met
+O1.3-1,Y1-Q1,ALL,94.0,94.0,N,41.0,53.0,41.0,2.0,1.0,1.0,0,89.64143426294821,,1000,2000,0.047,1.0486222222222221,,on_track,On track
+O1.3-1,Y1-Q2,ALL,190.0,190.0,N,77.0,113.0,78.0,4.0,1.0,1.0,0,181.27490039840637,,1000,2000,0.095,1.048131868131868,,on_track,On track
+O1.3-1,Y1-Q3,ALL,287.0,287.0,N,119.0,168.0,124.0,7.0,1.0,1.0,0,272.9083665338645,,1000,2000,0.1435,1.0516350364963505,,on_track,On track
+O1.3-1,Y1-Q4,ALL,381.0,381.0,N,175.0,206.0,148.0,16.0,1.0,1.0,0,362.54980079681275,,1000,2000,0.1905,1.05089010989011,,on_track,On track
+O1.3-1,Y2-Q1,ALL,476.0,476.0,N,219.0,257.0,175.0,24.0,1.0,1.0,0,453.18725099601596,,1000,2000,0.238,1.0503384615384614,,on_track,On track
+O1.3-1,Y2-Q2,ALL,572.0,572.0,N,265.0,307.0,209.0,26.0,1.0,1.0,0,544.8207171314741,,1000,2000,0.286,1.0498866544789762,,on_track,On track
+O1.3-1,Y1-Q2,MAU,96.0,96.0,N,36.0,60.0,37.0,2.0,1.0,1.0,,,,,,,,,project_level,Judged project-wide
+O1.3-1,Y1-Q3,MAU,96.0,96.0,N,36.0,60.0,37.0,2.0,1.0,1.0,,,,,,,,,project_level,Judged project-wide
+O1.3-1,Y1-Q4,MAU,190.0,190.0,N,92.0,98.0,61.0,11.0,1.0,1.0,,,,,,,,,project_level,Judged project-wide
+O1.3-1,Y2-Q1,MAU,285.0,285.0,N,136.0,149.0,88.0,19.0,1.0,1.0,,,,,,,,,project_level,Judged project-wide
+O1.3-1,Y2-Q2,MAU,381.0,381.0,N,182.0,199.0,122.0,21.0,1.0,1.0,,,,,,,,,project_level,Judged project-wide
+O1.3-1,Y1-Q1,TSV,94.0,94.0,N,41.0,53.0,41.0,2.0,1.0,1.0,,,,,,,,,project_level,Judged project-wide
+O1.3-1,Y1-Q2,TSV,94.0,94.0,N,41.0,53.0,41.0,2.0,1.0,1.0,,,,,,,,,project_level,Judged project-wide
+O1.3-1,Y1-Q3,TSV,191.0,191.0,N,83.0,108.0,87.0,5.0,1.0,1.0,,,,,,,,,project_level,Judged project-wide
+O1.3-1,Y1-Q4,TSV,191.0,191.0,N,83.0,108.0,87.0,5.0,1.0,1.0,,,,,,,,,project_level,Judged project-wide
+O1.3-1,Y2-Q1,TSV,191.0,191.0,N,83.0,108.0,87.0,5.0,1.0,1.0,,,,,,,,,project_level,Judged project-wide
+O1.3-1,Y2-Q2,TSV,191.0,191.0,N,83.0,108.0,87.0,5.0,1.0,1.0,,,,,,,,,project_level,Judged project-wide
+O1.3-2,Y1-Q3,ALL,1.0,1.0,N,,,,,,,0,0.545816733067729,,2,3,0.3333333333333333,1.832116788321168,,on_track,On track
+O1.3-2,Y1-Q4,ALL,1.0,1.0,N,,,,,,,0,0.7250996015936255,,2,3,0.3333333333333333,1.379120879120879,,on_track,On track
+O1.3-2,Y2-Q1,ALL,1.0,1.0,N,,,,,,,0,0.9063745019920318,,2,3,0.3333333333333333,1.1032967032967034,,on_track,On track
+O1.3-2,Y2-Q2,ALL,1.0,1.0,N,,,,,,,0,1.0896414342629481,,2,3,0.3333333333333333,0.9177330895795247,,on_track,On track
+O1.3-2,Y1-Q3,TSV,1.0,1.0,N,,,,,,,,,,,,,,,project_level,Judged project-wide
+O1.3-2,Y1-Q4,TSV,1.0,1.0,N,,,,,,,,,,,,,,,project_level,Judged project-wide
+O1.3-2,Y2-Q1,TSV,1.0,1.0,N,,,,,,,,,,,,,,,project_level,Judged project-wide
+O1.3-2,Y2-Q2,TSV,1.0,1.0,N,,,,,,,,,,,,,,,project_level,Judged project-wide
+O1.3-3,Y1-Q1,ALL,1.0,1.0,N,,,,,,,0,1.344621513944223,,15,15,0.06666666666666667,0.7437037037037038,,at_risk,At risk
+O1.3-3,Y1-Q2,ALL,2.0,2.0,N,,,,,,,0,2.7191235059760954,,15,15,0.13333333333333333,0.7355311355311356,,at_risk,At risk
+O1.3-3,Y1-Q3,ALL,4.0,4.0,N,,,,,,,0,4.0936254980079685,,15,15,0.26666666666666666,0.9771289537712895,,on_track,On track
+O1.3-3,Y1-Q4,ALL,5.0,5.0,N,,,,,,,0,5.438247011952191,,15,15,0.3333333333333333,0.9194139194139195,,on_track,On track
+O1.3-3,Y2-Q1,ALL,6.0,6.0,N,,,,,,,0,6.797808764940239,,15,15,0.4,0.8826373626373626,,at_risk,At risk
+O1.3-3,Y2-Q2,ALL,7.0,7.0,N,,,,,,,0,8.172310756972111,,15,15,0.4666666666666667,0.8565508836075564,,at_risk,At risk
+O1.3-3,Y1-Q1,MAU,1.0,1.0,N,,,,,,,,,,,,,,,project_level,Judged project-wide
+O1.3-3,Y1-Q2,MAU,2.0,2.0,N,,,,,,,,,,,,,,,project_level,Judged project-wide
+O1.3-3,Y1-Q3,MAU,4.0,4.0,N,,,,,,,,,,,,,,,project_level,Judged project-wide
+O1.3-3,Y1-Q4,MAU,4.0,4.0,N,,,,,,,,,,,,,,,project_level,Judged project-wide
+O1.3-3,Y2-Q1,MAU,4.0,4.0,N,,,,,,,,,,,,,,,project_level,Judged project-wide
+O1.3-3,Y2-Q2,MAU,4.0,4.0,N,,,,,,,,,,,,,,,project_level,Judged project-wide
+O1.3-3,Y1-Q4,TSV,1.0,1.0,N,,,,,,,,,,,,,,,project_level,Judged project-wide
+O1.3-3,Y2-Q1,TSV,2.0,2.0,N,,,,,,,,,,,,,,,project_level,Judged project-wide
+O1.3-3,Y2-Q2,TSV,3.0,3.0,N,,,,,,,,,,,,,,,project_level,Judged project-wide
+O2.1-1,Y1-Q4,ALL,1.0,1.0,N,,,,,,,0,0.7250996015936255,,2,2,0.5,1.379120879120879,,on_track,On track
+O2.1-1,Y2-Q1,ALL,1.0,1.0,N,,,,,,,0,0.9063745019920318,,2,2,0.5,1.1032967032967034,,on_track,On track
+O2.1-1,Y2-Q2,ALL,1.0,1.0,N,,,,,,,0,1.0896414342629481,,2,2,0.5,0.9177330895795247,,on_track,On track
+O2.1-1,Y1-Q4,TSV,1.0,1.0,N,,,,,,,,,,,,,,,project_level,Judged project-wide
+O2.1-1,Y2-Q1,TSV,1.0,1.0,N,,,,,,,,,,,,,,,project_level,Judged project-wide
+O2.1-1,Y2-Q2,TSV,1.0,1.0,N,,,,,,,,,,,,,,,project_level,Judged project-wide
+O2.1-2,Y1-Q1,ALL,1.0,1.0,N,,,,,,,0,0.6274900398406374,,7,13,0.07692307692307693,1.5936507936507938,,on_track,On track
+O2.1-2,Y1-Q2,ALL,1.0,1.0,N,,,,,,,0,1.2689243027888446,,7,13,0.07692307692307693,0.7880690737833596,,at_risk,At risk
+O2.1-2,Y1-Q3,ALL,2.0,2.0,N,,,,,,,0,1.9103585657370519,,7,13,0.15384615384615385,1.0469238790406674,,on_track,On track
+O2.1-2,Y1-Q4,ALL,2.0,2.0,N,,,,,,,0,2.537848605577689,,7,13,0.15384615384615385,0.7880690737833596,,at_risk,At risk
+O2.1-2,Y2-Q1,ALL,3.0,3.0,N,,,,,,,0,3.1723107569721116,,7,13,0.23076923076923078,0.9456828885400314,,on_track,On track
+O2.1-2,Y2-Q2,ALL,3.0,3.0,N,,,,,,,0,3.8137450199203187,,7,13,0.23076923076923078,0.7866283624967354,,at_risk,At risk
+O2.1-2,Y1-Q1,TSV,1.0,1.0,N,,,,,,,,,,,,,,,project_level,Judged project-wide
+O2.1-2,Y1-Q2,TSV,1.0,1.0,N,,,,,,,,,,,,,,,project_level,Judged project-wide
+O2.1-2,Y1-Q3,TSV,2.0,2.0,N,,,,,,,,,,,,,,,project_level,Judged project-wide
+O2.1-2,Y1-Q4,TSV,2.0,2.0,N,,,,,,,,,,,,,,,project_level,Judged project-wide
+O2.1-2,Y2-Q1,TSV,3.0,3.0,N,,,,,,,,,,,,,,,project_level,Judged project-wide
+O2.1-2,Y2-Q2,TSV,3.0,3.0,N,,,,,,,,,,,,,,,project_level,Judged project-wide
+O1.1-4,Y1-Q1,ALL,1.0,1.0,N,,,,,,,0,0.6274900398406374,,7,13,0.07692307692307693,1.5936507936507938,,on_track,On track
+O1.1-4,Y1-Q2,ALL,1.0,1.0,N,,,,,,,0,1.2689243027888446,,7,13,0.07692307692307693,0.7880690737833596,,at_risk,At risk
+O1.1-4,Y1-Q3,ALL,2.0,2.0,N,,,,,,,0,1.9103585657370519,,7,13,0.15384615384615385,1.0469238790406674,,on_track,On track
+O1.1-4,Y1-Q4,ALL,3.0,3.0,N,,,,,,,0,2.537848605577689,,7,13,0.23076923076923078,1.1821036106750393,,on_track,On track
+O1.1-4,Y2-Q1,ALL,3.0,3.0,N,,,,,,,0,3.1723107569721116,,7,13,0.23076923076923078,0.9456828885400314,,on_track,On track
+O1.1-4,Y2-Q2,ALL,4.0,4.0,N,,,,,,,0,3.8137450199203187,,7,13,0.3076923076923077,1.048837816662314,,on_track,On track
+O1.1-4,Y1-Q1,MAU,1.0,1.0,N,,,,,,,,,,,,,,,project_level,Judged project-wide
+O1.1-4,Y1-Q2,MAU,1.0,1.0,N,,,,,,,,,,,,,,,project_level,Judged project-wide
+O1.1-4,Y1-Q3,MAU,2.0,2.0,N,,,,,,,,,,,,,,,project_level,Judged project-wide
+O1.1-4,Y1-Q4,MAU,2.0,2.0,N,,,,,,,,,,,,,,,project_level,Judged project-wide
+O1.1-4,Y2-Q1,MAU,2.0,2.0,N,,,,,,,,,,,,,,,project_level,Judged project-wide
+O1.1-4,Y2-Q2,MAU,3.0,3.0,N,,,,,,,,,,,,,,,project_level,Judged project-wide
+O1.1-4,Y1-Q4,TSV,1.0,1.0,N,,,,,,,,,,,,,,,project_level,Judged project-wide
+O1.1-4,Y2-Q1,TSV,1.0,1.0,N,,,,,,,,,,,,,,,project_level,Judged project-wide
+O1.1-4,Y2-Q2,TSV,1.0,1.0,N,,,,,,,,,,,,,,,project_level,Judged project-wide
+O2.2-1,Y1-Q1,ALL,1.0,1.0,N,,,,,,,1,1.0896414342629481,,2,2,0.0,0.0,,off_track,Off track
+O2.2-1,Y1-Q2,ALL,1.0,1.0,N,,,,,,,1,1.1812749003984064,,2,2,0.0,0.0,,off_track,Off track
+O2.2-1,Y1-Q3,ALL,1.0,1.0,N,,,,,,,1,1.2729083665338645,,2,2,0.0,0.0,,off_track,Off track
+O2.2-1,Y1-Q4,ALL,1.0,1.0,N,,,,,,,1,1.3625498007968129,,2,2,0.0,0.0,,off_track,Off track
+O2.2-1,Y2-Q1,ALL,2.0,2.0,N,,,,,,,1,1.453187250996016,,2,2,1.0,,,target_met,Target met
+O2.2-1,Y2-Q2,ALL,2.0,2.0,N,,,,,,,1,1.544820717131474,,2,2,1.0,,,target_met,Target met
+O2.2-1,Y1-Q1,MAU,1.0,1.0,N,,,,,,,,,,,,,,,project_level,Judged project-wide
+O2.2-1,Y1-Q2,MAU,1.0,1.0,N,,,,,,,,,,,,,,,project_level,Judged project-wide
+O2.2-1,Y1-Q3,MAU,1.0,1.0,N,,,,,,,,,,,,,,,project_level,Judged project-wide
+O2.2-1,Y1-Q4,MAU,1.0,1.0,N,,,,,,,,,,,,,,,project_level,Judged project-wide
+O2.2-1,Y2-Q1,MAU,1.0,1.0,N,,,,,,,,,,,,,,,project_level,Judged project-wide
+O2.2-1,Y2-Q2,MAU,1.0,1.0,N,,,,,,,,,,,,,,,project_level,Judged project-wide
+O2.2-1,Y2-Q1,TSV,1.0,1.0,N,,,,,,,,,,,,,,,project_level,Judged project-wide
+O2.2-1,Y2-Q2,TSV,1.0,1.0,N,,,,,,,,,,,,,,,project_level,Judged project-wide
+O2.2-2,Y1-Q1,ALL,10.0,10.0,N,6.0,4.0,4.0,,1.0,1.0,0,8.06772908366534,,90,180,0.05555555555555555,1.239506172839506,,on_track,On track
+O2.2-2,Y1-Q2,ALL,20.0,20.0,N,11.0,9.0,8.0,1.0,1.0,1.0,0,16.314741035856574,,90,180,0.1111111111111111,1.2258852258852257,,on_track,On track
+O2.2-2,Y1-Q3,ALL,29.0,29.0,N,16.0,13.0,11.0,1.0,1.0,1.0,0,24.561752988047807,,90,180,0.16111111111111112,1.180697485806975,,on_track,On track
+O2.2-2,Y1-Q4,ALL,39.0,39.0,N,20.0,19.0,13.0,2.0,1.0,1.0,0,32.62948207171315,,90,180,0.21666666666666667,1.1952380952380952,,on_track,On track
+O2.2-2,Y2-Q1,ALL,49.0,49.0,N,25.0,24.0,15.0,2.0,1.0,1.0,0,40.786852589641434,,90,180,0.2722222222222222,1.2013675213675215,,on_track,On track
+O2.2-2,Y2-Q2,ALL,59.0,59.0,N,25.0,24.0,20.0,2.0,0.831,1.0,0,49.03386454183267,,90,180,0.3277777777777778,1.2032500507820434,,on_track,On track
+O2.2-2,Y1-Q1,MAU,10.0,10.0,N,6.0,4.0,4.0,,1.0,1.0,,,,,,,,,project_level,Judged project-wide
+O2.2-2,Y1-Q2,MAU,20.0,20.0,N,11.0,9.0,8.0,1.0,1.0,1.0,,,,,,,,,project_level,Judged project-wide
+O2.2-2,Y1-Q3,MAU,29.0,29.0,N,16.0,13.0,11.0,1.0,1.0,1.0,,,,,,,,,project_level,Judged project-wide
+O2.2-2,Y1-Q4,MAU,39.0,39.0,N,20.0,19.0,13.0,2.0,1.0,1.0,,,,,,,,,project_level,Judged project-wide
+O2.2-2,Y2-Q1,MAU,49.0,49.0,N,25.0,24.0,15.0,2.0,1.0,1.0,,,,,,,,,project_level,Judged project-wide
+O2.2-2,Y2-Q2,MAU,49.0,49.0,N,25.0,24.0,15.0,2.0,1.0,1.0,,,,,,,,,project_level,Judged project-wide
+O2.2-2,Y2-Q2,TSV,10.0,10.0,N,,,5.0,,0.0,1.0,,,,,,,,,project_level,Judged project-wide
+O2.2-3,Y1-Q3,ALL,1.0,1.0,N,,,,,,,0,0.545816733067729,,2,3,0.3333333333333333,1.832116788321168,,on_track,On track
+O2.2-3,Y1-Q4,ALL,1.0,1.0,N,,,,,,,0,0.7250996015936255,,2,3,0.3333333333333333,1.379120879120879,,on_track,On track
+O2.2-3,Y2-Q1,ALL,1.0,1.0,N,,,,,,,0,0.9063745019920318,,2,3,0.3333333333333333,1.1032967032967034,,on_track,On track
+O2.2-3,Y2-Q2,ALL,1.0,1.0,N,,,,,,,0,1.0896414342629481,,2,3,0.3333333333333333,0.9177330895795247,,on_track,On track
+O2.2-3,Y1-Q3,MAU,1.0,1.0,N,,,,,,,,,,,,,,,project_level,Judged project-wide
+O2.2-3,Y1-Q4,MAU,1.0,1.0,N,,,,,,,,,,,,,,,project_level,Judged project-wide
+O2.2-3,Y2-Q1,MAU,1.0,1.0,N,,,,,,,,,,,,,,,project_level,Judged project-wide
+O2.2-3,Y2-Q2,MAU,1.0,1.0,N,,,,,,,,,,,,,,,project_level,Judged project-wide
+O2.2-4,Y1-Q4,ALL,53.605000000000004,53.605000000000004,N,,,,,,,53,55.537848605577686,,60,70,0.03558823529411788,0.23839089481946812,Y1-Q4,off_track,Off track
+O2.2-4,Y2-Q1,ALL,53.605000000000004,53.605000000000004,N,,,,,,,53,55.537848605577686,,60,70,0.03558823529411788,0.23839089481946812,Y1-Q4,off_track,Off track
+O2.2-4,Y2-Q2,ALL,53.605000000000004,53.605000000000004,N,,,,,,,53,55.537848605577686,,60,70,0.03558823529411788,0.23839089481946812,Y1-Q4,off_track,Off track
+O2.2-4,Y1-Q4,MAU,54.7,54.7,N,,,,,,,,,,,,,,Y1-Q4,project_level,Judged project-wide
+O2.2-4,Y2-Q1,MAU,54.7,54.7,N,,,,,,,,,,,,,,Y1-Q4,project_level,Judged project-wide
+O2.2-4,Y2-Q2,MAU,54.7,54.7,N,,,,,,,,,,,,,,Y1-Q4,project_level,Judged project-wide
+O2.2-4,Y1-Q4,TSV,52.51,52.51,N,,,,,,,,,,,,,,Y1-Q4,project_level,Judged project-wide
+O2.2-4,Y2-Q1,TSV,52.51,52.51,N,,,,,,,,,,,,,,Y1-Q4,project_level,Judged project-wide
+O2.2-4,Y2-Q2,TSV,52.51,52.51,N,,,,,,,,,,,,,,Y1-Q4,project_level,Judged project-wide
+O2.3-1,Y1-Q1,ALL,0.8,0.8,N,,,,,,,0,0.896414342629482,,10,20,0.04,0.8924444444444445,,at_risk,At risk
+O2.3-1,Y1-Q2,ALL,1.6,1.6,N,,,,,,,0,1.8127490039840637,,10,20,0.08,0.8826373626373627,,at_risk,At risk
+O2.3-1,Y1-Q3,ALL,2.5,2.5,N,,,,,,,0,2.729083665338645,,10,20,0.125,0.916058394160584,,on_track,On track
+O2.3-1,Y1-Q4,ALL,3.3000000000000003,3.3000000000000003,N,,,,,,,0,3.6254980079681274,,10,20,0.165,0.9102197802197803,,on_track,On track
+O2.3-1,Y2-Q1,ALL,4.1000000000000005,4.1000000000000005,N,,,,,,,0,4.531872509960159,,10,20,0.20500000000000002,0.9047032967032969,,on_track,On track
+O2.3-1,Y2-Q2,ALL,4.9,4.9,N,,,,,,,0,5.448207171314741,,10,20,0.24500000000000002,0.8993784277879342,,at_risk,At risk
+O2.3-1,Y1-Q1,MAU,0.8,0.8,N,,,,,,,,,,,,,,,project_level,Judged project-wide
+O2.3-1,Y1-Q2,MAU,1.6,1.6,N,,,,,,,,,,,,,,,project_level,Judged project-wide
+O2.3-1,Y1-Q3,MAU,2.5,2.5,N,,,,,,,,,,,,,,,project_level,Judged project-wide
+O2.3-1,Y1-Q4,MAU,3.3000000000000003,3.3000000000000003,N,,,,,,,,,,,,,,,project_level,Judged project-wide
+O2.3-1,Y2-Q1,MAU,4.1000000000000005,4.1000000000000005,N,,,,,,,,,,,,,,,project_level,Judged project-wide
+O2.3-1,Y2-Q2,MAU,4.9,4.9,N,,,,,,,,,,,,,,,project_level,Judged project-wide
+O2.3-2,Y1-Q1,ALL,329.4,329.4,N,,,,,,,0,313.7450199203187,,3500,7000,0.04705714285714285,1.0498971428571429,,on_track,On track
+O2.3-2,Y1-Q2,ALL,666.2,666.2,N,,,,,,,0,634.4621513944223,,3500,7000,0.09517142857142857,1.0500232339089481,,on_track,On track
+O2.3-2,Y1-Q3,ALL,1002.9,1002.9,N,,,,,,,0,955.1792828685259,,3500,7000,0.14327142857142858,1.0499599582898853,,on_track,On track
+O2.3-2,Y1-Q4,ALL,1332.4,1332.4,N,,,,,,,0,1268.9243027888447,,3500,7000,0.19034285714285715,1.0500232339089481,,on_track,On track
+O2.3-2,Y2-Q1,ALL,1665.5,1665.5,N,,,,,,,0,1586.1553784860557,,3500,7000,0.23792857142857143,1.0500232339089481,,on_track,On track
+O2.3-2,Y2-Q2,ALL,2002.2,2002.2,N,,,,,,,0,1906.8725099601593,,3500,7000,0.2860285714285714,1.0499915382606426,,on_track,On track
+O2.3-2,Y1-Q1,TSV,329.4,329.4,N,,,,,,,,,,,,,,,project_level,Judged project-wide
+O2.3-2,Y1-Q2,TSV,666.2,666.2,N,,,,,,,,,,,,,,,project_level,Judged project-wide
+O2.3-2,Y1-Q3,TSV,1002.9,1002.9,N,,,,,,,,,,,,,,,project_level,Judged project-wide
+O2.3-2,Y1-Q4,TSV,1332.4,1332.4,N,,,,,,,,,,,,,,,project_level,Judged project-wide
+O2.3-2,Y2-Q1,TSV,1665.5,1665.5,N,,,,,,,,,,,,,,,project_level,Judged project-wide
+O2.3-2,Y2-Q2,TSV,2002.2,2002.2,N,,,,,,,,,,,,,,,project_level,Judged project-wide
+O2.3-3,Y1-Q1,ALL,28.2,28.2,N,,,,,,,0,31.374501992031874,,350,700,0.040285714285714286,0.8988190476190475,,at_risk,At risk
+O2.3-3,Y1-Q2,ALL,57.099999999999994,57.099999999999994,N,,,,,,,0,63.44621513944223,,350,700,0.08157142857142856,0.8999748822605964,,at_risk,At risk
+O2.3-3,Y1-Q3,ALL,86.0,86.0,N,,,,,,,0,95.5179282868526,,350,700,0.12285714285714286,0.9003545359749738,,on_track,On track
+O2.3-3,Y1-Q4,ALL,114.19999999999999,114.19999999999999,N,,,,,,,0,126.89243027888446,,350,700,0.16314285714285712,0.8999748822605964,,at_risk,At risk
+O2.3-3,Y2-Q1,ALL,142.8,142.8,N,,,,,,,0,158.61553784860558,,350,700,0.20400000000000001,0.9002901098901099,,on_track,On track
+O2.3-3,Y2-Q2,ALL,171.6,171.6,N,,,,,,,0,190.68725099601593,,350,700,0.24514285714285713,0.8999028466962653,,at_risk,At risk
+O2.3-3,Y1-Q1,MAU,28.2,28.2,N,,,,,,,,,,,,,,,project_level,Judged project-wide
+O2.3-3,Y1-Q2,MAU,57.099999999999994,57.099999999999994,N,,,,,,,,,,,,,,,project_level,Judged project-wide
+O2.3-3,Y1-Q3,MAU,86.0,86.0,N,,,,,,,,,,,,,,,project_level,Judged project-wide
+O2.3-3,Y1-Q4,MAU,114.19999999999999,114.19999999999999,N,,,,,,,,,,,,,,,project_level,Judged project-wide
+O2.3-3,Y2-Q1,MAU,142.8,142.8,N,,,,,,,,,,,,,,,project_level,Judged project-wide
+O2.3-3,Y2-Q2,MAU,171.6,171.6,N,,,,,,,,,,,,,,,project_level,Judged project-wide
+O3.1-1,Y1-Q2,ALL,1.0,1.0,N,,,,,,,0,0.7250996015936255,,4,4,0.25,1.379120879120879,,on_track,On track
+O3.1-1,Y1-Q3,ALL,1.0,1.0,N,,,,,,,0,1.091633466135458,,4,4,0.25,0.916058394160584,,on_track,On track
+O3.1-1,Y1-Q4,ALL,1.0,1.0,N,,,,,,,0,1.450199203187251,,4,4,0.25,0.6895604395604396,,at_risk,At risk
+O3.1-1,Y2-Q1,ALL,2.0,2.0,N,,,,,,,0,1.8127490039840637,,4,4,0.5,1.1032967032967034,,on_track,On track
+O3.1-1,Y2-Q2,ALL,2.0,2.0,N,,,,,,,0,2.1792828685258963,,4,4,0.5,0.9177330895795247,,on_track,On track
+O3.1-1,Y1-Q2,MAU,1.0,1.0,N,,,,,,,,,,,,,,,project_level,Judged project-wide
+O3.1-1,Y1-Q3,MAU,1.0,1.0,N,,,,,,,,,,,,,,,project_level,Judged project-wide
+O3.1-1,Y1-Q4,MAU,1.0,1.0,N,,,,,,,,,,,,,,,project_level,Judged project-wide
+O3.1-1,Y2-Q1,MAU,2.0,2.0,N,,,,,,,,,,,,,,,project_level,Judged project-wide
+O3.1-1,Y2-Q2,MAU,2.0,2.0,N,,,,,,,,,,,,,,,project_level,Judged project-wide
+O3.1-2,Y1-Q1,ALL,753.0,753.0,N,273.0,480.0,179.0,36.0,1.0,1.0,0,1075.6972111553785,,12000,24000,0.031375,0.7000111111111111,,at_risk,At risk
+O3.1-2,Y1-Q2,ALL,1523.0,1523.0,N,621.0,902.0,445.0,88.0,1.0,1.0,0,2175.2988047808767,,12000,24000,0.06345833333333334,0.7001336996336995,,at_risk,At risk
+O3.1-2,Y1-Q3,ALL,2292.0,2292.0,N,930.0,1362.0,713.0,105.0,1.0,1.0,0,3274.9003984063743,,12000,24000,0.0955,0.6998686131386862,,at_risk,At risk
+O3.1-2,Y1-Q4,ALL,3045.0,3045.0,N,1220.0,1825.0,884.0,131.0,1.0,1.0,0,4350.597609561753,,12000,24000,0.126875,0.699903846153846,,at_risk,At risk
+O3.1-2,Y2-Q1,ALL,3807.0,3807.0,N,1641.0,2166.0,1041.0,197.0,1.0,1.0,0,5438.247011952191,,12000,24000,0.158625,0.7000417582417582,,at_risk,At risk
+O3.1-2,Y2-Q2,ALL,4576.0,4576.0,N,1962.0,2614.0,1310.0,241.0,1.0,1.0,0,6537.848605577689,,12000,24000,0.19066666666666668,0.6999244363193174,,at_risk,At risk
+O3.1-2,Y1-Q3,MAU,769.0,769.0,N,309.0,460.0,268.0,17.0,1.0,1.0,,,,,,,,,project_level,Judged project-wide
+O3.1-2,Y1-Q4,MAU,769.0,769.0,N,309.0,460.0,268.0,17.0,1.0,1.0,,,,,,,,,project_level,Judged project-wide
+O3.1-2,Y2-Q1,MAU,769.0,769.0,N,309.0,460.0,268.0,17.0,1.0,1.0,,,,,,,,,project_level,Judged project-wide
+O3.1-2,Y2-Q2,MAU,1538.0,1538.0,N,630.0,908.0,537.0,61.0,1.0,1.0,,,,,,,,,project_level,Judged project-wide
+O3.1-2,Y1-Q1,TSV,753.0,753.0,N,273.0,480.0,179.0,36.0,1.0,1.0,,,,,,,,,project_level,Judged project-wide
+O3.1-2,Y1-Q2,TSV,1523.0,1523.0,N,621.0,902.0,445.0,88.0,1.0,1.0,,,,,,,,,project_level,Judged project-wide
+O3.1-2,Y1-Q3,TSV,1523.0,1523.0,N,621.0,902.0,445.0,88.0,1.0,1.0,,,,,,,,,project_level,Judged project-wide
+O3.1-2,Y1-Q4,TSV,2276.0,2276.0,N,911.0,1365.0,616.0,114.0,1.0,1.0,,,,,,,,,project_level,Judged project-wide
+O3.1-2,Y2-Q1,TSV,3038.0,3038.0,N,1332.0,1706.0,773.0,180.0,1.0,1.0,,,,,,,,,project_level,Judged project-wide
+O3.1-2,Y2-Q2,TSV,3038.0,3038.0,N,1332.0,1706.0,773.0,180.0,1.0,1.0,,,,,,,,,project_level,Judged project-wide
+O3.1-3,Y1-Q1,ALL,28.0,28.0,N,12.0,16.0,9.0,1.0,1.0,1.0,0,26.89243027888446,,300,570,0.04912280701754386,1.0411851851851852,,on_track,On track
+O3.1-3,Y1-Q2,ALL,57.0,57.0,N,22.0,35.0,23.0,2.0,1.0,1.0,0,54.38247011952191,,300,570,0.1,1.048131868131868,,on_track,On track
+O3.1-3,Y1-Q3,ALL,86.0,86.0,N,39.0,47.0,30.0,2.0,1.0,1.0,0,81.87250996015936,,300,570,0.15087719298245614,1.0504136253041363,,on_track,On track
+O3.1-3,Y1-Q4,ALL,114.0,114.0,N,39.0,47.0,42.0,3.0,0.754,1.0,0,108.76494023904382,,300,570,0.2,1.048131868131868,,on_track,On track
+O3.1-3,Y2-Q1,ALL,143.0,143.0,N,54.0,61.0,52.0,5.0,0.804,1.0,0,135.9561752988048,,300,570,0.25087719298245614,1.0518095238095237,,on_track,On track
+O3.1-3,Y2-Q2,ALL,172.0,172.0,N,66.0,78.0,58.0,7.0,0.837,1.0,0,163.44621513944224,,300,570,0.3017543859649123,1.0523339427178549,,on_track,On track
+O3.1-3,Y1-Q1,MAU,28.0,28.0,N,12.0,16.0,9.0,1.0,1.0,1.0,,,,,,,,,project_level,Judged project-wide
+O3.1-3,Y1-Q2,MAU,57.0,57.0,N,22.0,35.0,23.0,2.0,1.0,1.0,,,,,,,,,project_level,Judged project-wide
+O3.1-3,Y1-Q3,MAU,57.0,57.0,N,22.0,35.0,23.0,2.0,1.0,1.0,,,,,,,,,project_level,Judged project-wide
+O3.1-3,Y1-Q4,MAU,57.0,57.0,N,22.0,35.0,23.0,2.0,1.0,1.0,,,,,,,,,project_level,Judged project-wide
+O3.1-3,Y2-Q1,MAU,57.0,57.0,N,22.0,35.0,23.0,2.0,1.0,1.0,,,,,,,,,project_level,Judged project-wide
+O3.1-3,Y2-Q2,MAU,86.0,86.0,N,34.0,52.0,29.0,4.0,1.0,1.0,,,,,,,,,project_level,Judged project-wide
+O3.1-3,Y1-Q3,TSV,29.0,29.0,N,17.0,12.0,7.0,,1.0,1.0,,,,,,,,,project_level,Judged project-wide
+O3.1-3,Y1-Q4,TSV,57.0,57.0,N,17.0,12.0,19.0,1.0,0.509,1.0,,,,,,,,,project_level,Judged project-wide
+O3.1-3,Y2-Q1,TSV,86.0,86.0,N,32.0,26.0,29.0,3.0,0.674,1.0,,,,,,,,,project_level,Judged project-wide
+O3.1-3,Y2-Q2,TSV,86.0,86.0,N,32.0,26.0,29.0,3.0,0.674,1.0,,,,,,,,,project_level,Judged project-wide
+O3.1-4,Y1-Q1,ALL,1.0,1.0,N,,,,,,,0,1.344621513944223,,15,30,0.03333333333333333,0.7437037037037038,,at_risk,At risk
+O3.1-4,Y1-Q2,ALL,2.0,2.0,N,,,,,,,0,2.7191235059760954,,15,30,0.06666666666666667,0.7355311355311356,,at_risk,At risk
+O3.1-4,Y1-Q3,ALL,4.0,4.0,N,,,,,,,0,4.0936254980079685,,15,30,0.13333333333333333,0.9771289537712895,,on_track,On track
+O3.1-4,Y1-Q4,ALL,5.0,5.0,N,,,,,,,0,5.438247011952191,,15,30,0.16666666666666666,0.9194139194139195,,on_track,On track
+O3.1-4,Y2-Q1,ALL,6.0,6.0,N,,,,,,,0,6.797808764940239,,15,30,0.2,0.8826373626373626,,at_risk,At risk
+O3.1-4,Y2-Q2,ALL,7.0,7.0,N,,,,,,,0,8.172310756972111,,15,30,0.23333333333333334,0.8565508836075564,,at_risk,At risk
+O3.1-4,Y1-Q1,MAU,1.0,1.0,N,,,,,,,,,,,,,,,project_level,Judged project-wide
+O3.1-4,Y1-Q2,MAU,2.0,2.0,N,,,,,,,,,,,,,,,project_level,Judged project-wide
+O3.1-4,Y1-Q3,MAU,4.0,4.0,N,,,,,,,,,,,,,,,project_level,Judged project-wide
+O3.1-4,Y1-Q4,MAU,5.0,5.0,N,,,,,,,,,,,,,,,project_level,Judged project-wide
+O3.1-4,Y2-Q1,MAU,6.0,6.0,N,,,,,,,,,,,,,,,project_level,Judged project-wide
+O3.1-4,Y2-Q2,MAU,6.0,6.0,N,,,,,,,,,,,,,,,project_level,Judged project-wide
+O3.1-4,Y2-Q2,TSV,1.0,1.0,N,,,,,,,,,,,,,,,project_level,Judged project-wide
+O3.2-1,Y1-Q1,ALL,27.0,27.0,N,13.0,14.0,12.0,1.0,1.0,1.0,0,22.410358565737052,,250,500,0.054,1.2047999999999999,,on_track,On track
+O3.2-1,Y1-Q2,ALL,54.0,54.0,N,29.0,25.0,19.0,2.0,1.0,1.0,0,45.31872509960159,,250,500,0.108,1.1915604395604396,,on_track,On track
+O3.2-1,Y1-Q3,ALL,82.0,82.0,N,40.0,42.0,26.0,5.0,1.0,1.0,0,68.22709163346613,,250,500,0.164,1.2018686131386862,,on_track,On track
+O3.2-1,Y1-Q4,ALL,109.0,109.0,N,52.0,57.0,39.0,7.0,1.0,1.0,0,90.63745019920319,,250,500,0.218,1.2025934065934065,,on_track,On track
+O3.2-1,Y2-Q1,ALL,136.0,136.0,N,63.0,73.0,50.0,7.0,1.0,1.0,0,113.29681274900399,,250,500,0.272,1.2003868131868132,,on_track,On track
+O3.2-1,Y2-Q2,ALL,163.0,163.0,N,63.0,73.0,58.0,8.0,0.834,1.0,0,136.20517928286853,,250,500,0.326,1.1967239488117,,on_track,On track
+O3.2-1,Y1-Q1,MAU,27.0,27.0,N,13.0,14.0,12.0,1.0,1.0,1.0,,,,,,,,,project_level,Judged project-wide
+O3.2-1,Y1-Q2,MAU,27.0,27.0,N,13.0,14.0,12.0,1.0,1.0,1.0,,,,,,,,,project_level,Judged project-wide
+O3.2-1,Y1-Q3,MAU,55.0,55.0,N,24.0,31.0,19.0,4.0,1.0,1.0,,,,,,,,,project_level,Judged project-wide
+O3.2-1,Y1-Q4,MAU,82.0,82.0,N,36.0,46.0,32.0,6.0,1.0,1.0,,,,,,,,,project_level,Judged project-wide
+O3.2-1,Y2-Q1,MAU,82.0,82.0,N,36.0,46.0,32.0,6.0,1.0,1.0,,,,,,,,,project_level,Judged project-wide
+O3.2-1,Y2-Q2,MAU,82.0,82.0,N,36.0,46.0,32.0,6.0,1.0,1.0,,,,,,,,,project_level,Judged project-wide
+O3.2-1,Y1-Q2,TSV,27.0,27.0,N,16.0,11.0,7.0,1.0,1.0,1.0,,,,,,,,,project_level,Judged project-wide
+O3.2-1,Y1-Q3,TSV,27.0,27.0,N,16.0,11.0,7.0,1.0,1.0,1.0,,,,,,,,,project_level,Judged project-wide
+O3.2-1,Y1-Q4,TSV,27.0,27.0,N,16.0,11.0,7.0,1.0,1.0,1.0,,,,,,,,,project_level,Judged project-wide
+O3.2-1,Y2-Q1,TSV,54.0,54.0,N,27.0,27.0,18.0,1.0,1.0,1.0,,,,,,,,,project_level,Judged project-wide
+O3.2-1,Y2-Q2,TSV,81.0,81.0,N,27.0,27.0,26.0,2.0,0.667,1.0,,,,,,,,,project_level,Judged project-wide
+O3.2-2,Y1-Q3,ALL,1.0,1.0,N,,,,,,,0,0.8187250996015937,,3,6,0.16666666666666666,1.2214111922141118,,on_track,On track
+O3.2-2,Y1-Q4,ALL,1.0,1.0,N,,,,,,,0,1.0876494023904382,,3,6,0.16666666666666666,0.9194139194139195,,on_track,On track
+O3.2-2,Y2-Q1,ALL,1.0,1.0,N,,,,,,,0,1.3595617529880477,,3,6,0.16666666666666666,0.7355311355311356,,at_risk,At risk
+O3.2-2,Y2-Q2,ALL,1.0,1.0,N,,,,,,,0,1.6344621513944224,,3,6,0.16666666666666666,0.6118220597196831,,at_risk,At risk
+O3.2-2,Y1-Q3,TSV,1.0,1.0,N,,,,,,,,,,,,,,,project_level,Judged project-wide
+O3.2-2,Y1-Q4,TSV,1.0,1.0,N,,,,,,,,,,,,,,,project_level,Judged project-wide
+O3.2-2,Y2-Q1,TSV,1.0,1.0,N,,,,,,,,,,,,,,,project_level,Judged project-wide
+O3.2-2,Y2-Q2,TSV,1.0,1.0,N,,,,,,,,,,,,,,,project_level,Judged project-wide
+O3.3-1,Y1-Q2,ALL,1.0,1.0,N,,,,,,,0,0.9063745019920318,,5,9,0.1111111111111111,1.1032967032967034,,on_track,On track
+O3.3-1,Y1-Q3,ALL,1.0,1.0,N,,,,,,,0,1.3645418326693226,,5,9,0.1111111111111111,0.7328467153284672,,at_risk,At risk
+O3.3-1,Y1-Q4,ALL,2.0,2.0,N,,,,,,,0,1.8127490039840637,,5,9,0.2222222222222222,1.1032967032967034,,on_track,On track
+O3.3-1,Y2-Q1,ALL,2.0,2.0,N,,,,,,,0,2.2659362549800797,,5,9,0.2222222222222222,0.8826373626373626,,at_risk,At risk
+O3.3-1,Y2-Q2,ALL,3.0,3.0,N,,,,,,,0,2.7241035856573705,,5,9,0.3333333333333333,1.1012797074954297,,on_track,On track
+O3.3-1,Y1-Q2,MAU,1.0,1.0,N,,,,,,,,,,,,,,,project_level,Judged project-wide
+O3.3-1,Y1-Q3,MAU,1.0,1.0,N,,,,,,,,,,,,,,,project_level,Judged project-wide
+O3.3-1,Y1-Q4,MAU,1.0,1.0,N,,,,,,,,,,,,,,,project_level,Judged project-wide
+O3.3-1,Y2-Q1,MAU,1.0,1.0,N,,,,,,,,,,,,,,,project_level,Judged project-wide
+O3.3-1,Y2-Q2,MAU,1.0,1.0,N,,,,,,,,,,,,,,,project_level,Judged project-wide
+O3.3-1,Y1-Q4,TSV,1.0,1.0,N,,,,,,,,,,,,,,,project_level,Judged project-wide
+O3.3-1,Y2-Q1,TSV,1.0,1.0,N,,,,,,,,,,,,,,,project_level,Judged project-wide
+O3.3-1,Y2-Q2,TSV,2.0,2.0,N,,,,,,,,,,,,,,,project_level,Judged project-wide
+O3.3-2,Y1-Q1,ALL,5.0,5.0,N,2.0,3.0,2.0,,1.0,1.0,0,4.48207171314741,,50,100,0.05,1.1155555555555556,,on_track,On track
+O3.3-2,Y1-Q2,ALL,11.0,11.0,N,5.0,6.0,4.0,,1.0,1.0,0,9.063745019920319,,50,100,0.11,1.2136263736263737,,on_track,On track
+O3.3-2,Y1-Q3,ALL,16.0,16.0,N,8.0,8.0,6.0,,1.0,1.0,0,13.645418326693227,,50,100,0.16,1.1725547445255475,,on_track,On track
+O3.3-2,Y1-Q4,ALL,22.0,22.0,N,11.0,11.0,9.0,,1.0,1.0,0,18.127490039840637,,50,100,0.22,1.2136263736263737,,on_track,On track
+O3.3-2,Y2-Q1,ALL,27.0,27.0,N,14.0,13.0,11.0,,1.0,1.0,0,22.659362549800797,,50,100,0.27,1.1915604395604396,,on_track,On track
+O3.3-2,Y2-Q2,ALL,33.0,33.0,N,17.0,16.0,13.0,,1.0,1.0,0,27.241035856573706,,50,100,0.33,1.2114076782449725,,on_track,On track
+O3.3-2,Y1-Q4,MAU,6.0,6.0,N,3.0,3.0,3.0,,1.0,1.0,,,,,,,,,project_level,Judged project-wide
+O3.3-2,Y2-Q1,MAU,6.0,6.0,N,3.0,3.0,3.0,,1.0,1.0,,,,,,,,,project_level,Judged project-wide
+O3.3-2,Y2-Q2,MAU,6.0,6.0,N,3.0,3.0,3.0,,1.0,1.0,,,,,,,,,project_level,Judged project-wide
+O3.3-2,Y1-Q1,TSV,5.0,5.0,N,2.0,3.0,2.0,,1.0,1.0,,,,,,,,,project_level,Judged project-wide
+O3.3-2,Y1-Q2,TSV,11.0,11.0,N,5.0,6.0,4.0,,1.0,1.0,,,,,,,,,project_level,Judged project-wide
+O3.3-2,Y1-Q3,TSV,16.0,16.0,N,8.0,8.0,6.0,,1.0,1.0,,,,,,,,,project_level,Judged project-wide
+O3.3-2,Y1-Q4,TSV,16.0,16.0,N,8.0,8.0,6.0,,1.0,1.0,,,,,,,,,project_level,Judged project-wide
+O3.3-2,Y2-Q1,TSV,21.0,21.0,N,11.0,10.0,8.0,,1.0,1.0,,,,,,,,,project_level,Judged project-wide
+O3.3-2,Y2-Q2,TSV,27.0,27.0,N,14.0,13.0,10.0,,1.0,1.0,,,,,,,,,project_level,Judged project-wide
+IMP-3,Y2-Q2,ALL,,,N,,,,,,,60.5,,,,,,,,no_data,No data yet
+SO1-1,Y2-Q2,ALL,,,N,,,,,,,0.79,,,,,,,,no_data,No data yet
+SO1-1.3,Y2-Q2,ALL,,,N,,,,,,,,,,,50,,,,no_data,No data yet
+SO2-3,Y2-Q2,ALL,,,N,,,,,,,39.88,,,,70,,,,no_data,No data yet
+SO3-1,Y2-Q2,ALL,,,N,,,,,,,69.4,,,,,,,,no_data,No data yet
