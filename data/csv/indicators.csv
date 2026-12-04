@@ -1,0 +1,42 @@
+indicator_code,level,indicator,unit,calc,direction,scope,people_disaggregated,periodicity,route,partners,landscapes,baseline_all,baseline_mau,baseline_tsv,milestone2027_all,milestone2027_mau,milestone2027_tsv,target2030_all,target2030_mau,target2030_tsv,notes
+IMP-1,Impact,PA connectivity: % of ecosystem covered by connected protected areas,%,latest,up,split,N,annual,gis_report,WWF-Kenya,MAU; TSV,,41,20,,,,,66,30,WWF GIS / DOPA; 2024 baseline
+IMP-2,Impact,"Annual land cover change, natural to anthropic",%,latest,down,combined,N,annual,gis_report,WWF-Kenya,MAU,14.5,,,10,,,5,,,Mau only; 2023 baseline
+IMP-3,Impact,BNS household wellbeing score,%,latest,up,split,N,biennial,kobo_survey,WWF-Kenya,MAU; TSV,,62,46,,,,,,,Targets TBD. Source: Mau/Tsavo BNS-FCS Kobo surveys (baseline 2021/22)
+IMP-4,Impact,"Number of conflict events (natural resources / gender), per year",# events,rolling12,down,split,N,quarterly,quarterly_return,KWCA/TTWCA; WWF-Kenya,MAU; TSV,,,3,,,,,,,Mau baseline and targets TBD
+SO1-1,Outcome SO1,NRGT governance score,% score,latest,up,split,N,biennial,kobo_survey,WWF-Kenya,MAU; TSV,,,,,,,,,,Baseline and targets TBD; baseline = Mau/Tsavo NRGT Kobo forms
+SO1-1.3,Outcome SO1,% women in CBO governance structures (youth and IP shares tracked alongside),%,latest,up,combined,Y,quarterly,quarterly_return,KWCA/TTWCA,MAU; TSV,,,,,,,50,,,"Baseline W 24-49%, Y 0-29%, IP 0% (2024); target 50%"
+SO1-1.4,Outcome SO1,Grants leveraged for SOK,EUR,sum,up,combined,N,quarterly,quarterly_return,WWF-Kenya,SOK,0,,,,,,30000000,,,
+SO2-1,Outcome SO2,Natural habitat degraded (% of ecosystem),% degraded,latest,down,split,N,annual,gis_report,WWF-Kenya,MAU; TSV,,29.7,24.9,,,,,20,14,
+SO2-2,Outcome SO2,Wildlife and forestry crime incidents per year (Mau: logged trees; Tsavo: incidents),# incidents,rolling12,down,split,N,quarterly,quarterly_return,Rhino Ark; KWCA/TTWCA,MAU; TSV,,763,10,,,,,300,2,Mau also tracks active charcoal kilns (314) and illegal grazing; headline = logged trees
+SO2-3,Outcome SO2,IMET management effectiveness score,% score,latest,up,combined,N,biennial,kobo_survey,WWF-Kenya,MAU; TSV,,,,,,,70,,,Baseline TBD
+SO2-4,Outcome SO2,Land degradation trend (change in erosion in Tsavo / deforestation in Mau),% change,latest,down,combined,N,annual,gis_report,CIFOR-ICRAF,MAU; TSV,0,,,,,,-25,,,LDSF + remote sensing; change measured from 2024
+SO3-1,Outcome SO3,Food Consumption Score (FCS),FCS score,latest,up,split,N,biennial,kobo_survey,WWF-Kenya,MAU; TSV,,,,,,,,,,Baseline and targets TBD; baseline = Mau/Tsavo BNS-FCS Kobo surveys
+SO3-2,Outcome SO3,Green jobs created (50% women/youth),# jobs,sum,up,combined,Y,quarterly,quarterly_return,CIFOR-ICRAF; KWCA/TTWCA,MAU; TSV,0,,,100,,,300,,,
+SO3-3,Outcome SO3,Investment in green projects (MSMEs / investors),EUR,sum,up,combined,N,quarterly,quarterly_return,CIFOR-ICRAF; WWF-Kenya,MAU; TSV,0,,,,,,10000000,,,
+O1.1-1,Output O1.1,CBOs with increased capacity (inclusive governance),# CBOs,sum,up,combined,N,quarterly,quarterly_return,KWCA/TTWCA,MAU; TSV,0,,,13,,,13,,,
+O1.1-2,Output O1.1,CBO members trained (incl. governance),# people,sum,up,combined,Y,quarterly,quarterly_return,KWCA/TTWCA,MAU; TSV,0,,,150,,,300,,,
+O1.1-3,Output O1.1,New CBO members registered,# members,sum,up,combined,Y,quarterly,quarterly_return,KWCA/TTWCA,MAU; TSV,0,,,,,,5000,,,
+O1.2-1,Output O1.2,Platforms established or formalised,# platforms,sum,up,combined,N,quarterly,quarterly_return,WWF-Kenya; KWCA/TTWCA,SOK,1,,,3,,,3,,,Baseline 1 already exists; report NEW platforms
+O1.2-2,Output O1.2,Coordinated actions undertaken by platforms,# actions,sum,up,combined,N,quarterly,quarterly_return,WWF-Kenya; KWCA/TTWCA,SOK,0,,,18,,,30,,,
+O1.2-3,Output O1.2,% women in platform meetings (youth and IP shares tracked alongside),%,latest,up,combined,Y,quarterly,quarterly_return,WWF-Kenya; KWCA/TTWCA,SOK,32,,,,,,33,,,"Targets: >33% women, >20% youth, >10% IP; Tsavo baseline 32% women, youth not recorded"
+O1.3-1,Output O1.3,People trained on human rights principles,# people,sum,up,combined,Y,quarterly,quarterly_return,KWCA/TTWCA; WWF-Kenya,MAU; TSV,0,,,1000,,,2000,,,
+O1.3-2,Output O1.3,"HR policies, guidelines and tools developed",# documents,sum,up,combined,N,quarterly,quarterly_return,WWF-Kenya,MAU; TSV,0,,,2,,,3,,,
+O1.3-3,Output O1.3,CBOs and associations adopting the ranger code of conduct,# CBOs/assoc.,sum,up,combined,N,quarterly,quarterly_return,KWCA/TTWCA; Rhino Ark,MAU; TSV,0,,,15,,,15,,,
+O2.1-1,Output O2.1,Ecosystem management plans adopted,# plans,sum,up,combined,N,quarterly,quarterly_return,WWF-Kenya,MAU; TSV,0,,,2,,,2,,,
+O2.1-2,Output O2.1,CBO management plans implemented,# plans,sum,up,combined,N,quarterly,quarterly_return,KWCA/TTWCA; Rhino Ark,MAU; TSV,0,,,7,,,13,,,
+O2.1-3,Output O2.1,FSTP sub-grant projects developed and implemented,# projects,sum,up,combined,N,quarterly,quarterly_return,KWCA/TTWCA; WWF-Kenya,MAU; TSV,0,,,7,,,13,,,Coded 1.1.3 in the MEL Plan IPTT (duplicate number); renamed O2.1-3 here
+O2.2-1,Output O2.2,Joint community/government patrol teams (min 15% female),# teams,sum,up,combined,N,quarterly,quarterly_return,KWCA/TTWCA; Rhino Ark,MAU; TSV,1,,,2,,,2,,,Baseline 1 already exists; report NEW teams
+O2.2-2,Output O2.2,Rangers/scouts with improved HWC and crime-response capacity,# people,sum,up,combined,Y,quarterly,quarterly_return,KWCA/TTWCA; Rhino Ark,MAU; TSV,0,,,90,,,180,,,
+O2.2-3,Output O2.2,Outposts established or improved,# outposts,sum,up,combined,N,quarterly,quarterly_return,Rhino Ark; KWCA/TTWCA,MAU; TSV,0,,,2,,,3,,,
+O2.2-4,Output O2.2,Ranger welfare satisfaction score,% satisfied,latest,up,combined,Y,annual,kobo_survey,WWF-Kenya,MAU; TSV,53,,,60,,,70,,,
+O2.3-1,Output O2.3,Length of riparian zone restored,km,sum,up,combined,N,quarterly,quarterly_return,Rhino Ark,MAU,0,,,10,,,20,,,
+O2.3-2,Output O2.3,Area of rangeland under restoration,ha,sum,up,combined,N,quarterly,quarterly_return,CIFOR-ICRAF; KWCA/TTWCA,TSV,0,,,3500,,,7000,,,
+O2.3-3,Output O2.3,Area of degraded forest under restoration,ha,sum,up,combined,N,quarterly,quarterly_return,Rhino Ark,MAU,0,,,350,,,700,,,
+O3.1-1,Output O3.1,Agricultural and food value chains strengthened or created,# value chains,sum,up,combined,N,quarterly,quarterly_return,CIFOR-ICRAF,MAU; TSV,0,,,4,,,4,,,
+O3.1-2,Output O3.1,People engaged in nature-positive production (50% women/youth),# people,sum,up,combined,Y,quarterly,quarterly_return,CIFOR-ICRAF,MAU; TSV,0,,,12000,,,24000,,,
+O3.1-3,Output O3.1,Lead farmers implementing sustainable agriculture/livestock practices,# farmers,sum,up,combined,Y,quarterly,quarterly_return,CIFOR-ICRAF,MAU; TSV,0,,,300,,,570,,,
+O3.1-4,Output O3.1,Value chain actors supporting farmers,# actors,sum,up,combined,N,quarterly,quarterly_return,CIFOR-ICRAF,MAU; TSV,0,,,15,,,30,,,
+O3.2-1,Output O3.2,People with diversified nature-positive livelihoods (75% women/youth),# people,sum,up,combined,Y,quarterly,quarterly_return,CIFOR-ICRAF; KWCA/TTWCA,MAU; TSV,0,,,250,,,500,,,
+O3.2-2,Output O3.2,Enterprises with new market linkages,# enterprises,sum,up,combined,N,quarterly,quarterly_return,CIFOR-ICRAF,MAU; TSV,0,,,3,,,6,,,
+O3.3-1,Output O3.3,Nature-based enterprises supported (all women/youth-led),# NBEs,sum,up,combined,N,quarterly,quarterly_return,CIFOR-ICRAF; KWCA/TTWCA,MAU; TSV,0,,,5,,,9,,,
+O3.3-2,Output O3.3,Youth and women with new NBE skills,# people,sum,up,combined,Y,quarterly,quarterly_return,CIFOR-ICRAF; KWCA/TTWCA,MAU; TSV,0,,,50,,,100,,,

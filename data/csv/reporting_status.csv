@@ -1,0 +1,29 @@
+partner,period,status,submitted_on,rows_expected,rows_reported,completeness
+WWF-Kenya,2025-Q1,Submitted,2025-05-08,16,14,0.875
+WWF-Kenya,2025-Q2,Submitted,2025-08-06,16,15,0.938
+WWF-Kenya,2025-Q3,Submitted,2025-11-05,16,15,0.938
+WWF-Kenya,2025-Q4,Submitted,2026-02-03,16,15,0.938
+WWF-Kenya,2026-Q1,Submitted,2026-05-08,16,15,0.938
+WWF-Kenya,2026-Q2,Submitted,2026-08-07,16,15,0.938
+WWF-Kenya,2026-Q3,Submitted,2026-11-06,16,15,0.938
+KWCA/TTWCA,2025-Q1,Submitted,2025-05-08,38,33,0.868
+KWCA/TTWCA,2025-Q2,Submitted,2025-08-06,38,35,0.921
+KWCA/TTWCA,2025-Q3,Not submitted,,38,0,0.0
+KWCA/TTWCA,2025-Q4,Submitted,2026-02-07,38,35,0.921
+KWCA/TTWCA,2026-Q1,Submitted,2026-05-08,38,35,0.921
+KWCA/TTWCA,2026-Q2,Submitted,2026-08-07,38,35,0.921
+KWCA/TTWCA,2026-Q3,Not submitted,,38,0,0.0
+Rhino Ark,2025-Q1,Submitted,2025-05-07,14,13,0.929
+Rhino Ark,2025-Q2,Submitted,2025-08-07,14,13,0.929
+Rhino Ark,2025-Q3,Submitted,2025-11-05,14,13,0.929
+Rhino Ark,2025-Q4,Not submitted,,14,0,0.0
+Rhino Ark,2026-Q1,Submitted,2026-05-06,14,13,0.929
+Rhino Ark,2026-Q2,Submitted,2026-08-05,14,13,0.929
+Rhino Ark,2026-Q3,Not submitted,,14,0,0.0
+CIFOR-ICRAF,2025-Q1,Not submitted,,21,0,0.0
+CIFOR-ICRAF,2025-Q2,Submitted,2025-08-07,21,21,1.0
+CIFOR-ICRAF,2025-Q3,Submitted,2025-11-05,21,21,1.0
+CIFOR-ICRAF,2025-Q4,Submitted,2026-02-06,21,21,1.0
+CIFOR-ICRAF,2026-Q1,Submitted,2026-05-03,21,21,1.0
+CIFOR-ICRAF,2026-Q2,Submitted,2026-08-06,21,21,1.0
+CIFOR-ICRAF,2026-Q3,Not submitted,,21,0,0.0

@@ -1,1957 +1,503 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8"/>
-<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-<title>SOK MIS — Southern Kenya Landscapes</title>
-<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600&family=IBM+Plex+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet"/>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.0/chart.umd.min.js"></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Harmony in Habitat MIS</title>
 <style>
-:root {
-  --bg:       #0d1117;
-  --bg2:      #161b22;
-  --bg3:      #21262d;
-  --border:   #30363d;
-  --border2:  #444c56;
-  --text:     #e6edf3;
-  --text2:    #8b949e;
-  --text3:    #6e7681;
-  --blue:     #388bfd;
-  --blue2:    #1f6feb;
-  --green:    #3fb950;
-  --green2:   #238636;
-  --orange:   #e3b341;
-  --orange2:  #9e6a03;
-  --red:      #f85149;
-  --purple:   #a371f7;
-  --teal:     #39d353;
-  --accent:   #58a6ff;
-  --radius:   8px;
-  --font:     'IBM Plex Sans', sans-serif;
-  --mono:     'IBM Plex Mono', monospace;
+:root{
+  color-scheme:light;
+  --page:#f4f6f5; --surface:#fff; --ink:#191919; --ink2:#5f6663; --grid:#e7e9e8; --axis:#c2c2c2; --hair:rgba(11,11,11,.10);
+  --brand:#1f5c4d; --brand-soft:#dce9e4;
+  --mau:#257de0; --tsv:#f47230; --fem:#6a4ce2; --male:#00b894; --youth:#ee7fac; --plan:#666;
+  --good:#0aac23; --warn:#fbb315; --crit:#dc3c3d; --neutral:#8a918e;
+  --good-ink:#006c10; --crit-ink:#a82426; --warn-ink:#7a5200;
+  --good-bg:#e4f5e7; --warn-bg:#fff2d1; --crit-bg:#fbe5e5; --neutral-bg:#eceeed;
 }
-* { box-sizing: border-box; margin: 0; padding: 0; }
-html, body { height: 100%; overflow: hidden; }
-body { font-family: var(--font); background: var(--bg); color: var(--text); font-size: 14px; }
-
-/* ── LAYOUT ── */
-.app { display: grid; grid-template-columns: 220px 1fr; grid-template-rows: 52px 1fr; height: 100vh; }
-.topbar { grid-column: 1/-1; background: var(--bg2); border-bottom: 1px solid var(--border); display: flex; align-items: center; padding: 0 20px; gap: 16px; }
-.topbar .logo { font-family: var(--mono); font-size: 13px; font-weight: 600; color: var(--accent); letter-spacing: 1px; }
-.topbar .logo span { color: var(--green); }
-.topbar .sync-status { margin-left: auto; display: flex; align-items: center; gap: 8px; font-size: 12px; color: var(--text2); }
-.sync-dot { width: 8px; height: 8px; border-radius: 50%; background: var(--green); animation: pulse 2s infinite; }
-.sync-dot.offline { background: var(--orange); animation: none; }
-@keyframes pulse { 0%,100%{opacity:1} 50%{opacity:.4} }
-.topbar .pending-badge { background: var(--orange2); color: var(--orange); font-size: 11px; padding: 2px 8px; border-radius: 20px; font-family: var(--mono); }
-
-.sidebar { background: var(--bg2); border-right: 1px solid var(--border); overflow-y: auto; padding: 12px 0; }
-.sidebar-section { padding: 6px 12px 2px; font-size: 10px; font-weight: 600; color: var(--text3); text-transform: uppercase; letter-spacing: 1px; margin-top: 8px; }
-.nav-item { display: flex; align-items: center; gap: 10px; padding: 8px 16px; cursor: pointer; border-radius: 6px; margin: 1px 6px; color: var(--text2); font-size: 13px; transition: all .15s; }
-.nav-item:hover { background: var(--bg3); color: var(--text); }
-.nav-item.active { background: rgba(56,139,253,.15); color: var(--accent); border-left: 2px solid var(--accent); padding-left: 14px; }
-.nav-item .icon { font-size: 15px; width: 18px; text-align: center; }
-.nav-item .badge { margin-left: auto; background: var(--bg3); border: 1px solid var(--border); font-size: 10px; padding: 1px 6px; border-radius: 10px; font-family: var(--mono); color: var(--text3); }
-
-.main { overflow-y: auto; background: var(--bg); }
-.view { display: none; padding: 24px; min-height: calc(100vh - 52px); }
-.view.active { display: block; }
-
-/* ── TYPOGRAPHY ── */
-.page-title { font-size: 22px; font-weight: 600; margin-bottom: 4px; }
-.page-sub   { font-size: 13px; color: var(--text2); margin-bottom: 24px; }
-
-/* ── CARDS ── */
-.card { background: var(--bg2); border: 1px solid var(--border); border-radius: var(--radius); padding: 20px; margin-bottom: 16px; }
-.card-title { font-size: 13px; font-weight: 600; color: var(--text2); text-transform: uppercase; letter-spacing: .8px; margin-bottom: 12px; }
-.card h3 { font-size: 15px; font-weight: 600; margin-bottom: 8px; }
-
-/* ── STAT GRID ── */
-.stat-grid { display: grid; grid-template-columns: repeat(4,1fr); gap: 12px; margin-bottom: 20px; }
-.stat { background: var(--bg2); border: 1px solid var(--border); border-radius: var(--radius); padding: 16px; }
-.stat .val { font-size: 28px; font-weight: 700; font-family: var(--mono); }
-.stat .lbl { font-size: 12px; color: var(--text2); margin-top: 4px; }
-.stat .chg { font-size: 11px; margin-top: 6px; }
-.chg.up { color: var(--green); }
-.chg.dn { color: var(--red); }
-.chg.nt { color: var(--text3); }
-.stat.blue   { border-top: 2px solid var(--blue); }
-.stat.green  { border-top: 2px solid var(--green); }
-.stat.orange { border-top: 2px solid var(--orange); }
-.stat.purple { border-top: 2px solid var(--purple); }
-
-/* ── CHART GRID ── */
-.chart-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-bottom: 20px; }
-.chart-grid.three { grid-template-columns: 1fr 1fr 1fr; }
-.chart-wrap { background: var(--bg2); border: 1px solid var(--border); border-radius: var(--radius); padding: 16px; }
-.chart-wrap canvas { max-height: 220px; }
-
-/* ── PROGRESS BARS ── */
-.prog-row { margin-bottom: 12px; }
-.prog-meta { display: flex; justify-content: space-between; font-size: 12px; margin-bottom: 5px; }
-.prog-meta span:first-child { color: var(--text2); }
-.prog-meta span:last-child { color: var(--accent); font-family: var(--mono); font-size: 11px; }
-.prog-bar { height: 6px; background: var(--bg3); border-radius: 3px; overflow: hidden; }
-.prog-fill { height: 100%; border-radius: 3px; transition: width .6s ease; }
-.fill-blue   { background: var(--blue); }
-.fill-green  { background: var(--green); }
-.fill-orange { background: var(--orange); }
-.fill-purple { background: var(--purple); }
-
-/* ── TABLES ── */
-.tbl { width: 100%; border-collapse: collapse; font-size: 13px; }
-.tbl th { background: var(--bg3); color: var(--text2); padding: 10px 12px; text-align: left; font-size: 11px; text-transform: uppercase; letter-spacing: .8px; border-bottom: 1px solid var(--border); }
-.tbl td { padding: 10px 12px; border-bottom: 1px solid var(--border); color: var(--text); }
-.tbl tr:hover td { background: rgba(255,255,255,.03); }
-.tbl tr:last-child td { border-bottom: none; }
-
-/* ── FORMS ── */
-.form-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
-.form-grid.three { grid-template-columns: 1fr 1fr 1fr; }
-.form-full { grid-column: 1/-1; }
-.field { display: flex; flex-direction: column; gap: 6px; }
-.field label { font-size: 12px; color: var(--text2); font-weight: 500; }
-.field input, .field select, .field textarea {
-  background: var(--bg3); border: 1px solid var(--border); border-radius: 6px;
-  color: var(--text); padding: 9px 12px; font-size: 13px; font-family: var(--font);
-  transition: border-color .15s;
+@media (prefers-color-scheme:dark){
+  :root{color-scheme:dark;
+    --page:#0b0b0b; --surface:#191919; --ink:#efefef; --ink2:#9c9c9c; --grid:#303030; --axis:#474747; --hair:rgba(255,255,255,.10);
+    --brand:#6fc2a9; --brand-soft:#17332b;
+    --mau:#338ced; --tsv:#e76624; --fem:#9887ef; --male:#00a888; --youth:#e24d8b; --plan:#9c9c9c;
+    --good-ink:#53c556; --crit-ink:#f08080; --warn-ink:#fbb315;
+    --good-bg:#12301a; --warn-bg:#3a2f0b; --crit-bg:#3d1618; --neutral-bg:#262a28;}
 }
-.field input:focus, .field select:focus, .field textarea:focus {
-  outline: none; border-color: var(--accent);
-}
-.field textarea { resize: vertical; min-height: 80px; }
-.field select option { background: var(--bg3); }
-.required { color: var(--red); }
-
-.form-section { margin-bottom: 24px; }
-.form-section-title {
-  font-size: 11px; font-weight: 600; text-transform: uppercase; letter-spacing: 1px;
-  color: var(--text3); padding-bottom: 8px; border-bottom: 1px solid var(--border);
-  margin-bottom: 16px;
-}
-
-/* ── BUTTONS ── */
-.btn { display: inline-flex; align-items: center; gap: 6px; padding: 8px 16px; border-radius: 6px; font-size: 13px; font-weight: 500; cursor: pointer; border: 1px solid transparent; transition: all .15s; font-family: var(--font); }
-.btn-primary { background: var(--green2); border-color: var(--green); color: white; }
-.btn-primary:hover { background: #2ea043; }
-.btn-secondary { background: var(--bg3); border-color: var(--border2); color: var(--text); }
-.btn-secondary:hover { background: #2d333b; }
-.btn-danger { background: transparent; border-color: var(--red); color: var(--red); }
-.btn-danger:hover { background: rgba(248,81,73,.1); }
-.btn-icon { padding: 6px 10px; font-size: 13px; }
-.btn-row { display: flex; gap: 10px; margin-top: 20px; }
-
-/* ── TAGS / BADGES ── */
-.tag { display: inline-block; padding: 2px 8px; border-radius: 12px; font-size: 11px; font-weight: 500; }
-.tag-gov    { background: rgba(56,139,253,.15); color: var(--blue); border: 1px solid rgba(56,139,253,.3); }
-.tag-con    { background: rgba(63,185,80,.15); color: var(--green); border: 1px solid rgba(63,185,80,.3); }
-.tag-eco    { background: rgba(227,179,65,.15); color: var(--orange); border: 1px solid rgba(227,179,65,.3); }
-.tag-cross  { background: rgba(163,113,247,.15); color: var(--purple); border: 1px solid rgba(163,113,247,.3); }
-.tag-impact { background: rgba(88,166,255,.15); color: var(--accent); border: 1px solid rgba(88,166,255,.3); }
-.tag-green  { background: rgba(63,185,80,.15); color: var(--green); }
-.tag-orange { background: rgba(227,179,65,.15); color: var(--orange); }
-.tag-red    { background: rgba(248,81,73,.15); color: var(--red); }
-.tag-pending{ background: rgba(227,179,65,.15); color: var(--orange); border:1px solid rgba(227,179,65,.3); }
-.tag-synced { background: rgba(63,185,80,.15); color: var(--green); border:1px solid rgba(63,185,80,.3); }
-
-/* ── ALERT ── */
-.alert { border-radius: 6px; padding: 12px 16px; font-size: 13px; margin-bottom: 16px; display: flex; align-items: flex-start; gap: 10px; }
-.alert-info { background: rgba(56,139,253,.1); border: 1px solid rgba(56,139,253,.3); color: var(--blue); }
-.alert-success { background: rgba(63,185,80,.1); border: 1px solid rgba(63,185,80,.3); color: var(--green); }
-.alert-warn { background: rgba(227,179,65,.1); border: 1px solid rgba(227,179,65,.3); color: var(--orange); }
-.alert span { font-size: 16px; }
-
-/* ── TABS ── */
-.tab-bar { display: flex; border-bottom: 1px solid var(--border); margin-bottom: 20px; gap: 2px; }
-.tab { padding: 10px 16px; font-size: 13px; cursor: pointer; color: var(--text2); border-bottom: 2px solid transparent; margin-bottom: -1px; transition: all .15s; }
-.tab:hover { color: var(--text); }
-.tab.active { color: var(--accent); border-bottom-color: var(--accent); font-weight: 500; }
-
-/* ── OFFLINE QUEUE ── */
-.queue-item { display: flex; align-items: center; gap: 12px; padding: 10px 14px; border: 1px solid var(--border); border-radius: 6px; margin-bottom: 8px; background: var(--bg2); }
-.queue-item .qi-info { flex: 1; }
-.queue-item .qi-form { font-size: 12px; font-weight: 600; }
-.queue-item .qi-time { font-size: 11px; color: var(--text3); font-family: var(--mono); }
-
-/* ── MAP PLACEHOLDER ── */
-.map-placeholder { background: var(--bg3); border: 1px solid var(--border); border-radius: var(--radius); height: 280px; display: flex; align-items: center; justify-content: center; color: var(--text3); font-size: 13px; position: relative; overflow: hidden; }
-.map-dots { position: absolute; inset: 0; }
-.map-dot { position: absolute; width: 10px; height: 10px; border-radius: 50%; cursor: pointer; }
-.map-dot::after { content: ''; position: absolute; inset: -4px; border-radius: 50%; border: 1.5px solid currentColor; opacity: .4; animation: ripple 2s infinite; }
-@keyframes ripple { 0%{transform:scale(1);opacity:.4} 100%{transform:scale(2.5);opacity:0} }
-.map-dot:hover .map-tooltip { display: block; }
-.map-tooltip { display: none; position: absolute; left: 14px; top: -4px; background: var(--bg); border: 1px solid var(--border); padding: 4px 8px; border-radius: 4px; font-size: 11px; white-space: nowrap; z-index: 10; color: var(--text); }
-
-/* ── FORM TABS ── */
-.form-tab-bar { display: flex; gap: 8px; margin-bottom: 20px; flex-wrap: wrap; }
-.form-tab { padding: 6px 14px; border-radius: 20px; font-size: 12px; cursor: pointer; border: 1px solid var(--border); color: var(--text2); transition: all .15s; }
-.form-tab:hover { border-color: var(--border2); color: var(--text); }
-.form-tab.active { background: rgba(56,139,253,.15); border-color: var(--accent); color: var(--accent); }
-
-/* ── TOAST ── */
-.toast { position: fixed; bottom: 20px; right: 20px; background: var(--bg2); border: 1px solid var(--border); border-radius: 8px; padding: 12px 16px; font-size: 13px; z-index: 1000; transform: translateY(80px); opacity: 0; transition: all .3s; max-width: 320px; }
-.toast.show { transform: translateY(0); opacity: 1; }
-.toast.success { border-left: 3px solid var(--green); }
-.toast.error   { border-left: 3px solid var(--red); }
-.toast.info    { border-left: 3px solid var(--blue); }
-
-/* ── SCROLLBAR ── */
-::-webkit-scrollbar { width: 6px; height: 6px; }
-::-webkit-scrollbar-track { background: transparent; }
-::-webkit-scrollbar-thumb { background: var(--border2); border-radius: 3px; }
-
-/* ── RESPONSIVE ── */
-@media (max-width: 900px) {
-  .app { grid-template-columns: 1fr; grid-template-rows: 52px 48px 1fr; }
-  .sidebar { grid-row: 2; grid-column: 1; border-right: none; border-bottom: 1px solid var(--border); overflow-x: auto; white-space: nowrap; display: flex; padding: 0 8px; align-items: center; }
-  .sidebar-section { display: none; }
-  .nav-item { display: inline-flex; padding: 8px 12px; margin: 2px; }
-  .stat-grid { grid-template-columns: 1fr 1fr; }
-  .chart-grid, .chart-grid.three { grid-template-columns: 1fr; }
-  .form-grid, .form-grid.three { grid-template-columns: 1fr; }
-}
+*{box-sizing:border-box}
+body{margin:0;background:var(--page);color:var(--ink);font:14px/1.45 system-ui,-apple-system,"Segoe UI",sans-serif}
+button,select{font:inherit;color:inherit}
+header{background:var(--brand);color:#fff;padding:14px 24px 0}
+@media (prefers-color-scheme:dark){header{color:#0b0b0b}}
+header h1{margin:0;font-size:19px;font-weight:650}
+header .sub{opacity:.85;font-size:12.5px;margin-top:2px}
+nav{display:flex;gap:2px;margin-top:12px;flex-wrap:wrap}
+nav button{background:transparent;border:0;color:inherit;opacity:.8;padding:9px 16px;border-radius:8px 8px 0 0;cursor:pointer;font-weight:550}
+nav button[aria-selected=true]{background:var(--page);color:var(--ink);opacity:1}
+#demo{background:var(--warn-bg);color:var(--warn-ink);border-bottom:1px solid var(--hair);padding:7px 24px;font-size:13px;display:none}
+#demo b{font-weight:650}
+.bar{display:flex;gap:18px;flex-wrap:wrap;align-items:center;padding:12px 24px;background:var(--surface);border-bottom:1px solid var(--hair)}
+.bar label{font-size:12px;color:var(--ink2);display:flex;flex-direction:column;gap:3px}
+.seg{display:inline-flex;border:1px solid var(--axis);border-radius:8px;overflow:hidden}
+.seg button{border:0;background:var(--surface);padding:6px 12px;cursor:pointer}
+.seg button+button{border-left:1px solid var(--axis)}
+.seg button[aria-pressed=true]{background:var(--brand);color:#fff}
+@media (prefers-color-scheme:dark){.seg button[aria-pressed=true]{color:#0b0b0b}}
+select{border:1px solid var(--axis);border-radius:8px;padding:6px 8px;background:var(--surface)}
+main{padding:20px 24px 60px;max-width:1280px;margin:0 auto}
+h2{font-size:16px;margin:26px 0 10px}
+h2:first-child{margin-top:0}
+.muted{color:var(--ink2)}
+.card{background:var(--surface);border:1px solid var(--hair);border-radius:12px;padding:16px}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px}
+.tile .n{font-size:30px;font-weight:650;line-height:1.1}
+.tile .l{color:var(--ink2);font-size:12.5px;margin-top:4px}
+.chip{display:inline-flex;align-items:center;gap:5px;border-radius:999px;padding:2px 9px 2px 7px;font-size:12px;font-weight:600;white-space:nowrap}
+.chip.on_track,.chip.target_met{background:var(--good-bg);color:var(--good-ink)}
+.chip.watch{background:var(--warn-bg);color:var(--warn-ink)}
+.chip.off_track{background:var(--crit-bg);color:var(--crit-ink)}
+.chip.none{background:var(--neutral-bg);color:var(--ink2)}
+.stack{display:flex;gap:2px;height:16px}
+.stack div{border-radius:3px;min-width:3px}
+.legend{display:flex;gap:16px;flex-wrap:wrap;margin-top:10px;font-size:12.5px}
+.legend span{display:inline-flex;align-items:center;gap:6px}
+.dot{width:10px;height:10px;border-radius:3px;display:inline-block}
+table{border-collapse:collapse;width:100%}
+th{font-size:11.5px;text-transform:uppercase;letter-spacing:.03em;color:var(--ink2);text-align:left;font-weight:600;padding:8px 10px;border-bottom:1px solid var(--axis);position:sticky;top:0;background:var(--surface)}
+td{padding:9px 10px;border-bottom:1px solid var(--grid);vertical-align:middle}
+tr.lvl td{background:var(--brand-soft);font-weight:650;color:var(--brand);padding:7px 10px;font-size:12.5px}
+tr.row{cursor:pointer}
+tr.row:hover td{background:color-mix(in srgb,var(--brand) 7%,transparent)}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
+.code{font-weight:650;white-space:nowrap}
+.ls{display:inline-block;font-size:11px;font-weight:650;border-radius:5px;padding:0 6px;margin-right:6px;color:#fff}
+.ls.MAU{background:var(--mau)}.ls.TSV{background:var(--tsv)}.ls.ALL,.ls.SOK{background:var(--neutral)}
+.track{position:relative;width:150px;height:8px;background:var(--grid);border-radius:4px}
+.track i{position:absolute;left:0;top:0;bottom:0;background:var(--mau);border-radius:4px}
+.track b{position:absolute;top:-4px;bottom:-4px;width:2px;background:var(--ink)}
+.small{font-size:12px}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(380px,1fr));gap:14px}
+.att{display:flex;align-items:center;gap:12px;padding:8px 0;border-bottom:1px solid var(--grid);cursor:pointer}
+.att:last-child{border:0}
+.att .t{flex:1}
+.matrix td,.matrix th{text-align:center;padding:6px 8px;white-space:nowrap}
+.matrix td:first-child,.matrix th:first-child{text-align:left}
+.cell{border-radius:6px;padding:3px 8px;font-weight:600;font-size:12px;display:inline-block;min-width:72px}
+.cell.ok{background:var(--good-bg);color:var(--good-ink)}
+.cell.part{background:var(--warn-bg);color:var(--warn-ink)}
+.cell.miss{background:var(--crit-bg);color:var(--crit-ink)}
+.cell.na{color:var(--ink2)}
+#drawer{position:fixed;top:0;right:0;bottom:0;width:min(640px,100%);background:var(--surface);border-left:1px solid var(--axis);box-shadow:-8px 0 24px rgba(0,0,0,.15);transform:translateX(105%);transition:transform .2s;overflow:auto;padding:20px 22px 40px;z-index:20}
+#drawer.open{transform:none}
+#drawer h3{margin:0 0 2px;font-size:17px}
+#close{position:absolute;top:12px;right:14px;border:1px solid var(--axis);background:var(--surface);border-radius:8px;padding:4px 10px;cursor:pointer}
+.kv{display:grid;grid-template-columns:repeat(auto-fit,minmax(110px,1fr));gap:10px;margin:14px 0}
+.kv div{background:var(--page);border-radius:8px;padding:8px 10px}
+.kv .k{font-size:11px;color:var(--ink2);text-transform:uppercase;letter-spacing:.03em}
+.kv .v{font-size:17px;font-weight:650}
+#tip{position:fixed;pointer-events:none;background:var(--ink);color:var(--surface);border-radius:8px;padding:6px 9px;font-size:12px;z-index:40;display:none;max-width:260px}
+svg text{font-family:inherit;fill:var(--ink2);font-size:11px}
+.sbtn{border:1px solid var(--axis);background:var(--surface);border-radius:8px;padding:3px 10px;cursor:pointer;font-size:12px}
+.msg{padding:40px;text-align:center}
+.pill{font-size:11px;background:var(--neutral-bg);color:var(--ink2);border-radius:999px;padding:1px 8px;margin-right:4px;white-space:nowrap}
+.hidden{display:none}
+ul.clean{margin:6px 0 0;padding-left:18px}
+ul.clean li{margin:3px 0}
+@media (max-width:760px){.hide-s{display:none}.track{width:90px}main{padding:14px 12px 60px}}
 </style>
 </head>
 <body>
-
-<div class="app">
-
-<!-- ── TOPBAR ── -->
-<header class="topbar">
-  <div class="logo">SOK<span>/</span>MIS</div>
-  <div class="topbar-kobo" style="font-size:11px;background:rgba(63,185,80,.12);border:1px solid rgba(63,185,80,.3);color:var(--green);padding:3px 10px;border-radius:4px;font-family:var(--mono)">⬡ Kobo Connected</div>
-  <div class="sync-status" id="syncStatus">
-    <div class="sync-dot" id="syncDot"></div>
-    <span id="syncLabel">Online</span>
-    <span class="pending-badge" id="pendingBadge" style="display:none">0 pending</span>
-  </div>
-  <button class="btn btn-secondary" style="font-size:12px;padding:5px 12px" onclick="syncNow()">⟳ Sync</button>
+<header>
+  <h1>Harmony in Habitat · Monitoring Information System</h1>
+  <div class="sub" id="fresh">Loading…</div>
+  <nav role="tablist" id="tabs"></nav>
 </header>
-
-<!-- ── SIDEBAR ── -->
-<nav class="sidebar">
-  <div class="sidebar-section">Overview</div>
-  <div class="nav-item active" onclick="nav('dashboard')"><span class="icon">▦</span> Dashboard</div>
-  <div class="nav-item" onclick="nav('map')"><span class="icon">◉</span> Field Map</div>
-
-  <div class="sidebar-section">Data Collection</div>
-  <div class="nav-item" onclick="nav('form-governance')"><span class="icon">⊞</span> Governance Form <span class="badge tag-gov" style="padding:1px 5px;font-size:9px">SO1</span></div>
-  <div class="nav-item" onclick="nav('form-conservation')"><span class="icon">⊞</span> Conservation Form <span class="badge tag-con" style="padding:1px 5px;font-size:9px">SO2</span></div>
-  <div class="nav-item" onclick="nav('form-livelihoods')"><span class="icon">⊞</span> Livelihoods Form <span class="badge tag-eco" style="padding:1px 5px;font-size:9px">SO3</span></div>
-  <div class="nav-item" onclick="nav('form-ranger')"><span class="icon">⊞</span> Ranger Patrol Form</div>
-  <div class="nav-item" onclick="nav('form-restoration')"><span class="icon">⊞</span> Restoration Form</div>
-  <div class="nav-item" onclick="nav('form-training')"><span class="icon">⊞</span> Training Form</div>
-
-  <div class="sidebar-section">Database</div>
-  <div class="nav-item" onclick="nav('database')"><span class="icon">⊟</span> Records</div>
-  <div class="nav-item" onclick="nav('indicators')"><span class="icon">◈</span> Indicators</div>
-  <div class="nav-item" onclick="nav('offline-queue')"><span class="icon">⏱</span> Offline Queue <span class="badge" id="queueBadge">0</span></div>
-
-  <div class="sidebar-section">Admin</div>
-  <div class="nav-item" onclick="nav('settings')"><span class="icon">⚙</span> Settings</div>
-</nav>
-
-<!-- ── MAIN ── -->
-<main class="main">
-
-<!-- ════════════════ DASHBOARD ════════════════ -->
-<section class="view active" id="view-dashboard">
-  <div class="page-title">Dashboard</div>
-  <div class="page-sub">Live summary of project indicators — Mau Forest &amp; Tsavo Ecosystems</div>
-
-  <div class="stat-grid">
-    <div class="stat blue">
-      <div class="val" id="stat-records">0</div>
-      <div class="lbl">Total Records Collected</div>
-      <div class="chg nt" id="stat-records-chg">across all forms</div>
-    </div>
-    <div class="stat green">
-      <div class="val" id="stat-people">0</div>
-      <div class="lbl">People Reached</div>
-      <div class="chg up" id="stat-people-chg">↑ target: 26,000</div>
-    </div>
-    <div class="stat orange">
-      <div class="val" id="stat-ha">0 ha</div>
-      <div class="lbl">Hectares Under Restoration</div>
-      <div class="chg nt">target: 7,700 ha</div>
-    </div>
-    <div class="stat purple">
-      <div class="val" id="stat-cbos">0</div>
-      <div class="lbl">CBOs with Improved Governance</div>
-      <div class="chg nt">target: 13</div>
-    </div>
-  </div>
-
-  <div class="chart-grid">
-    <div class="chart-wrap">
-      <div class="card-title">Output Progress vs. Targets</div>
-      <canvas id="chart-progress"></canvas>
-    </div>
-    <div class="chart-wrap">
-      <div class="card-title">Data Collection by Month</div>
-      <canvas id="chart-monthly"></canvas>
-    </div>
-  </div>
-
-  <div class="chart-grid three">
-    <div class="chart-wrap">
-      <div class="card-title">Gender Disaggregation — Trained Participants</div>
-      <canvas id="chart-gender"></canvas>
-    </div>
-    <div class="chart-wrap">
-      <div class="card-title">Wildlife Crime Incidents (Mau &amp; Tsavo)</div>
-      <canvas id="chart-crime"></canvas>
-    </div>
-    <div class="chart-wrap">
-      <div class="card-title">Form Submissions by Type</div>
-      <canvas id="chart-forms"></canvas>
-    </div>
-  </div>
-
-  <div style="display:grid;grid-template-columns:1fr 1fr;gap:16px">
-    <div class="card">
-      <div class="card-title">SO Indicator Progress</div>
-      <div id="indicator-progress"></div>
-    </div>
-    <div class="card">
-      <div class="card-title">Recent Submissions</div>
-      <table class="tbl" id="recent-table">
-        <thead><tr><th>Form</th><th>Site</th><th>By</th><th>When</th><th>Status</th></tr></thead>
-        <tbody id="recent-tbody"></tbody>
-      </table>
-    </div>
-  </div>
-</section>
-
-<!-- ════════════════ MAP ════════════════ -->
-<section class="view" id="view-map">
-  <div class="page-title">Field Map</div>
-  <div class="page-sub">Site locations across Mau Forest and Tsavo ecosystems</div>
-  <div class="alert alert-info"><span>ℹ</span> Interactive mapping requires GPS-enabled device. Dots represent recorded field data collection sites.</div>
-  <div class="map-placeholder">
-    <div class="map-dots" id="mapDots"></div>
-    <span style="z-index:1;color:var(--text3);font-size:12px">Mau–Mara | Tsavo Landscape — Southern Kenya</span>
-  </div>
-  <div style="margin-top:16px;display:grid;grid-template-columns:repeat(3,1fr);gap:12px" id="mapStats"></div>
-</section>
-
-<!-- ════════════════ GOVERNANCE FORM ════════════════ -->
-<section class="view" id="view-form-governance">
-  <div class="page-title">Governance Data Collection <span class="tag tag-gov">SO1</span></div>
-  <div class="page-sub">CBO capacity, platform meetings, governance scores — works offline</div>
-  <div class="alert alert-warn" id="offlineAlert-governance" style="display:none"><span>⚠</span> You are offline. This record will be saved locally and synced when connectivity is restored.</div>
-
-  <div class="tab-bar">
-    <div class="tab active" onclick="switchFormTab(this,'gtab-cbo')">CBO Capacity</div>
-    <div class="tab" onclick="switchFormTab(this,'gtab-platform')">Platform Meeting</div>
-    <div class="tab" onclick="switchFormTab(this,'gtab-nrgt')">NRGT Score</div>
-  </div>
-
-  <!-- CBO CAPACITY TAB -->
-  <div id="gtab-cbo">
-    <div class="form-section">
-      <div class="form-section-title">Context</div>
-      <div class="form-grid">
-        <div class="field"><label>Date <span class="required">*</span></label><input type="date" id="g-date" required/></div>
-        <div class="field"><label>Ecosystem <span class="required">*</span></label>
-          <select id="g-eco"><option value="">-- Select --</option><option>Mau Forest</option><option>Tsavo</option><option>SOK Landscape</option></select></div>
-        <div class="field"><label>CBO Name <span class="required">*</span></label>
-          <select id="g-cbo"><option value="">-- Select --</option>
-            <option>Mau CFA #1</option><option>Mau CFA #2</option><option>Upper Mau WRUA</option>
-            <option>Tsavo Conservancy A</option><option>Tsavo Conservancy B</option>
-            <option>Kimana Conservancy</option><option>Tsavo East CBO</option></select></div>
-        <div class="field"><label>CBO Type</label>
-          <select id="g-cbotype"><option>CFA</option><option>WRUA</option><option>Conservancy</option><option>Other</option></select></div>
-        <div class="field"><label>Data Collector <span class="required">*</span></label><input type="text" id="g-collector" placeholder="Full name"/></div>
-        <div class="field"><label>Organisation</label>
-          <select id="g-org"><option>WWF Kenya</option><option>KWCA</option><option>TTWCA</option><option>Rhino Ark</option><option>CIFOR-ICRAF</option></select></div>
-      </div>
-    </div>
-
-    <div class="form-section">
-      <div class="form-section-title">Membership &amp; Representation (Indicator 1.1.3, SO1.1.2)</div>
-      <div class="form-grid three">
-        <div class="field"><label>Total Registered Members</label><input type="number" id="g-total" min="0"/></div>
-        <div class="field"><label>Women Members (#)</label><input type="number" id="g-women" min="0"/></div>
-        <div class="field"><label>Youth Members (#)</label><input type="number" id="g-youth" min="0"/></div>
-        <div class="field"><label>IP/Minority Members (#)</label><input type="number" id="g-ip" min="0"/></div>
-        <div class="field"><label>Women in Board/Mgt (%)</label><input type="number" id="g-women-board" min="0" max="100"/></div>
-        <div class="field"><label>Youth in Board/Mgt (%)</label><input type="number" id="g-youth-board" min="0" max="100"/></div>
-      </div>
-    </div>
-
-    <div class="form-section">
-      <div class="form-section-title">Governance Capacity (Indicator 1.1.1)</div>
-      <div class="form-grid">
-        <div class="field"><label>NRGT Capacity Score (0–100)</label><input type="number" id="g-nrgt" min="0" max="100"/></div>
-        <div class="field"><label>Management Plan Status</label>
-          <select id="g-plan"><option>Not started</option><option>In progress</option><option>Draft completed</option><option>Adopted</option><option>Under implementation</option></select></div>
-        <div class="field"><label>CBO Trained on Inclusive Governance?</label>
-          <select id="g-trained"><option>No</option><option>Yes – this reporting period</option><option>Yes – previously</option></select></div>
-        <div class="field"><label>Training Date (if applicable)</label><input type="date" id="g-train-date"/></div>
-        <div class="form-full field"><label>Observations / Key Issues</label><textarea id="g-notes" placeholder="Describe any governance challenges, achievements or context..."></textarea></div>
-      </div>
-    </div>
-    <div class="btn-row">
-      <button class="btn btn-primary" onclick="submitForm('governance')">💾 Save Record</button>
-      <button class="btn btn-secondary" onclick="clearForm('governance')">Clear</button>
-    </div>
-  </div>
-
-  <!-- PLATFORM TAB -->
-  <div id="gtab-platform" style="display:none">
-    <div class="form-section">
-      <div class="form-section-title">Platform Meeting Record (Indicator 1.2.2)</div>
-      <div class="form-grid">
-        <div class="field"><label>Date <span class="required">*</span></label><input type="date" id="gp-date"/></div>
-        <div class="field"><label>Platform</label>
-          <select id="gp-platform"><option>Mau-Mara Ecosystem Platform</option><option>Tsavo Ecosystem Platform</option><option>SOK Landscape Platform</option></select></div>
-        <div class="field"><label>Total Attendees</label><input type="number" id="gp-total" min="0"/></div>
-        <div class="field"><label>Women Attendees (#)</label><input type="number" id="gp-women" min="0"/></div>
-        <div class="field"><label>Youth Attendees (#)</label><input type="number" id="gp-youth" min="0"/></div>
-        <div class="field"><label>IP Attendees (#)</label><input type="number" id="gp-ip" min="0"/></div>
-        <div class="field"><label>Coordinated Actions Agreed (#)</label><input type="number" id="gp-actions" min="0"/></div>
-        <div class="field"><label>Collector</label><input type="text" id="gp-collector"/></div>
-        <div class="form-full field"><label>Meeting Outcomes / Decisions</label><textarea id="gp-notes"></textarea></div>
-      </div>
-    </div>
-    <div class="btn-row">
-      <button class="btn btn-primary" onclick="submitForm('platform')">💾 Save Record</button>
-      <button class="btn btn-secondary" onclick="clearForm('platform')">Clear</button>
-    </div>
-  </div>
-
-  <!-- NRGT TAB -->
-  <div id="gtab-nrgt" style="display:none">
-    <div class="form-section">
-      <div class="form-section-title">NRGT Governance Score (SO1 Indicator 1.1)</div>
-      <div class="form-grid">
-        <div class="field"><label>Date</label><input type="date" id="gn-date"/></div>
-        <div class="field"><label>Ecosystem</label><select id="gn-eco"><option>Mau Forest</option><option>Tsavo</option></select></div>
-        <div class="field"><label>CBO</label><input type="text" id="gn-cbo"/></div>
-        <div class="field"><label>Legitimacy &amp; Voice Score (%)</label><input type="number" id="gn-lv" min="0" max="100"/></div>
-        <div class="field"><label>Direction Score (%)</label><input type="number" id="gn-dir" min="0" max="100"/></div>
-        <div class="field"><label>Performance Score (%)</label><input type="number" id="gn-perf" min="0" max="100"/></div>
-        <div class="field"><label>Accountability Score (%)</label><input type="number" id="gn-acc" min="0" max="100"/></div>
-        <div class="field"><label>Assessor</label><input type="text" id="gn-assessor"/></div>
-        <div class="form-full field"><label>Notes</label><textarea id="gn-notes"></textarea></div>
-      </div>
-    </div>
-    <div class="btn-row">
-      <button class="btn btn-primary" onclick="submitForm('nrgt')">💾 Save Record</button>
-    </div>
-  </div>
-</section>
-
-<!-- ════════════════ CONSERVATION FORM ════════════════ -->
-<section class="view" id="view-form-conservation">
-  <div class="page-title">Conservation Data Collection <span class="tag tag-con">SO2</span></div>
-  <div class="page-sub">Wildlife crime, IMET scores, habitat status — works offline</div>
-  <div class="alert alert-warn" id="offlineAlert-conservation" style="display:none"><span>⚠</span> Offline mode — record will sync automatically.</div>
-
-  <div class="tab-bar">
-    <div class="tab active" onclick="switchFormTab(this,'ctab-crime')">Wildlife Crime</div>
-    <div class="tab" onclick="switchFormTab(this,'ctab-imet')">IMET Assessment</div>
-    <div class="tab" onclick="switchFormTab(this,'ctab-habitat')">Habitat Status</div>
-  </div>
-
-  <!-- WILDLIFE CRIME TAB -->
-  <div id="ctab-crime">
-    <div class="form-section">
-      <div class="form-section-title">Incident Details (Indicator 2.2 / SO2.2)</div>
-      <div class="form-grid">
-        <div class="field"><label>Date of Incident <span class="required">*</span></label><input type="date" id="c-date"/></div>
-        <div class="field"><label>Ecosystem</label><select id="c-eco"><option>Mau Forest</option><option>Tsavo</option></select></div>
-        <div class="field"><label>Incident Type</label>
-          <select id="c-type">
-            <option>Wildlife poaching</option><option>Illegal logging</option><option>Charcoal production</option>
-            <option>Illegal cultivation</option><option>Bushmeat</option><option>Other forestry crime</option></select></div>
-        <div class="field"><label>Sub-Location</label><input type="text" id="c-location"/></div>
-        <div class="field"><label>GPS Latitude</label><input type="number" id="c-lat" step="0.000001"/></div>
-        <div class="field"><label>GPS Longitude</label><input type="number" id="c-lon" step="0.000001"/></div>
-        <div class="field"><label>Species (if wildlife)</label><input type="text" id="c-species"/></div>
-        <div class="field"><label>Carcasses Found (#)</label><input type="number" id="c-carcass" min="0" value="0"/></div>
-        <div class="field"><label>Logged Trees (#)</label><input type="number" id="c-trees" min="0" value="0"/></div>
-        <div class="field"><label>Charcoal Kilns (#)</label><input type="number" id="c-kilns" min="0" value="0"/></div>
-        <div class="field"><label>Area Illegally Cultivated (ha)</label><input type="number" id="c-cultiv" min="0" step="0.1" value="0"/></div>
-        <div class="field"><label>Action Taken</label>
-          <select id="c-action"><option>Reported to authorities</option><option>Patrol intervention</option><option>Arrest made</option><option>No action possible</option><option>Under investigation</option></select></div>
-        <div class="field"><label>Reported By</label><input type="text" id="c-ranger"/></div>
-        <div class="form-full field"><label>Incident Description</label><textarea id="c-notes"></textarea></div>
-      </div>
-    </div>
-    <div class="btn-row">
-      <button class="btn btn-primary" onclick="submitForm('wildlife-crime')">💾 Save Incident</button>
-      <button class="btn btn-secondary" onclick="clearForm('conservation')">Clear</button>
-    </div>
-  </div>
-
-  <!-- IMET TAB -->
-  <div id="ctab-imet" style="display:none">
-    <div class="form-section">
-      <div class="form-section-title">IMET Management Effectiveness (Indicator 2.3)</div>
-      <div class="form-grid">
-        <div class="field"><label>Assessment Date</label><input type="date" id="im-date"/></div>
-        <div class="field"><label>Protected/Conserved Area</label><input type="text" id="im-area"/></div>
-        <div class="field"><label>Ecosystem</label><select id="im-eco"><option>Mau Forest</option><option>Tsavo</option></select></div>
-        <div class="field"><label>Context Score (0–100)</label><input type="number" id="im-context" min="0" max="100"/></div>
-        <div class="field"><label>Planning Score (0–100)</label><input type="number" id="im-planning" min="0" max="100"/></div>
-        <div class="field"><label>Inputs Score (0–100)</label><input type="number" id="im-inputs" min="0" max="100"/></div>
-        <div class="field"><label>Process Score (0–100)</label><input type="number" id="im-process" min="0" max="100"/></div>
-        <div class="field"><label>Outputs Score (0–100)</label><input type="number" id="im-outputs" min="0" max="100"/></div>
-        <div class="field"><label>Outcomes Score (0–100)</label><input type="number" id="im-outcomes" min="0" max="100"/></div>
-        <div class="field"><label>Lead Assessor</label><input type="text" id="im-assessor"/></div>
-        <div class="form-full field"><label>Key Findings</label><textarea id="im-notes"></textarea></div>
-      </div>
-    </div>
-    <div class="btn-row">
-      <button class="btn btn-primary" onclick="submitForm('imet')">💾 Save Assessment</button>
-    </div>
-  </div>
-
-  <!-- HABITAT TAB -->
-  <div id="ctab-habitat" style="display:none">
-    <div class="form-section">
-      <div class="form-section-title">Habitat Status &amp; Land Cover (Indicator 2.1, 2.4)</div>
-      <div class="form-grid">
-        <div class="field"><label>Survey Date</label><input type="date" id="hab-date"/></div>
-        <div class="field"><label>Ecosystem</label><select id="hab-eco"><option>Mau Forest</option><option>Tsavo</option></select></div>
-        <div class="field"><label>Site Name</label><input type="text" id="hab-site"/></div>
-        <div class="field"><label>Total Area Surveyed (ha)</label><input type="number" id="hab-total" step="0.1"/></div>
-        <div class="field"><label>Natural Habitat (ha)</label><input type="number" id="hab-nat" step="0.1"/></div>
-        <div class="field"><label>Degraded Area (ha)</label><input type="number" id="hab-deg" step="0.1"/></div>
-        <div class="field"><label>Under Restoration (ha)</label><input type="number" id="hab-rest" step="0.1"/></div>
-        <div class="field"><label>NDVI Value (if available)</label><input type="number" id="hab-ndvi" step="0.001"/></div>
-        <div class="field"><label>Surveyor</label><input type="text" id="hab-surveyor"/></div>
-        <div class="form-full field"><label>Observations</label><textarea id="hab-notes"></textarea></div>
-      </div>
-    </div>
-    <div class="btn-row">
-      <button class="btn btn-primary" onclick="submitForm('habitat')">💾 Save Survey</button>
-    </div>
-  </div>
-</section>
-
-<!-- ════════════════ LIVELIHOODS FORM ════════════════ -->
-<section class="view" id="view-form-livelihoods">
-  <div class="page-title">Livelihoods &amp; Green Economy <span class="tag tag-eco">SO3</span></div>
-  <div class="page-sub">FCS, jobs, enterprise data — works offline</div>
-  <div class="alert alert-warn" id="offlineAlert-livelihoods" style="display:none"><span>⚠</span> Offline mode — will sync when online.</div>
-
-  <div class="form-section">
-    <div class="form-section-title">Household / Beneficiary Details</div>
-    <div class="form-grid">
-      <div class="field"><label>Date <span class="required">*</span></label><input type="date" id="l-date"/></div>
-      <div class="field"><label>Village / Community <span class="required">*</span></label><input type="text" id="l-village"/></div>
-      <div class="field"><label>Ecosystem</label><select id="l-eco"><option>Mau Forest</option><option>Tsavo</option></select></div>
-      <div class="field"><label>Respondent Name</label><input type="text" id="l-name"/></div>
-      <div class="field"><label>Gender</label><select id="l-gender"><option>Female</option><option>Male</option><option>Non-binary/Other</option></select></div>
-      <div class="field"><label>Age Group</label><select id="l-age"><option>Under 18</option><option>18–35 (Youth)</option><option>36–59</option><option>60+</option></select></div>
-      <div class="field"><label>Indigenous/Minority Group?</label><select id="l-ip"><option>No</option><option>Yes – Ogiek</option><option>Yes – Other</option></select></div>
-      <div class="field"><label>HH Type</label><select id="l-hhtype"><option>Female-headed HH</option><option>Male-headed HH</option><option>Youth-led</option></select></div>
-    </div>
-  </div>
-
-  <div class="form-section">
-    <div class="form-section-title">Food Consumption Score (FCS) — Indicator 3.1</div>
-    <div class="form-grid three">
-      <div class="field"><label>Cereals/Tubers (days/week, 0–7)</label><input type="number" id="l-fcs1" min="0" max="7"/></div>
-      <div class="field"><label>Pulses/Legumes (days/week)</label><input type="number" id="l-fcs2" min="0" max="7"/></div>
-      <div class="field"><label>Vegetables (days/week)</label><input type="number" id="l-fcs3" min="0" max="7"/></div>
-      <div class="field"><label>Fruit (days/week)</label><input type="number" id="l-fcs4" min="0" max="7"/></div>
-      <div class="field"><label>Meat/Fish/Eggs (days/week)</label><input type="number" id="l-fcs5" min="0" max="7"/></div>
-      <div class="field"><label>Dairy (days/week)</label><input type="number" id="l-fcs6" min="0" max="7"/></div>
-      <div class="field"><label>Sugar/Oil (days/week)</label><input type="number" id="l-fcs7" min="0" max="7"/></div>
-    </div>
-  </div>
-
-  <div class="form-section">
-    <div class="form-section-title">Livelihoods &amp; Enterprise (Indicators 3.2, 3.3)</div>
-    <div class="form-grid">
-      <div class="field"><label>Primary Livelihood</label>
-        <select id="l-livelihood"><option>Subsistence farming</option><option>Commercial farming</option><option>Livestock</option><option>Eco-tourism</option><option>Forestry enterprise</option><option>Honey/bee-keeping</option><option>Charcoal (unsustainable)</option><option>Employed</option><option>Other</option></select></div>
-      <div class="field"><label>Nature-Positive Livelihood Adopted?</label><select id="l-nbl"><option>No</option><option>Yes – since project</option><option>Yes – pre-existing</option></select></div>
-      <div class="field"><label>Has Green Job Created by Project?</label><select id="l-job"><option>No</option><option>Yes</option></select></div>
-      <div class="field"><label>Value Chain Involved In</label>
-        <select id="l-vc"><option>None</option><option>Horticulture</option><option>Livestock</option><option>Legumes</option><option>Tree-based food</option><option>Eco-tourism</option><option>Honey</option><option>Other</option></select></div>
-      <div class="field"><label>Monthly HH Income Estimate (KES)</label><input type="number" id="l-income" min="0"/></div>
-      <div class="field"><label>Training Received from Project?</label><select id="l-training"><option>No</option><option>Yes – governance</option><option>Yes – agriculture</option><option>Yes – enterprise/NBE</option><option>Yes – human rights</option><option>Multiple</option></select></div>
-      <div class="form-full field"><label>Key Livelihood Changes / Notes</label><textarea id="l-notes"></textarea></div>
-    </div>
-  </div>
-  <div class="btn-row">
-    <button class="btn btn-primary" onclick="submitForm('livelihoods')">💾 Save Record</button>
-    <button class="btn btn-secondary" onclick="clearForm('livelihoods')">Clear</button>
-  </div>
-</section>
-
-<!-- ════════════════ RANGER PATROL FORM ════════════════ -->
-<section class="view" id="view-form-ranger">
-  <div class="page-title">Ranger Patrol Record</div>
-  <div class="page-sub">Daily patrol data — HWC, patrols, ranger welfare — works offline</div>
-  <div class="alert alert-warn" id="offlineAlert-ranger" style="display:none"><span>⚠</span> Offline mode — will sync automatically.</div>
-  <div class="form-section">
-    <div class="form-section-title">Patrol Details (Indicator 2.2.1, 2.2.2)</div>
-    <div class="form-grid">
-      <div class="field"><label>Patrol Date <span class="required">*</span></label><input type="date" id="r-date"/></div>
-      <div class="field"><label>Ecosystem</label><select id="r-eco"><option>Mau Forest</option><option>Tsavo</option></select></div>
-      <div class="field"><label>Patrol Team</label><input type="text" id="r-team" placeholder="Team name / ID"/></div>
-      <div class="field"><label>Lead Ranger</label><input type="text" id="r-ranger"/></div>
-      <div class="field"><label>Team Size (#)</label><input type="number" id="r-size" min="1"/></div>
-      <div class="field"><label>Women on Patrol (#)</label><input type="number" id="r-women" min="0"/></div>
-      <div class="field"><label>Patrol Duration (hours)</label><input type="number" id="r-hours" min="0" step="0.5"/></div>
-      <div class="field"><label>Area Covered (km²)</label><input type="number" id="r-area" step="0.1"/></div>
-      <div class="field"><label>HWC Incidents Encountered (#)</label><input type="number" id="r-hwc" min="0" value="0"/></div>
-      <div class="field"><label>HWC Type (if any)</label>
-        <select id="r-hwctype"><option>None</option><option>Elephant crop raid</option><option>Predator attack on livestock</option><option>Human injury</option><option>Property damage</option><option>Other</option></select></div>
-      <div class="field"><label>Crimes Detected (#)</label><input type="number" id="r-crimes" min="0" value="0"/></div>
-      <div class="field"><label>Arrests Made (#)</label><input type="number" id="r-arrests" min="0" value="0"/></div>
-      <div class="form-full field"><label>Patrol Observations</label><textarea id="r-notes"></textarea></div>
-    </div>
-  </div>
-  <div class="btn-row">
-    <button class="btn btn-primary" onclick="submitForm('ranger-patrol')">💾 Save Patrol Record</button>
-    <button class="btn btn-secondary" onclick="clearForm('ranger')">Clear</button>
-  </div>
-</section>
-
-<!-- ════════════════ RESTORATION FORM ════════════════ -->
-<section class="view" id="view-form-restoration">
-  <div class="page-title">Restoration Monitoring</div>
-  <div class="page-sub">Riparian, forest &amp; rangeland restoration progress — works offline</div>
-  <div class="form-section">
-    <div class="form-section-title">Site &amp; Restoration Data (Indicators 2.3.1–2.3.3)</div>
-    <div class="form-grid">
-      <div class="field"><label>Survey Date <span class="required">*</span></label><input type="date" id="res-date"/></div>
-      <div class="field"><label>Ecosystem</label><select id="res-eco"><option>Mau Forest</option><option>Tsavo</option></select></div>
-      <div class="field"><label>Restoration Type</label>
-        <select id="res-type"><option>Riparian zone</option><option>Degraded forest</option><option>Rangeland</option></select></div>
-      <div class="field"><label>Site Name</label><input type="text" id="res-site"/></div>
-      <div class="field"><label>GPS Latitude</label><input type="number" id="res-lat" step="0.000001"/></div>
-      <div class="field"><label>GPS Longitude</label><input type="number" id="res-lon" step="0.000001"/></div>
-      <div class="field"><label>Area / Length Treated (ha or km)</label><input type="number" id="res-area" step="0.1"/></div>
-      <div class="field"><label>Unit</label><select id="res-unit"><option>ha</option><option>km</option></select></div>
-      <div class="field"><label>Seedlings Planted (#)</label><input type="number" id="res-seedlings" min="0"/></div>
-      <div class="field"><label>Species Used</label><input type="text" id="res-species" placeholder="e.g. Acacia, Grevillea"/></div>
-      <div class="field"><label>Vegetation Cover (%) — NDVI proxy</label><input type="number" id="res-cover" min="0" max="100"/></div>
-      <div class="field"><label>Survival Rate (%)</label><input type="number" id="res-survival" min="0" max="100"/></div>
-      <div class="field"><label>Community Workers Engaged (#)</label><input type="number" id="res-workers" min="0"/></div>
-      <div class="field"><label>Women Workers (#)</label><input type="number" id="res-womenwork" min="0"/></div>
-      <div class="field"><label>Surveyor</label><input type="text" id="res-surveyor"/></div>
-      <div class="form-full field"><label>Observations &amp; Challenges</label><textarea id="res-notes"></textarea></div>
-    </div>
-  </div>
-  <div class="btn-row">
-    <button class="btn btn-primary" onclick="submitForm('restoration')">💾 Save Survey</button>
-    <button class="btn btn-secondary" onclick="clearForm('restoration')">Clear</button>
-  </div>
-</section>
-
-<!-- ════════════════ TRAINING FORM ════════════════ -->
-<section class="view" id="view-form-training">
-  <div class="page-title">Training &amp; Capacity Building</div>
-  <div class="page-sub">Participant records for all trainings — works offline</div>
-  <div class="form-section">
-    <div class="form-section-title">Training Session Details (Indicators 1.1.2, 1.3.1, 2.2.2, 3.1.2)</div>
-    <div class="form-grid">
-      <div class="field"><label>Training Date <span class="required">*</span></label><input type="date" id="tr-date"/></div>
-      <div class="field"><label>Training Topic <span class="required">*</span></label>
-        <select id="tr-topic">
-          <option>Inclusive Governance</option><option>Human Rights / HRBA</option>
-          <option>HWC Prevention</option><option>Wildlife Crime / Ranger Skills</option>
-          <option>Sustainable Agriculture</option><option>Agroecology</option>
-          <option>Enterprise / NBE Skills</option><option>Eco-tourism</option>
-          <option>Community Ranger Code of Conduct</option><option>GBV / Safeguards</option>
-          <option>FSTP / Financial Management</option><option>Other</option></select></div>
-      <div class="field"><label>Linked Indicator</label>
-        <select id="tr-indicator"><option>1.1.2 CBO Members Trained</option><option>1.3.1 Human Rights Training</option><option>2.2.2 Rangers Trained</option><option>3.1.2 Nature+ Production</option><option>3.3.2 NBE Skills</option><option>Other</option></select></div>
-      <div class="field"><label>Ecosystem / Location</label><select id="tr-eco"><option>Mau Forest</option><option>Tsavo</option><option>SOK (multi-site)</option></select></div>
-      <div class="field"><label>Venue</label><input type="text" id="tr-venue"/></div>
-      <div class="field"><label>Organising Partner</label>
-        <select id="tr-org"><option>WWF Kenya</option><option>KWCA</option><option>TTWCA</option><option>Rhino Ark</option><option>CIFOR-ICRAF</option><option>Government</option></select></div>
-      <div class="field"><label>Total Participants <span class="required">*</span></label><input type="number" id="tr-total" min="0"/></div>
-      <div class="field"><label>Women (#)</label><input type="number" id="tr-women" min="0"/></div>
-      <div class="field"><label>Youth 18–35 (#)</label><input type="number" id="tr-youth" min="0"/></div>
-      <div class="field"><label>Indigenous People (#)</label><input type="number" id="tr-ip" min="0"/></div>
-      <div class="field"><label>Pre-test Avg Score (%)</label><input type="number" id="tr-pre" min="0" max="100"/></div>
-      <div class="field"><label>Post-test Avg Score (%)</label><input type="number" id="tr-post" min="0" max="100"/></div>
-      <div class="form-full field"><label>Key Learning Outcomes / Notes</label><textarea id="tr-notes"></textarea></div>
-    </div>
-  </div>
-  <div class="btn-row">
-    <button class="btn btn-primary" onclick="submitForm('training')">💾 Save Training Record</button>
-    <button class="btn btn-secondary" onclick="clearForm('training')">Clear</button>
-  </div>
-</section>
-
-<!-- ════════════════ DATABASE ════════════════ -->
-<section class="view" id="view-database">
-  <div class="page-title">Records Database</div>
-  <div class="page-sub">All submitted data — filter, search and export</div>
-  <div style="display:flex;gap:10px;margin-bottom:16px;flex-wrap:wrap;align-items:center">
-    <input type="text" id="dbSearch" placeholder="Search records..." style="background:var(--bg2);border:1px solid var(--border);border-radius:6px;color:var(--text);padding:8px 12px;font-size:13px;width:220px;" oninput="filterDB()"/>
-    <select id="dbFilter" style="background:var(--bg2);border:1px solid var(--border);border-radius:6px;color:var(--text);padding:8px 12px;font-size:13px;" onchange="filterDB()">
-      <option value="">All Forms</option>
-      <option value="governance">Governance</option>
-      <option value="platform">Platform</option>
-      <option value="nrgt">NRGT</option>
-      <option value="wildlife-crime">Wildlife Crime</option>
-      <option value="imet">IMET</option>
-      <option value="habitat">Habitat</option>
-      <option value="livelihoods">Livelihoods</option>
-      <option value="ranger-patrol">Ranger Patrol</option>
-      <option value="restoration">Restoration</option>
-      <option value="training">Training</option>
-    </select>
-    <select id="dbEco" style="background:var(--bg2);border:1px solid var(--border);border-radius:6px;color:var(--text);padding:8px 12px;font-size:13px;" onchange="filterDB()">
-      <option value="">All Ecosystems</option><option>Mau Forest</option><option>Tsavo</option>
-    </select>
-    <button class="btn btn-secondary btn-icon" onclick="exportCSV()">⬇ Export CSV</button>
-    <span style="margin-left:auto;font-size:12px;color:var(--text2)" id="dbCount">0 records</span>
-  </div>
-  <div class="card" style="overflow-x:auto">
-    <table class="tbl" id="dbTable">
-      <thead><tr><th>#</th><th>Form</th><th>Date</th><th>Ecosystem</th><th>Key Value</th><th>Collector</th><th>Sync</th><th>Actions</th></tr></thead>
-      <tbody id="dbTbody"></tbody>
-    </table>
-  </div>
-</section>
-
-<!-- ════════════════ INDICATORS ════════════════ -->
-<section class="view" id="view-indicators">
-  <div class="page-title">Indicator Tracker</div>
-  <div class="page-sub">Live progress against logframe indicators — auto-calculated from records</div>
-  <div id="indicatorCards"></div>
-</section>
-
-<!-- ════════════════ OFFLINE QUEUE ════════════════ -->
-<section class="view" id="view-offline-queue">
-  <div class="page-title">Offline Sync Queue</div>
-  <div class="page-sub">Records collected offline waiting to be synced to the central database</div>
-  <div class="alert alert-info"><span>ℹ</span> Records collected while offline are stored in your browser's local storage and will sync automatically when a connection is detected. Click "Force Sync" to attempt manually.</div>
-  <div style="display:flex;gap:10px;margin-bottom:16px">
-    <button class="btn btn-primary" onclick="syncNow()">⟳ Force Sync Now</button>
-    <button class="btn btn-danger" onclick="clearQueue()">🗑 Clear Queue</button>
-  </div>
-  <div id="queueList"></div>
-</section>
-
-<!-- ════════════════ SETTINGS ════════════════ -->
-<section class="view" id="view-settings">
-  <div class="page-title">Settings &amp; Configuration</div>
-  <div class="page-sub">User profile, sync settings, data management</div>
-  <div class="form-grid">
-    <div class="card">
-      <div class="card-title">User Profile</div>
-      <div class="form-grid" style="margin-top:0">
-        <div class="field"><label>Your Name</label><input type="text" id="set-name" placeholder="Full name"/></div>
-        <div class="field"><label>Organisation</label>
-          <select id="set-org"><option>WWF Kenya</option><option>KWCA</option><option>TTWCA</option><option>Rhino Ark</option><option>CIFOR-ICRAF</option><option>Government Partner</option></select></div>
-        <div class="field"><label>Primary Ecosystem</label>
-          <select id="set-eco"><option>Mau Forest</option><option>Tsavo</option><option>Both</option></select></div>
-        <div class="field"><label>Role</label>
-          <select id="set-role"><option>M&amp;E Officer</option><option>Field Officer</option><option>Ranger</option><option>Programme Manager</option><option>Data Analyst</option></select></div>
-      </div>
-      <button class="btn btn-primary" style="margin-top:12px" onclick="saveSettings()">Save Profile</button>
-    </div>
-    <div class="card">
-      <div class="card-title">Data Management</div>
-      <div style="display:flex;flex-direction:column;gap:10px;margin-top:4px">
-        <button class="btn btn-secondary" onclick="loadSeedData()">🌱 Load Demo Data</button>
-        <button class="btn btn-secondary" onclick="exportCSV()">⬇ Export All Data (CSV)</button>
-        <button class="btn btn-secondary" onclick="exportJSON()">⬇ Export All Data (JSON)</button>
-        <button class="btn btn-danger" onclick="clearAllData()">🗑 Clear All Records</button>
-      </div>
-    </div>
-  </div>
-  <div class="card" style="margin-top:0">
-    <div class="card-title">🔧 Kobo Connection Debugger</div>
-    <div style="display:flex;gap:10px;margin-bottom:12px;flex-wrap:wrap">
-      <button class="btn btn-secondary" onclick="runDiagnostics()">▶ Run Diagnostics</button>
-      <button class="btn btn-secondary" onclick="testSingleForm()">⬡ Test Form 6 (Training)</button>
-      <button class="btn btn-secondary" onclick="showRawSample()">{ } Show Raw Kobo Sample</button>
-    </div>
-    <div id="debugOutput" style="background:var(--bg3);border:1px solid var(--border);border-radius:6px;padding:12px;font-family:var(--mono);font-size:11px;color:var(--text2);white-space:pre-wrap;min-height:60px;max-height:320px;overflow-y:auto">
-Click "Run Diagnostics" to test the Kobo connection and field mapping.</div>
-  </div>
-    <table class="tbl">
-      <tbody>
-        <tr><td style="color:var(--text2);width:200px">MIS Version</td><td>SOK-MIS v2.0.0 (Kobo-connected)</td></tr>
-        <tr><td style="color:var(--text2)">Data Source</td><td>KoboToolbox — kf.kobotoolbox.org</td></tr>
-        <tr><td style="color:var(--text2)">API Token</td><td style="font-family:var(--mono);font-size:11px">567c…d6bc (configured)</td></tr>
-        <tr><td style="color:var(--text2)">Form 1 – Governance</td><td style="font-family:var(--mono);font-size:11px">acrgKMRUUfTAevjPxvCE3k</td></tr>
-        <tr><td style="color:var(--text2)">Form 2 – Conservation</td><td style="font-family:var(--mono);font-size:11px">aEJYxv2nZTD6i6nZmhW8MP</td></tr>
-        <tr><td style="color:var(--text2)">Form 3 – Livelihoods</td><td style="font-family:var(--mono);font-size:11px">aGyUjjEnDf8pcdD7coegvh</td></tr>
-        <tr><td style="color:var(--text2)">Form 4 – Ranger Patrol</td><td style="font-family:var(--mono);font-size:11px">azM22R48HHzLZc4QoD37M7</td></tr>
-        <tr><td style="color:var(--text2)">Form 5 – Restoration</td><td style="font-family:var(--mono);font-size:11px">abVeXBuVynJ3p35EbrP4Dv</td></tr>
-        <tr><td style="color:var(--text2)">Form 6 – Training</td><td style="font-family:var(--mono);font-size:11px">aebdXYj7dimfAvyHsbnaLx</td></tr>
-        <tr><td style="color:var(--text2)">Project</td><td>Southern Kenya Landscapes Initiative (SOK)</td></tr>
-        <tr><td style="color:var(--text2)">Consortium</td><td>WWF Kenya · KWCA · TTWCA · Rhino Ark · CIFOR-ICRAF</td></tr>
-        <tr><td style="color:var(--text2)">Funder</td><td>European Union — 2025–2030</td></tr>
-        <tr><td style="color:var(--text2)">Kobo Records + Local Queue</td><td id="storageInfo">—</td></tr>
-        <tr><td style="color:var(--text2)">Last Kobo Sync</td><td id="lastSync">Never</td></tr>
-      </tbody>
-    </table>
-  </div>
-</section>
-
-</main>
-</div>
-
-<div class="toast" id="toast"></div>
+<div id="demo"></div>
+<div class="bar" id="filters"></div>
+<main id="view"><div class="msg muted">Loading data…</div></main>
+<aside id="drawer" aria-label="Indicator detail"><button id="close" aria-label="Close">Close ✕</button><div id="dbody"></div></aside>
+<div id="tip"></div>
 
 <script>
-// ═══════════════════════════════════════════════════
-//  DATABASE  (localStorage-backed, offline-first)
-// ═══════════════════════════════════════════════════
-const DB_KEY       = 'sok_mis_records';
-const QUEUE_KEY    = 'sok_mis_queue';
-const SETTINGS_KEY = 'sok_mis_settings';
-const CACHE_KEY    = 'sok_mis_kobo_cache';
-const CACHE_TS_KEY = 'sok_mis_kobo_cache_ts';
-const CACHE_TTL_MS = 5 * 60 * 1000; // 5-minute cache to avoid hammering the API
+"use strict";
+/* ============================================================ data + helpers */
+let D, IND = {}, P = {};           // data, indicators by code, progress index
+const S = {tab: "overview", ls: "ALL", dtype: "total", dval: "All", period: null, level: "All", partner: "All"};
+const $ = s => document.querySelector(s);
+const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;"}[c]));
+const LSN = {ALL: "All landscapes", MAU: "Mau", TSV: "Tsavo", SOK: "SOK-wide"};
+const TABS = [["overview", "Overview"], ["indicators", "Indicators"], ["people", "Who and where"], ["reporting", "Reporting"], ["about", "About the data"]];
+const ICON = {on_track: "✔", target_met: "✔", watch: "▲", off_track: "✖", none: "○"};
+const CLS = {on_track: "on_track", target_met: "target_met", watch: "watch", off_track: "off_track"};
+const RANK = {off_track: 0, watch: 1, on_track: 2, target_met: 3};
 
-// ── KOBO CONFIGURATION ──────────────────────────────────────────
-const KOBO_TOKEN = '567ce717d1b4871bfe4c5f0d59d7a00255e6d6bc';
-const KOBO_BASE  = 'https://kf.kobotoolbox.org/api/v2/assets';
-const FORM_UIDS  = {
-  'governance':     'acrgKMRUUfTAevjPxvCE3k',
-  'conservation':   'aEJYxv2nZTD6i6nZmhW8MP',
-  'livelihoods':    'aGyUjjEnDf8pcdD7coegvh',
-  'ranger-patrol':  'azM22R48HHzLZc4QoD37M7',
-  'restoration':    'abVeXBuVynJ3p35EbrP4Dv',
-  'training':       'aebdXYj7dimfAvyHsbnaLx',
-};
+fetch("data/mis.json", {cache: "no-store"}).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); })
+  .then(init).catch(e => {
+    $("#view").innerHTML = `<div class="card msg"><b>The data file could not be loaded.</b><p class="muted">The page reads <code>data/mis.json</code>. If you opened this file straight from a folder, host it (GitHub Pages) or run <code>python -m http.server</code> in the project folder and open <code>http://localhost:8000</code>.<br>(${esc(e.message)})</p></div>`;
+    $("#fresh").textContent = "No data loaded";
+  });
 
-// ── BUG FIX 6: Ecosystem choice NAME → display label ────────────
-// Kobo stores the choice *name* (e.g. "mau") not the label ("Mau Forest")
-const ECOSYSTEM_MAP = {
-  'mau':   'Mau Forest',
-  'tsavo': 'Tsavo',
-  'sok':   'SOK Landscape (both)',
-};
-
-// ── BUG FIX 5 & others: Choice NAME → human label maps ──────────
-const TRAINING_TOPIC_MAP = {
-  'governance':    'Inclusive Governance',
-  'hrba':          'Human Rights / HRBA',
-  'ranger_skills': 'Wildlife Crime / Ranger Skills',
-  'sustainable_ag':'Sustainable Agriculture',
-  'enterprise':    'Enterprise / NBE Skills',
-  'eco_tourism':   'Eco-Tourism Development',
-  'financial_mgt': 'Financial Management / FSTP',
-  'gbv':           'GBV Zero Tolerance / Gender',
-  'imet_nrgt':     'IMET / NRGT Assessment Tools',
-  'value_chains':  'Value Chain Development',
-  'restoration':   'Restoration Techniques',
-};
-const LINKED_IND_MAP = {
-  '1_1_2': '1.1.2 CBO Members Trained',
-  '1_3_1': '1.3.1 Human Rights Training',
-  '2_2_2': '2.2.2 Rangers Trained',
-  '3_1_2': '3.1.2 Nature+ Production',
-  '3_1_3': '3.1.3 Lead Farmers',
-  '3_3_2': '3.3.2 NBE Skills',
-};
-const CRIME_TYPE_MAP = {
-  'poaching':           'Wildlife poaching',
-  'illegal_logging':    'Illegal logging',
-  'charcoal':           'Charcoal production',
-  'illegal_cultivation':'Illegal cultivation',
-  'bushmeat':           'Bushmeat',
-  'other_crime':        'Other',
-};
-const RESTORATION_TYPE_MAP = {
-  'riparian':  'Riparian zone',
-  'forest':    'Degraded forest',
-  'rangeland': 'Rangeland',
-};
-const GENDER_MAP = {
-  'female': 'Female',
-  'male':   'Male',
-  'other':  'Non-binary/Other',
-};
-
-// ── BUG FIX 1: FIELD_MAP — no duplicate keys, split by form type ─
-// JavaScript objects silently drop duplicate keys (last-wins).
-// We now use per-form maps applied after flattening.
-const FIELD_MAP_GOVERNANCE = {
-  'collection_date':     'date',
-  'data_collector_name': 'collector',
-  'data_collector_org':  'org',
-  'cbo_name':            'cbo',
-  'nrgt_average':        'nrgt_score',
-  'trained_governance':  'trained',
-};
-const FIELD_MAP_CONSERVATION = {
-  'incident_date':     'date',
-  'reporter_name':     'ranger',
-  'crime_location':    'location',
-  'pa_name':           'area',
-  'imet_average':      'avg_score',
-  'imet_lead_assessor':'assessor',
-  'site_name':         'site',
-  'total_area_ha':     'total_ha',
-  'degraded_area_ha':  'degraded_ha',
-};
-const FIELD_MAP_LIVELIHOODS = {
-  'collection_date':     'date',
-  'survey_date':         'date',
-  'surveyor_name':       'collector',
-  'surveyor_org':        'org',
-  'income_monthly_kes':  'income_kes',
-  'bns_proxy_score':     'bns_score',
-};
-const FIELD_MAP_RANGER = {
-  'patrol_date':        'date',
-  'ranger_org':         'org',
-  'patrol_team_id':     'team',
-  'lead_ranger':        'ranger',
-  'patrol_duration_hrs':'duration_hrs',
-  'area_covered_km2':   'area_km2',
-  'welfare_avg_score':  'welfare_score',
-};
-const FIELD_MAP_RESTORATION = {
-  'survey_date':       'date',
-  'surveyor_name':     'collector',
-  'surveyor_org':      'org',
-  'restoration_type':  'rest_type',
-  'area_ha':           'area_value',
-  'survival_rate_pct': 'survival_pct',
-  'seedlings_planted': 'seedlings',
-  'species_planted':   'species',
-};
-const FIELD_MAP_TRAINING = {
-  'training_date':      'date',
-  'organising_partner': 'org',
-  'facilitator_name':   'collector',
-  'linked_indicator':   'indicator_raw',
-  'total_participants': 'total',
-  'women_participants': 'women',
-  'men_participants':   'men',
-  'youth_participants': 'youth',
-  'ip_participants':    'ip',
-  'pre_test_avg':       'pre_score',
-  'post_test_avg':      'post_score',
-  'knowledge_gain_pct': 'knowledge_gain',
-};
-const FORM_FIELD_MAPS = {
-  'governance':    FIELD_MAP_GOVERNANCE,
-  'conservation':  FIELD_MAP_CONSERVATION,
-  'livelihoods':   FIELD_MAP_LIVELIHOODS,
-  'ranger-patrol': FIELD_MAP_RANGER,
-  'restoration':   FIELD_MAP_RESTORATION,
-  'training':      FIELD_MAP_TRAINING,
-};
-
-// ── BUG FIX 2: GPS parsing ───────────────────────────────────────
-// Kobo geopoint returns a single space-separated string: "lat lon alt accuracy"
-// We must split it ourselves.
-function parseGeopoint(val) {
-  if (!val || typeof val !== 'string') return { lat: null, lon: null };
-  const parts = val.trim().split(/\s+/);
-  return { lat: parseFloat(parts[0]) || null, lon: parseFloat(parts[1]) || null };
+function init(d) {
+  D = d;
+  D.indicators.forEach(i => IND[i.code] = i);
+  const c = D.progress_cols;
+  D.progress.forEach(r => {
+    const o = {}; c.forEach((k, j) => o[k] = r[j]);
+    P[[o.code, o.period, o.landscape, o.dtype, o.dval].join("|")] = o;
+  });
+  S.period = D.meta.latest_period;
+  const last = D.submissions.map(s => s.submitted_on).sort().pop();
+  $("#fresh").textContent = `${D.meta.project} · results to ${D.meta.latest_period} · last return received ${last || "n/a"} · data built ${D.meta.generated_at}`;
+  if (D.meta.is_demo) {
+    $("#demo").style.display = "block";
+    $("#demo").innerHTML = `<b>Demo data.</b> ${Math.round(D.meta.demo_share * 100)}% of the figures on this page are invented to show how the system works. They are not project results.`;
+  }
+  $("#tabs").innerHTML = TABS.map(([k, l]) => `<button role="tab" data-t="${k}" aria-selected="${k === S.tab}">${l}</button>`).join("");
+  $("#tabs").onclick = e => { const b = e.target.closest("button"); if (b) { S.tab = b.dataset.t; closeDrawer(); render(); } };
+  $("#close").onclick = closeDrawer;
+  document.addEventListener("keydown", e => { if (e.key === "Escape") closeDrawer(); });
+  render();
 }
 
-// ── FLATTEN KOBO ROW ─────────────────────────────────────────────
-function flattenKoboRow(row, formType) {
-  // 1. Strip group prefixes: "grp_meta/ecosystem" → "ecosystem"
-  //    Use FIRST occurrence when short names collide (group order: meta first)
-  const flat = {};
-  for (const [key, val] of Object.entries(row)) {
-    const shortKey = key.includes('/') ? key.split('/').pop() : key;
-    if (!(shortKey in flat)) flat[shortKey] = val; // first-wins for collisions
-  }
+/* ------------------------------------------------------------ formatting */
+function fmt(v, unit, short) {
+  if (v === null || v === undefined || isNaN(v)) return "–";
+  if (unit === "EUR") { const a = Math.abs(v); return "€" + (a >= 1e6 ? (v / 1e6).toFixed(1) + "M" : a >= 1e3 ? Math.round(v / 1e3) + "k" : Math.round(v)); }
+  if (unit.startsWith("%")) return v.toFixed(1) + "%";
+  if (unit === "FCS score") return v.toFixed(1);
+  const t = Number.isInteger(v) ? v.toLocaleString("en") : v.toLocaleString("en", {maximumFractionDigits: 1});
+  return short ? t : t + (unit === "ha" || unit === "km" ? " " + unit : "");
+}
+const pct = x => x === null || x === undefined ? "–" : Math.round(x * 100) + "%";
+const statusChip = (s, label) => {
+  const L = {on_track: "On track", watch: "Watch", off_track: "Off track", target_met: "Target met"};
+  if (CLS[s]) return `<span class="chip ${CLS[s]}"><span aria-hidden="true">${ICON[s]}</span>${L[s]}</span>`;
+  return `<span class="chip none"><span aria-hidden="true">${ICON.none}</span>${esc(label || D.meta.status_labels[s] || "Not assessed")}</span>`;
+};
+const get = (code, per, ls, dt, dv) => P[[code, per, ls, dt, dv].join("|")];
 
-  // 2. Apply per-form field name aliases
-  const fmap = FORM_FIELD_MAPS[formType] || {};
-  for (const [koboName, misName] of Object.entries(fmap)) {
-    if (flat[koboName] !== undefined && flat[misName] === undefined) {
-      flat[misName] = flat[koboName];
-    }
-  }
-
-  // 3. BUG FIX 6: Normalise ecosystem choice name → display label
-  if (flat.ecosystem) {
-    flat.ecosystem = ECOSYSTEM_MAP[flat.ecosystem] || flat.ecosystem;
-  }
-
-  // 4. BUG FIX 5: Normalise training_topic choice name → label
-  if (flat.training_topic) {
-    flat.topic = TRAINING_TOPIC_MAP[flat.training_topic] || flat.training_topic;
-  }
-
-  // 5. Normalise other choice names → labels
-  if (flat.crime_type)        flat.incident_type = CRIME_TYPE_MAP[flat.crime_type] || flat.crime_type;
-  if (flat.restoration_type)  flat.rest_type      = RESTORATION_TYPE_MAP[flat.restoration_type] || flat.restoration_type;
-  if (flat.gender)             flat.gender         = GENDER_MAP[flat.gender] || flat.gender;
-  if (flat.indicator_raw)      flat.indicator      = LINKED_IND_MAP[flat.indicator_raw] || flat.indicator_raw;
-
-  // 6. BUG FIX 7: Normalise nbl_adopted — Kobo stores 'yes'/'no', dashboard checks includes('Yes')
-  if (flat.nbl_adopted) {
-    const v = String(flat.nbl_adopted).toLowerCase();
-    if (v === 'yes' || v.includes('yes')) flat.nbl_adopted = 'Yes – since project';
-    else flat.nbl_adopted = 'No';
-  }
-
-  // 7. BUG FIX 2: Parse geopoint strings into separate lat/lon fields
-  const geoFields = ['crime_gps','site_gps','cbo_gps','start_gps','end_gps','res_gps'];
-  for (const gf of geoFields) {
-    if (flat[gf] && typeof flat[gf] === 'string') {
-      const { lat, lon } = parseGeopoint(flat[gf]);
-      flat.lat = flat.lat || lat;
-      flat.lon = flat.lon || lon;
-    }
-  }
-  // Also handle Kobo's sometimes pre-split _geolocation array
-  if (Array.isArray(row._geolocation) && row._geolocation.length >= 2) {
-    flat.lat = flat.lat || row._geolocation[0];
-    flat.lon = flat.lon || row._geolocation[1];
-  }
-
-  // ── BUG FIX 9: Numeric coercion ─────────────────────────────────
-  // ALL values from Kobo API arrive as strings (e.g. "28" not 28).
-  // Arithmetic in reduce/sum will concatenate strings instead of adding.
-  // Force-convert every known numeric field to Number here.
-  const NUMERIC_FIELDS = [
-    // Training
-    'total','total_participants','women','women_participants',
-    'men','men_participants','youth','youth_participants',
-    'ip','ip_participants','duty_bearers','rights_holders',
-    'pre_score','pre_test_avg','post_score','post_test_avg',
-    'knowledge_gain','knowledge_gain_pct','training_duration_days',
-    'participant_satisfaction_avg','pct_women','pct_youth',
-    // Governance
-    'total_members','women_members','men_members','youth_members','ip_members',
-    'board_total','board_women','board_youth','board_ip',
-    'women_board_pct','youth_board_pct','pct_women_members','pct_youth_members',
-    'nrgt_score','nrgt_average','nrgt_legitimacy','nrgt_direction',
-    'nrgt_performance','nrgt_accountability',
-    'grievances_received','grievances_resolved','fstp_amount_eur',
-    // Conservation
-    'carcasses_found','carcasses','logged_trees','charcoal_kilns',
-    'illegal_cultivated_ha','illegal_ha','suspects_arrested','arrests',
-    'imet_context','imet_planning','imet_inputs','imet_process',
-    'imet_outputs','imet_outcomes','imet_average','avg_score',
-    'total_area_ha','natural_habitat_ha','degraded_area_ha','degraded_ha',
-    'restoration_area_ha','ndvi_value','pct_degraded',
-    // Livelihoods
-    'hh_size','fcs_cereals','fcs_pulses','fcs_vegetables','fcs_fruit',
-    'fcs_meat_fish','fcs_dairy','fcs_sugar','fcs_oil',
-    'fcs_score','bns_score','bns_proxy_score',
-    'income_kes','income_monthly_kes','income_nature_based_pct',
-    'nbe_monthly_revenue_kes',
-    // Ranger patrol
-    'team_size','women_on_patrol','pct_women_patrol',
-    'patrol_duration_hrs','duration_hrs','area_km2','area_covered_km2',
-    'distance_km','hwc_incidents','crop_damage_ha','livestock_killed',
-    'human_injuries','crimes_detected','suspects_arrested',
-    'snares_removed','illegal_weapons_seized',
-    'elephant_sightings','large_mammal_sightings',
-    'welfare_score','welfare_avg_score',
-    'welfare_equipment','welfare_support','welfare_safety',
-    // Restoration
-    'area_value','area_ha','length_km','seedlings','seedlings_planted',
-    'survival_pct','survival_rate_pct','veg_cover_pct','vegetation_cover_pct',
-    'ndvi_value','community_workers','women_workers','youth_workers',
-    'pct_women_workers','cumulative_area_ha','cumulative_length_km',
-    'cumulative_seedlings','soil_organic_carbon_pct',
-  ];
-  for (const f of NUMERIC_FIELDS) {
-    if (flat[f] !== undefined && flat[f] !== null && flat[f] !== '') {
-      const parsed = parseFloat(flat[f]);
-      if (!isNaN(parsed)) flat[f] = parsed;
-    }
-  }
-
-  return flat;
+/* ------------------------------------------------------------ filters */
+function renderFilters() {
+  const lv = ["All", "Impact", "Outcome", "Output"];
+  const ps = D.meta.periods.slice().reverse();
+  const seg = (items, cur, id) => `<div class="seg" id="${id}">${items.map(([k, l]) => `<button data-k="${k}" aria-pressed="${k === cur}">${l}</button>`).join("")}</div>`;
+  $("#filters").innerHTML = `
+    <label>Landscape${seg([["ALL", "All"], ["MAU", "Mau"], ["TSV", "Tsavo"]], S.ls, "f-ls")}</label>
+    <label>Show${seg([["total|All", "Total"], ["sex|Female", "Women"], ["sex|Male", "Men"], ["youth|Youth", "Youth"]], S.dtype + "|" + S.dval, "f-dis")}</label>
+    <label>Results up to<select id="f-per">${ps.map(p => `<option ${p === S.period ? "selected" : ""}>${p}</option>`).join("")}</select></label>
+    <label>Level<select id="f-lvl">${lv.map(l => `<option ${l === S.level ? "selected" : ""}>${l}</option>`).join("")}</select></label>
+    <label>Partner<select id="f-par">${["All"].concat(D.partners).map(l => `<option ${l === S.partner ? "selected" : ""}>${esc(l)}</option>`).join("")}</select></label>`;
+  $("#f-ls").onclick = e => { const b = e.target.closest("button"); if (b) { S.ls = b.dataset.k; render(); } };
+  $("#f-dis").onclick = e => { const b = e.target.closest("button"); if (b) { [S.dtype, S.dval] = b.dataset.k.split("|"); render(); } };
+  $("#f-per").onchange = e => { S.period = e.target.value; render(); };
+  $("#f-lvl").onchange = e => { S.level = e.target.value; render(); };
+  $("#f-par").onchange = e => { S.partner = e.target.value; render(); };
 }
 
-// ── BUG FIX 8: Conservation subtype routing ─────────────────────
-// Form 2 sends all records as form_type='conservation' but contains
-// wildlife_crime / imet / habitat records distinguished by report_type.
-// We remap form_type so dashboard filters work correctly.
-function resolveFormType(formType, flat) {
-  if (formType === 'conservation') {
-    const rt = flat.report_type || '';
-    if (rt === 'wildlife_crime') return 'wildlife-crime';
-    if (rt === 'imet')           return 'imet';
-    if (rt === 'habitat')        return 'habitat';
-    return 'conservation'; // fallback
-  }
-  return formType;
+/* ------------------------------------------------------------ core lookups */
+function visibleIndicators() {
+  return D.indicators.filter(i =>
+    (S.level === "All" || i.level.startsWith(S.level)) &&
+    (S.partner === "All" || i.partners.includes(S.partner)) &&
+    (S.ls === "ALL" || i.landscapes.includes(S.ls)) &&
+    (S.dtype === "total" || i.people));
 }
-
-// ── BUILD key_display SUMMARY ────────────────────────────────────
-function buildKeyDisplay(flat, formType) {
-  switch(formType) {
-    case 'governance':
-      return `${flat.cbo||'—'} — NRGT: ${flat.nrgt_score||'—'}%`;
-    case 'wildlife-crime':
-      return `${flat.incident_type||flat.crime_type||'—'} — ${flat.location||flat.crime_location||'—'}`;
-    case 'imet':
-      return `${flat.area||flat.pa_name||'—'} — IMET: ${flat.avg_score||'—'}%`;
-    case 'habitat':
-      return `${flat.site||flat.site_name||'—'} — Degraded: ${flat.degraded_ha||flat.degraded_area_ha||0} ha`;
-    case 'livelihoods':
-      return `${flat.village||'—'} — FCS: ${flat.fcs_score||'—'}, ${flat.gender||'—'}`;
-    case 'ranger-patrol':
-      return `${flat.team||flat.patrol_team_id||'—'} — HWC: ${flat.hwc_incidents||0}, Crimes: ${flat.crimes_detected||0}`;
-    case 'restoration':
-      return `${flat.site||flat.site_name||'—'} — ${flat.area_value||flat.area_ha||flat.length_km||0} ${flat.area_unit||'ha'} ${flat.rest_type||''}`;
-    case 'training':
-      return `${flat.topic||flat.training_topic||'—'} — ${flat.total||flat.total_participants||0} participants`;
-    default:
-      return flat.ecosystem || formType;
-  }
-}
-
-// ── FETCH ONE FORM FROM KOBO ─────────────────────────────────────
-async function fetchFromKobo(formType, uid) {
-  const url = `${KOBO_BASE}/${uid}/data/?format=json&limit=30000`;
-  let res;
-  try {
-    res = await fetch(url, {
-      headers: { 'Authorization': `Token ${KOBO_TOKEN}` }
-    });
-  } catch (netErr) {
-    // Network-level failure (CORS from file://, DNS failure, no internet)
-    const msg = netErr.message || String(netErr);
-    if (msg.includes('Failed to fetch') || msg.includes('NetworkError') || msg.includes('CORS')) {
-      throw new Error(`CORS/Network block on [${formType}]. Is MIS hosted at https://? (file:// is blocked)`);
-    }
-    throw new Error(`Network error on [${formType}]: ${msg}`);
-  }
-
-  if (res.status === 401) throw new Error(`[${formType}] 401 Unauthorized — check API token`);
-  if (res.status === 403) throw new Error(`[${formType}] 403 Forbidden — token lacks permission for this form`);
-  if (res.status === 404) throw new Error(`[${formType}] 404 Not Found — check Asset UID: ${uid}`);
-  if (!res.ok) {
-    const txt = await res.text().catch(()=>'');
-    throw new Error(`[${formType}] HTTP ${res.status}: ${txt.slice(0,120)}`);
-  }
-
-  const json = await res.json();
-  console.log(`✓ Kobo [${formType}]: ${json.count} total, fetched ${(json.results||[]).length}`);
-
-  return (json.results || []).map(row => {
-    const flat  = flattenKoboRow(row, formType);
-    const ftype = resolveFormType(formType, flat);
-    return {
-      ...flat,
-      form_type:    ftype,
-      id:           String(row._id || row.id || Date.now()),
-      submitted_at: row._submission_time || row.submitted_at || '',
-      synced:       true,
-      key_display:  buildKeyDisplay(flat, ftype),
-    };
+/* the rows to show for one indicator under the current filters */
+function rowsFor(i) {
+  const split = i.scope === "split" && i.landscapes.length > 1;
+  const scopes = S.ls !== "ALL" ? [S.ls] : split ? i.landscapes : ["ALL"];
+  const dt = S.dtype, dv = S.dval;
+  return scopes.map(ls => {
+    const lsKey = (ls === "ALL" && i.landscapes.length === 1) ? "ALL" : ls;
+    const r = get(i.code, S.period, lsKey, dt, dv) || (lsKey === "ALL" ? null : null);
+    const tot = dt === "total" ? r : get(i.code, S.period, lsKey, "total", "All");
+    return {ls, r, tot};
   });
 }
-
-// ── MAIN getDB — async, Kobo-first with cache + offline fallback ──
-let _dbCache = null;
-let _dbCacheTs = 0;
-
-async function getDB(forceRefresh = false) {
-  const now = Date.now();
-
-  // 1. Return in-memory cache if fresh (5-minute TTL)
-  if (!forceRefresh && _dbCache && (now - _dbCacheTs) < CACHE_TTL_MS) {
-    return _dbCache;
-  }
-
-  if (navigator.onLine) {
-    // Fetch all 6 forms — use allSettled so one failure doesn't block others
-    showSyncIndicator(true);
-    const settled = await Promise.allSettled(
-      Object.entries(FORM_UIDS).map(([type, uid]) => fetchFromKobo(type, uid))
-    );
-
-    const koboRecords = [];
-    const errors = [];
-    settled.forEach((result, i) => {
-      const formType = Object.keys(FORM_UIDS)[i];
-      if (result.status === 'fulfilled') {
-        koboRecords.push(...result.value);
-      } else {
-        errors.push(`${formType}: ${result.reason?.message || result.reason}`);
-        console.error(`Kobo fetch failed for ${formType}:`, result.reason);
-      }
-    });
-
-    showSyncIndicator(false);
-
-    if (errors.length > 0 && koboRecords.length === 0) {
-      // All forms failed
-      showToast(`⚠ All Kobo fetches failed: ${errors[0]}`, 'error');
-      console.error('All Kobo fetches failed:', errors);
-    } else if (errors.length > 0) {
-      // Partial success
-      showToast(`⚠ ${errors.length} form(s) failed to load — showing partial data`, 'info');
-      console.warn('Partial Kobo fetch errors:', errors);
-    }
-
-    if (koboRecords.length > 0 || errors.length === 0) {
-      const merged = [...koboRecords, ...getQueue()];
-      _dbCache   = merged;
-      _dbCacheTs = now;
-      localStorage.setItem(CACHE_KEY,    JSON.stringify(merged));
-      localStorage.setItem(CACHE_TS_KEY, String(now));
-      localStorage.setItem('sok_last_sync', new Date().toLocaleString());
-      return merged;
-    }
-  }
-
-  // 2. Offline / all fetches failed — use localStorage cache
-  const cached = localStorage.getItem(CACHE_KEY);
-  if (cached) {
-    _dbCache   = JSON.parse(cached);
-    _dbCacheTs = parseInt(localStorage.getItem(CACHE_TS_KEY) || '0');
-    showToast('Showing cached data from last successful sync', 'info');
-    return [..._dbCache, ...getQueue()];
-  }
-
-  // 3. Last resort — legacy localStorage records
-  return [...JSON.parse(localStorage.getItem(DB_KEY) || '[]'), ...getQueue()];
+/* headline status of an indicator (worst assessed landscape) */
+function headStatus(i) {
+  const split = i.scope === "split" && i.landscapes.length > 1;
+  const scopes = S.ls !== "ALL" ? [S.ls] : split ? i.landscapes : ["ALL"];
+  const rs = scopes.map(ls => get(i.code, S.period, ls, "total", "All")).filter(Boolean);
+  if (!rs.length) return {s: "no_data", r: null};
+  const assessed = rs.filter(r => CLS[r.status]);
+  if (assessed.length) { const w = assessed.sort((a, b) => RANK[a.status] - RANK[b.status])[0]; return {s: w.status, r: w}; }
+  const withStatus = rs.find(r => r.status);
+  return {s: withStatus ? withStatus.status : "none", r: rs[0]};
 }
 
-function showSyncIndicator(loading) {
-  const dot = document.getElementById('syncDot');
-  const lbl = document.getElementById('syncLabel');
-  if (!dot || !lbl) return;
-  if (loading) {
-    dot.style.background = 'var(--orange)';
-    lbl.textContent = 'Fetching…';
+/* ============================================================ views */
+function render() {
+  document.querySelectorAll("#tabs button").forEach(b => b.setAttribute("aria-selected", b.dataset.t === S.tab));
+  renderFilters();
+  $("#filters").style.display = (S.tab === "reporting" || S.tab === "about") ? "none" : "";
+  if (S.tab === "people") { const l = $("#f-dis") && $("#f-dis").parentElement; if (l) l.style.display = "none"; }
+  ({overview, indicators, people, reporting, about})[S.tab]();
+  window.scrollTo(0, 0);
+}
+
+/* ------------------------------------------------------------ overview */
+function overview() {
+  const inds = visibleIndicators();
+  const hs = inds.map(i => ({i, ...headStatus(i)}));
+  const cnt = {off_track: 0, watch: 0, on_track: 0, target_met: 0, none: 0};
+  hs.forEach(h => cnt[CLS[h.s] ? h.s : "none"]++);
+  const assessed = cnt.off_track + cnt.watch + cnt.on_track + cnt.target_met;
+  const good = cnt.on_track + cnt.target_met;
+  const lastQ = D.meta.latest_period;
+  const rep = D.reporting.filter(r => r.period === lastQ);
+  const subm = rep.filter(r => r.status === "Submitted").length;
+  const compl = rep.length ? rep.reduce((a, r) => a + (r.completeness || 0), 0) / rep.length : 0;
+  const parts = [["target_met", "Target met", "var(--good)"], ["on_track", "On track", "var(--good)"], ["watch", "Watch", "var(--warn)"], ["off_track", "Off track", "var(--crit)"], ["none", "Not assessed (baseline or target still to be set, or no data)", "var(--neutral)"]];
+  const total = inds.length || 1;
+  const attention = hs.filter(h => h.s === "off_track" || h.s === "watch")
+    .sort((a, b) => (RANK[a.s] - RANK[b.s]) || ((a.r.ratio ?? 9) - (b.r.ratio ?? 9))).slice(0, 8);
+  $("#view").innerHTML = `
+  <div class="tiles">
+    <div class="card tile"><div class="n">${good}<span class="muted" style="font-size:16px"> of ${assessed}</span></div><div class="l">assessed indicators on track or met, to ${S.period}</div></div>
+    <div class="card tile"><div class="n" style="color:var(--crit-ink)">${cnt.off_track}</div><div class="l">indicators off track against the plan</div></div>
+    <div class="card tile"><div class="n">${subm}<span class="muted" style="font-size:16px"> of ${D.partners.length}</span></div><div class="l">partners have returned ${lastQ}</div></div>
+    <div class="card tile"><div class="n">${Math.round(compl * 100)}%</div><div class="l">of expected indicator rows filled in for ${lastQ}</div></div>
+  </div>
+  <h2>Where the ${inds.length} indicators stand</h2>
+  <div class="card">
+    <div class="stack" role="img" aria-label="Status breakdown">${parts.map(([k, l, c]) => cnt[k] ? `<div style="flex:${cnt[k]};background:${c}" data-tip="${esc(l)}: ${cnt[k]}"></div>` : "").join("")}</div>
+    <div class="legend">${parts.map(([k, l, c]) => `<span><i class="dot" style="background:${c}"></i>${l.split(" (")[0]} <b>${cnt[k]}</b></span>`).join("")}</div>
+    <p class="muted small" style="margin:10px 0 0">Status compares each result with where the project should be by ${S.period}: a straight line from the baseline to the 2027 milestone, then on to the 2030 target. “Not assessed” means a baseline or target is still to be set in the logframe. Indicators with separate Mau and Tsavo targets show the weaker landscape.</p>
+  </div>
+  <div class="grid2">
+    <div><h2>Needs attention</h2><div class="card">${attention.length ? attention.map(h => {
+      const r = h.r, i = h.i;
+      return `<div class="att" data-code="${i.code}"><div>${statusChip(h.s)}</div><div class="t"><b>${i.code}</b> ${esc(i.name)}<div class="muted small">${fmt(r.value, i.unit)} now · plan expects ${fmt(r.expected, i.unit)} · 2030 target ${fmt(r.target, i.unit)}</div></div></div>`;
+    }).join("") : '<span class="muted">Nothing is behind plan under these filters.</span>'}</div></div>
+    <div><h2>By level</h2><div class="card">${["Impact", "Outcome", "Output"].map(l => {
+      const g = hs.filter(h => h.i.level.startsWith(l));
+      const c = {off_track: 0, watch: 0, on_track: 0, target_met: 0, none: 0};
+      g.forEach(h => c[CLS[h.s] ? h.s : "none"]++);
+      if (!g.length) return "";
+      return `<div style="margin:6px 0 14px"><div style="display:flex;justify-content:space-between"><b>${l}</b><span class="muted small">${g.length} indicators</span></div>
+        <div class="stack" style="margin-top:6px">${parts.map(([k, lab, col]) => c[k] ? `<div style="flex:${c[k]};background:${col}" data-tip="${lab.split(" (")[0]}: ${c[k]}"></div>` : "").join("")}</div></div>`;
+    }).join("")}</div></div>
+  </div>`;
+  bindRows();
+}
+
+/* ------------------------------------------------------------ indicators table */
+function spark(code, ls, dt, dv) {
+  const pts = D.meta.periods.map(p => get(code, p, ls, dt, dv)).map((r, k) => r ? [k, r.value] : null).filter(Boolean);
+  if (pts.length < 2) return '<span class="muted small">–</span>';
+  const xs = D.meta.periods.length - 1, ys = pts.map(p => p[1]), lo = Math.min(...ys), hi = Math.max(...ys), w = 84, h = 22;
+  const X = k => 2 + (w - 4) * k / xs, Y = v => hi === lo ? h / 2 : h - 3 - (h - 6) * (v - lo) / (hi - lo);
+  const last = pts[pts.length - 1];
+  return `<svg width="${w}" height="${h}" role="img" aria-label="Trend"><polyline fill="none" stroke="var(--mau)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" points="${pts.map(p => X(p[0]).toFixed(1) + "," + Y(p[1]).toFixed(1)).join(" ")}"/><circle cx="${X(last[0]).toFixed(1)}" cy="${Y(last[1]).toFixed(1)}" r="3" fill="var(--mau)" stroke="var(--surface)" stroke-width="2"/></svg>`;
+}
+function progressBar(r) {
+  if (!r || r.target === null || r.baseline === null || r.target === r.baseline) return '<span class="muted small">no target yet</span>';
+  const f = x => Math.max(0, Math.min(1, x));
+  const done = f((r.value - r.baseline) / (r.target - r.baseline));
+  const exp = r.expected === null ? null : f((r.expected - r.baseline) / (r.target - r.baseline));
+  return `<div class="track" data-tip="${pct(done)} of the way to the 2030 target${exp !== null ? "; plan expects " + pct(exp) + " by now" : ""}"><i style="width:${done * 100}%"></i>${exp !== null ? `<b style="left:calc(${exp * 100}% - 1px)"></b>` : ""}</div>`;
+}
+function indicators() {
+  const inds = visibleIndicators();
+  const hidden = D.indicators.length - inds.length;
+  let html = `<p class="muted small" style="margin-top:0">Click a row for the trend, who reported it and where the numbers came from. The black tick on each bar is where the plan expects the project to be by ${S.period}.${hidden ? ` ${hidden} indicators are hidden by the filters.` : ""}</p>
+  <div class="card" style="padding:0;overflow:auto"><table><thead><tr>
+   <th>Indicator</th><th class="num">${S.dtype === "total" ? "Result" : "Result (" + (S.dval === "Female" ? "women" : S.dval === "Male" ? "men" : "youth") + ")"}</th><th class="num hide-s">Baseline</th><th class="num hide-s">2027</th><th class="num hide-s">2030</th>
+   <th class="hide-s">Progress to 2030 target</th><th class="hide-s">Trend</th><th>Status</th></tr></thead><tbody>`;
+  let lvl = "";
+  inds.forEach(i => {
+    if (i.level !== lvl) { lvl = i.level; html += `<tr class="lvl"><td colspan="8">${esc(lvl)}</td></tr>`; }
+    rowsFor(i).forEach((x, k, arr) => {
+      const r = x.r, t = x.tot, show = arr.length > 1 || S.ls !== "ALL";
+      const per = arr.length > 1 || S.ls !== "ALL";
+      html += `<tr class="row" data-code="${i.code}">
+        <td>${k === 0 ? `<span class="code">${i.code}</span> ${esc(i.name)}<div class="muted small">${i.partners.map(p => `<span class="pill">${esc(p)}</span>`).join("")}${esc(i.unit)}</div>` : ""}${per ? `<div style="margin-top:2px"><span class="ls ${x.ls}">${LSN[x.ls]}</span></div>` : ""}</td>
+        <td class="num"><b>${r ? fmt(r.value, i.unit) : "–"}</b>${r && r.obs && r.obs !== S.period ? `<div class="muted small">measured ${r.obs}</div>` : ""}${S.dtype !== "total" && r && t && t.value ? `<div class="muted small">${pct(r.value / t.value)} of total</div>` : ""}</td>
+        <td class="num hide-s">${t ? fmt(t.baseline, i.unit, true) : fmt(pickB(i, x.ls, "baseline"), i.unit, true)}</td>
+        <td class="num hide-s">${t ? fmt(t.milestone, i.unit, true) : "–"}</td>
+        <td class="num hide-s">${t ? fmt(t.target, i.unit, true) : fmt(pickB(i, x.ls, "target"), i.unit, true)}</td>
+        <td class="hide-s">${S.dtype === "total" ? progressBar(r) : ""}</td>
+        <td class="hide-s">${spark(i.code, x.ls === "ALL" && i.landscapes.length === 1 ? "ALL" : x.ls, S.dtype, S.dval)}</td>
+        <td>${S.dtype === "total" ? statusChip(r ? r.status || (i.scope === "combined" && x.ls !== "ALL" ? "none" : "none") : "no_data", r && !r.status ? "Project-wide target" : "") : '<span class="muted small">–</span>'}</td></tr>`;
+    });
+  });
+  $("#view").innerHTML = html + "</tbody></table></div>";
+  bindRows();
+}
+function pickB(i, ls, kind) {
+  const d = i[kind];
+  if (i.scope === "split" && (ls === "MAU" || ls === "TSV")) return d[ls];
+  return i.scope === "split" ? null : d.all;
+}
+
+/* ------------------------------------------------------------ people: who and where */
+function people() {
+  const inds = D.indicators.filter(i => i.people && i.calc === "sum" && (S.level === "All" || i.level.startsWith(S.level)) && (S.partner === "All" || i.partners.includes(S.partner)));
+  const rows = inds.map(i => {
+    const sc = S.ls === "ALL" ? "ALL" : S.ls;
+    const T = get(i.code, S.period, sc, "total", "All"), F = get(i.code, S.period, sc, "sex", "Female"), M = get(i.code, S.period, sc, "sex", "Male"), Y = get(i.code, S.period, sc, "youth", "Youth");
+    const m = get(i.code, S.period, "MAU", "total", "All"), t = get(i.code, S.period, "TSV", "total", "All");
+    return {i, T, F, M, Y, m, t};
+  }).filter(r => r.T && r.T.value > 0);
+  const note = S.ls !== "ALL" ? `Showing ${LSN[S.ls]} only. ` : "";
+  const bar = (parts, label) => {
+    const tot = parts.reduce((a, p) => a + p.v, 0) || 1;
+    return `<div class="stack" style="height:14px" role="img" aria-label="${esc(label)}">${parts.map(p => `<div style="flex:${p.v};background:${p.c}" data-tip="${p.n}: ${p.v.toLocaleString("en")} (${Math.round(100 * p.v / tot)}%)"></div>`).join("")}</div>
+      <div class="small" style="display:flex;gap:14px;margin-top:3px">${parts.map(p => `<span><i class="dot" style="background:${p.c}"></i>${p.n} <b>${Math.round(100 * p.v / tot)}%</b></span>`).join("")}</div>`;
+  };
+  $("#view").innerHTML = `
+    <p class="muted small" style="margin-top:0">${note}Cumulative results to ${S.period} for indicators that count people. Youth means ${esc(D.meta.youth_definition)}; youth are counted within women and men.</p>
+    <div class="legend" style="margin:0 0 12px"><span><i class="dot" style="background:var(--fem)"></i>Women</span><span><i class="dot" style="background:var(--male)"></i>Men</span><span><i class="dot" style="background:var(--youth)"></i>Youth</span><span><i class="dot" style="background:var(--mau)"></i>Mau</span><span><i class="dot" style="background:var(--tsv)"></i>Tsavo</span></div>
+    <div class="card" style="padding:0;overflow:auto"><table><thead><tr><th>Indicator</th><th class="num">Total</th><th style="min-width:200px">Women / men</th><th style="min-width:160px">Youth share</th>${S.ls === "ALL" ? '<th style="min-width:200px">Mau / Tsavo</th>' : ""}</tr></thead><tbody>
+    ${rows.map(r => `<tr class="row" data-code="${r.i.code}"><td><span class="code">${r.i.code}</span> ${esc(r.i.name)}</td><td class="num"><b>${fmt(r.T.value, r.i.unit, true)}</b></td>
+      <td>${r.F && r.M ? bar([{n: "Women", v: r.F.value, c: "var(--fem)"}, {n: "Men", v: r.M.value, c: "var(--male)"}], "Women and men") : "–"}</td>
+      <td>${r.Y ? bar([{n: "Youth", v: r.Y.value, c: "var(--youth)"}, {n: "Not youth", v: Math.max(0, r.T.value - r.Y.value), c: "var(--grid)"}], "Youth share") : "–"}</td>
+      ${S.ls === "ALL" ? `<td>${r.m && r.t ? bar([{n: "Mau", v: r.m.value, c: "var(--mau)"}, {n: "Tsavo", v: r.t.value, c: "var(--tsv)"}], "Mau and Tsavo") : "–"}</td>` : ""}</tr>`).join("")}
+    </tbody></table></div>
+    <p class="muted small">Share indicators (% women in CBO governance, % women in platform meetings) are on the Indicators tab: switch “Show” to Women or Youth.</p>`;
+  bindRows();
+}
+
+/* ------------------------------------------------------------ reporting */
+function reporting() {
+  const qs = D.meta.periods.filter(q => D.reporting.some(r => r.period === q));
+  const ci = (p, q) => D.reporting.find(r => r.partner === p && r.period === q);
+  const cell = r => !r ? '<span class="cell na">–</span>' :
+    r.status !== "Submitted" ? '<span class="cell miss">✖ Missing</span>' :
+    r.completeness >= 0.9 ? `<span class="cell ok">✔ ${Math.round(r.completeness * 100)}%</span>` : `<span class="cell part">▲ ${Math.round(r.completeness * 100)}%</span>`;
+  const mine = p => D.indicators.filter(i => i.partners.includes(p));
+  $("#view").innerHTML = `
+    <h2 style="margin-top:0">Quarterly returns by partner</h2>
+    <div class="card" style="overflow:auto"><table class="matrix"><thead><tr><th>Partner</th>${qs.map(q => `<th>${q}</th>`).join("")}</tr></thead><tbody>
+    ${D.partners.map(p => `<tr><td><b>${esc(p)}</b><div class="muted small">${mine(p).length} indicators</div></td>${qs.map(q => `<td>${cell(ci(p, q))}</td>`).join("")}</tr>`).join("")}
+    </tbody></table>
+    <p class="muted small" style="margin:10px 0 0">The percentage is the share of the indicator rows expected from that partner in the quarter that were filled in. ✔ 90% or more · ▲ under 90% · ✖ no return received. A missing return means the totals for that partner are probably understated, not that nothing happened.</p></div>
+    <h2>Latest returns received</h2>
+    <div class="card" style="padding:0;overflow:auto"><table><thead><tr><th>Partner</th><th>Period</th><th>Received</th></tr></thead><tbody>
+    ${D.submissions.slice().sort((a, b) => b.submitted_on.localeCompare(a.submitted_on)).slice(0, 10).map(s => `<tr><td>${esc(s.partner)}</td><td>${s.period}</td><td>${s.submitted_on}</td></tr>`).join("")}
+    </tbody></table></div>
+    <h2>Who is expected to report what</h2>
+    <div class="grid2">${D.partners.map(p => `<div class="card"><b>${esc(p)}</b><div class="muted small">Proposed allocation: to be confirmed with the project coordinator</div><ul class="clean small">${mine(p).map(i => `<li><b>${i.code}</b> ${esc(i.name)} <span class="muted">(${i.periodicity})</span></li>`).join("")}</ul></div>`).join("")}</div>`;
+}
+
+/* ------------------------------------------------------------ about */
+function about() {
+  const m = D.meta, r = m.status_rules;
+  $("#view").innerHTML = `
+  <div class="grid2">
+   <div class="card"><h2 style="margin-top:0">How partners send data</h2>
+    <ul class="clean"><li><b>Quarterly return (default):</b> one Excel file per partner, filled from narrative reports, financial reports and attendance sheets. No new tool.</li>
+    <li><b>Kobo forms (optional):</b> partners who prefer a phone form can use it. Both routes feed the same indicator table.</li>
+    <li>Every figure carries its source (which report, which partner, when received).</li></ul>
+    <p class="muted small">Data sources in this build: ${m.sources.map(s => `<span class="pill">${esc(s)}</span>`).join("")}</p></div>
+   <div class="card"><h2 style="margin-top:0">How status is worked out</h2>
+    <ul class="clean"><li>The <b>expected value</b> is a straight line from the baseline at project start (${m.start_date}) to the 2027 milestone, then to the 2030 target. Where there is no milestone, straight to 2030.</li>
+    <li><b>On track</b>: at least ${Math.round(r.on_track * 100)}% of the expected progress achieved. <b>Watch</b>: ${Math.round(r.watch * 100)}–${Math.round(r.on_track * 100) - 1}%. <b>Off track</b>: under ${Math.round(r.watch * 100)}%.</li>
+    <li>Works both ways: for indicators where lower is better (crime, degradation) progress means going down.</li>
+    <li>Rolling indicators (incidents, conflict events) add up the last four quarters so they compare with the annual baseline.</li>
+    <li>Counts add up across partners. Levels (%, scores) take the latest return; project-wide levels are the simple average of Mau and Tsavo.</li></ul></div>
+   <div class="card"><h2 style="margin-top:0">Assumptions to confirm</h2>
+    <ul class="clean"><li>Project start ${m.start_date}; milestone ${m.milestone_date}; target ${m.target_date}.</li>
+    <li>Youth = ${esc(m.youth_definition)}.</li><li>Partner allocation of indicators is proposed, not agreed.</li>
+    <li>Baselines and targets marked TBD in the logframe stay unassessed until they are set.</li></ul></div>
+   <div class="card"><h2 style="margin-top:0">Download the data</h2>
+    <ul class="clean"><li><a href="data/csv/progress.csv">progress.csv</a> · results, expected path and status by indicator, quarter, landscape, sex and youth</li>
+    <li><a href="data/csv/values.csv">values.csv</a> · every submitted number with its source</li>
+    <li><a href="data/csv/indicators.csv">indicators.csv</a> · the indicator register</li>
+    <li><a href="data/csv/reporting_status.csv">reporting_status.csv</a> · returns by partner and quarter</li>
+    <li>Quarterly return templates: <a href="templates/">templates folder</a></li></ul></div>
+  </div>`;
+}
+
+/* ============================================================ drawer */
+function bindRows() {
+  document.querySelectorAll("[data-code]").forEach(el => el.onclick = () => openDrawer(el.dataset.code));
+}
+function closeDrawer() { $("#drawer").classList.remove("open"); }
+function openDrawer(code) {
+  const i = IND[code], per = S.period;
+  const split = i.scope === "split" && i.landscapes.length > 1;
+  const sc = S.ls !== "ALL" ? S.ls : (i.landscapes.length === 1 ? "ALL" : "ALL");
+  const top = split && S.ls === "ALL" ? null : get(code, per, sc, "total", "All");
+  const lsRows = i.landscapes.length > 1 ? i.landscapes.map(l => [l, get(code, per, l, "total", "All")]) : [];
+  const vals = D.values.filter(v => v[1] === code && v[3] === "total").sort((a, b) => b[0].localeCompare(a[0]) || a[2].localeCompare(b[2]));
+  const F = get(code, per, sc, "sex", "Female"), M = get(code, per, sc, "sex", "Male"), Y = get(code, per, sc, "youth", "Youth");
+  const kv = (k, v) => `<div><div class="k">${k}</div><div class="v">${v}</div></div>`;
+  let html = `<h3>${code} · ${esc(i.name)}</h3><div class="muted small">${esc(i.level)} · ${esc(i.unit)} · reported ${esc(i.periodicity)} · ${i.partners.map(esc).join(", ")}</div>`;
+  if (top) {
+    html += `<div class="kv">${kv("Result to " + per, fmt(top.value, i.unit))}${kv("Baseline", fmt(top.baseline, i.unit))}${kv(top.obs && top.obs !== per ? "Plan at " + top.obs : "Expected now", fmt(top.expected, i.unit))}${kv("2027 milestone", fmt(top.milestone, i.unit))}${kv("2030 target", fmt(top.target, i.unit))}${kv("Status", statusChip(top.status || "none", top.status ? "" : "Not assessed"))}</div>`;
   } else {
-    dot.style.background = navigator.onLine ? 'var(--green)' : 'var(--orange)';
-    lbl.textContent = navigator.onLine ? 'Kobo Live' : 'Offline';
+    html += `<div class="kv">${lsRows.map(([l, r]) => kv(LSN[l] + " to " + per, r ? fmt(r.value, i.unit) + `<div style="margin-top:4px">${statusChip(r.status || "none")}</div><div class="muted small">expected ${fmt(r.expected, i.unit)} · target ${fmt(r.target, i.unit)}</div>` : "–")).join("")}</div>`;
   }
+  if (i.notes) html += `<p class="muted small">${esc(i.notes)}</p>`;
+  if (i.scope === "combined" && i.landscapes.length > 1) html += `<p class="muted small">The target applies to Mau and Tsavo together, so status is judged on the project-wide figure.</p>`;
+
+  /* trend chart */
+  const series = [];
+  const mk = (name, color, ls, dt, dv, dash) => ({name, color, dash, pts: D.meta.periods.map(p => { const r = get(code, p, ls, dt, dv); return r ? {x: p, y: r.value} : null; }).filter(Boolean)});
+  if (split && S.ls === "ALL") i.landscapes.forEach(l => series.push(mk(LSN[l], l === "MAU" ? "var(--mau)" : "var(--tsv)", l, "total", "All")));
+  else series.push(mk(S.ls === "ALL" ? "Result" : LSN[S.ls], S.ls === "TSV" ? "var(--tsv)" : "var(--mau)", sc, "total", "All"));
+  if (top) {
+    const e = {name: "Plan (expected)", color: "var(--plan)", dash: "5 4", pts: D.meta.periods.map(p => { const r = get(code, p, sc, "total", "All"); return r && r.expected !== null ? {x: p, y: r.expected} : null; }).filter(Boolean)};
+    if (e.pts.length > 1) series.push(e);
+  }
+  html += `<h2>Trend by quarter</h2><div id="chart"></div>`;
+
+  if (i.people) {
+    html += `<h2>Women, men and youth (${LSN[sc]}, to ${per})</h2><div class="kv">${kv(i.calc === "sum" ? "Women" : "% women", F ? fmt(F.value, i.calc === "sum" ? "# people" : "%") : "–")}${i.calc === "sum" ? kv("Men", M ? fmt(M.value, "# people") : "–") : ""}${kv(i.calc === "sum" ? "Youth" : "% youth", Y ? fmt(Y.value, i.calc === "sum" ? "# people" : "%") : "–")}</div>`;
+  }
+  html += `<h2>What was reported</h2><div style="overflow:auto"><table class="small"><thead><tr><th>Quarter</th><th>Landscape</th><th class="num">Value</th><th>Partner</th><th>Source</th></tr></thead><tbody>${vals.slice(0, 14).map(v => `<tr><td>${v[0]}</td><td>${LSN[v[2]]}</td><td class="num">${fmt(v[5], i.unit)}</td><td>${esc(v[6])}</td><td>${esc(v[7])}<div class="muted">received ${esc(v[8])}</div></td></tr>`).join("") || '<tr><td colspan="5" class="muted">Nothing reported yet.</td></tr>'}</tbody></table></div>${vals.length > 14 ? `<p class="muted small">Latest 14 of ${vals.length} entries. The full list is in values.csv.</p>` : ""}`;
+  $("#dbody").innerHTML = html;
+  lineChart($("#chart"), series, i.unit);
+  $("#drawer").classList.add("open");
 }
 
-// ── LOCAL WRITE HELPERS ───────────────────────────────────────────
-function saveDB(r)   { localStorage.setItem(DB_KEY, JSON.stringify(r)); }
-function getQueue()  { return JSON.parse(localStorage.getItem(QUEUE_KEY) || '[]'); }
-function saveQueue(q){ localStorage.setItem(QUEUE_KEY, JSON.stringify(q)); }
-function getSettings(){ return JSON.parse(localStorage.getItem(SETTINGS_KEY) || '{}'); }
-
-function addRecord(rec) {
-  const db = getDB();
-  rec.id = Date.now() + Math.random().toString(36).slice(2,6);
-  rec.submitted_at = new Date().toISOString();
-  rec.synced = navigator.onLine;
-  db.push(rec);
-  saveDB(db);
-  if (!navigator.onLine) {
-    const q = getQueue();
-    q.push(rec);
-    saveQueue(q);
-  }
-  updateQueueBadge();
-  return rec;
-}
-
-// ═══════════════════════════════════════════════════
-//  NAVIGATION
-// ═══════════════════════════════════════════════════
-function nav(id) {
-  document.querySelectorAll('.view').forEach(v => v.classList.remove('active'));
-  document.querySelectorAll('.nav-item').forEach(n => n.classList.remove('active'));
-  const view = document.getElementById('view-' + id);
-  if (view) view.classList.add('active');
-  document.querySelectorAll('.nav-item').forEach(n => {
-    if (n.getAttribute('onclick') && n.getAttribute('onclick').includes(`'${id}'`)) n.classList.add('active');
+/* ============================================================ line chart (hover, legend, table) */
+function lineChart(el, series, unit) {
+  const periods = D.meta.periods, W = 560, H = 230, m = {l: 54, r: 30, t: 12, b: 28};
+  const all = series.flatMap(s => s.pts.map(p => p.y));
+  if (!all.length) { el.innerHTML = '<p class="muted">No data yet for this view.</p>'; return; }
+  let lo = Math.min(...all), hi = Math.max(...all);
+  if (lo === hi) { lo -= 1; hi += 1; }
+  const pad = (hi - lo) * 0.08; lo -= pad; hi += pad;
+  if (lo > 0 && lo < (hi - lo) * 0.6) lo = 0;
+  const X = p => m.l + (W - m.l - m.r) * periods.indexOf(p) / Math.max(1, periods.length - 1);
+  const Y = v => m.t + (H - m.t - m.b) * (1 - (v - lo) / (hi - lo));
+  const ticks = [0, 1, 2, 3, 4].map(k => lo + (hi - lo) * k / 4);
+  let svg = `<svg viewBox="0 0 ${W} ${H}" width="100%" role="img" aria-label="Trend by quarter">`;
+  ticks.forEach(t => svg += `<line x1="${m.l}" x2="${W - m.r}" y1="${Y(t)}" y2="${Y(t)}" stroke="var(--grid)"/><text x="${m.l - 6}" y="${Y(t) + 4}" text-anchor="end">${fmt(t, unit, true)}</text>`);
+  const step = Math.ceil(periods.length / 7);
+  periods.forEach((p, k) => { if (k % step === 0 || k === periods.length - 1) svg += `<text x="${X(p)}" y="${H - 8}" text-anchor="middle">${p.replace("-", " ")}</text>`; });
+  svg += `<line x1="${m.l}" x2="${W - m.r}" y1="${H - m.b}" y2="${H - m.b}" stroke="var(--axis)"/>`;
+  series.forEach(s => {
+    if (!s.pts.length) return;
+    svg += `<polyline fill="none" stroke="${s.color}" stroke-width="2" ${s.dash ? `stroke-dasharray="${s.dash}"` : ""} stroke-linejoin="round" stroke-linecap="round" points="${s.pts.map(p => X(p.x).toFixed(1) + "," + Y(p.y).toFixed(1)).join(" ")}"/>`;
+    if (!s.dash) { const l = s.pts[s.pts.length - 1]; svg += `<circle cx="${X(l.x)}" cy="${Y(l.y)}" r="4" fill="${s.color}" stroke="var(--surface)" stroke-width="2"/>`; }
   });
-  if (id === 'dashboard')     renderDashboard();
-  if (id === 'database')      renderDatabase();
-  if (id === 'indicators')    renderIndicators();
-  if (id === 'offline-queue') renderQueue();
-  if (id === 'map')           renderMap();
-  if (id === 'settings')      renderSettings();
-  updateOfflineAlerts();
-}
-
-// ═══════════════════════════════════════════════════
-//  FORM TABS
-// ═══════════════════════════════════════════════════
-function switchFormTab(el, tabId) {
-  const bar = el.closest('.tab-bar');
-  bar.querySelectorAll('.tab').forEach(t => t.classList.remove('active'));
-  el.classList.add('active');
-  // hide all siblings
-  const allTabs = ['gtab-cbo','gtab-platform','gtab-nrgt',
-                   'ctab-crime','ctab-imet','ctab-habitat'];
-  allTabs.forEach(id => { const e = document.getElementById(id); if (e) e.style.display='none'; });
-  const t = document.getElementById(tabId);
-  if (t) t.style.display = 'block';
-}
-
-// ═══════════════════════════════════════════════════
-//  FORM SUBMISSION
-// ═══════════════════════════════════════════════════
-function submitForm(type) {
-  let rec = { form_type: type };
-  const s = getSettings();
-
-  if (type === 'governance') {
-    rec = { ...rec,
-      date: v('g-date'), ecosystem: v('g-eco'), cbo: v('g-cbo'), cbo_type: v('g-cbotype'),
-      collector: v('g-collector') || s.name, org: v('g-org') || s.org,
-      total_members: n('g-total'), women_members: n('g-women'), youth_members: n('g-youth'), ip_members: n('g-ip'),
-      women_board_pct: n('g-women-board'), youth_board_pct: n('g-youth-board'),
-      nrgt_score: n('g-nrgt'), mgmt_plan_status: v('g-plan'), trained: v('g-trained'),
-      training_date: v('g-train-date'), notes: v('g-notes'),
-      key_display: `${v('g-cbo')} — NRGT: ${v('g-nrgt')||'—'}%`
+  svg += `<line id="cross" y1="${m.t}" y2="${H - m.b}" stroke="var(--axis)" style="display:none"/>`;
+  const bw = (W - m.l - m.r) / Math.max(1, periods.length - 1);
+  periods.forEach(p => svg += `<rect data-p="${p}" x="${X(p) - bw / 2}" y="${m.t}" width="${bw}" height="${H - m.t - m.b}" fill="transparent"/>`);
+  svg += "</svg>";
+  const legend = series.length > 1 || series.some(s => s.dash) ? `<div class="legend">${series.map(s => `<span><svg width="22" height="8"><line x1="0" x2="22" y1="4" y2="4" stroke="${s.color}" stroke-width="2" ${s.dash ? `stroke-dasharray="${s.dash}"` : ""}/></svg>${esc(s.name)}</span>`).join("")}</div>` : "";
+  const table = `<table class="small hidden" id="ctable"><thead><tr><th>Quarter</th>${series.map(s => `<th class="num">${esc(s.name)}</th>`).join("")}</tr></thead><tbody>${periods.map(p => `<tr><td>${p}</td>${series.map(s => { const q = s.pts.find(x => x.x === p); return `<td class="num">${q ? fmt(q.y, unit) : "–"}</td>`; }).join("")}</tr>`).join("")}</tbody></table>`;
+  el.innerHTML = svg + legend + `<p style="margin:8px 0"><button class="sbtn" id="ttoggle">Show as table</button></p>` + table;
+  $("#ttoggle").onclick = () => { const t = $("#ctable"); t.classList.toggle("hidden"); $("#ttoggle").textContent = t.classList.contains("hidden") ? "Show as table" : "Hide table"; };
+  const cross = el.querySelector("#cross");
+  el.querySelectorAll("rect[data-p]").forEach(r => {
+    r.onmousemove = ev => {
+      const p = r.dataset.p;
+      cross.setAttribute("x1", X(p)); cross.setAttribute("x2", X(p)); cross.style.display = "";
+      tip(ev, `<b>${p}</b>` + series.map(s => { const q = s.pts.find(x => x.x === p); return q ? `<div>${esc(s.name)}: ${fmt(q.y, unit)}</div>` : ""; }).join(""));
     };
-  } else if (type === 'platform') {
-    rec = { ...rec,
-      date: v('gp-date'), platform: v('gp-platform'), ecosystem: v('gp-platform').includes('Tsavo') ? 'Tsavo' : 'Mau Forest',
-      total_attendees: n('gp-total'), women: n('gp-women'), youth: n('gp-youth'), ip: n('gp-ip'),
-      actions_agreed: n('gp-actions'), collector: v('gp-collector') || s.name,
-      notes: v('gp-notes'),
-      key_display: `${v('gp-platform')} — ${v('gp-total')||0} attendees, ${v('gp-actions')||0} actions`
-    };
-  } else if (type === 'nrgt') {
-    const avg = [n('gn-lv'),n('gn-dir'),n('gn-perf'),n('gn-acc')].filter(x=>x).reduce((a,b)=>a+b,0)/4||0;
-    rec = { ...rec,
-      date: v('gn-date'), ecosystem: v('gn-eco'), cbo: v('gn-cbo'),
-      lv_score: n('gn-lv'), dir_score: n('gn-dir'), perf_score: n('gn-perf'), acc_score: n('gn-acc'),
-      avg_score: Math.round(avg), assessor: v('gn-assessor'), notes: v('gn-notes'),
-      key_display: `${v('gn-cbo')} — Overall: ${Math.round(avg)}%`
-    };
-  } else if (type === 'wildlife-crime') {
-    rec = { ...rec,
-      date: v('c-date'), ecosystem: v('c-eco'), incident_type: v('c-type'),
-      location: v('c-location'), lat: n('c-lat'), lon: n('c-lon'),
-      species: v('c-species'), carcasses: n('c-carcass'), logged_trees: n('c-trees'),
-      charcoal_kilns: n('c-kilns'), illegal_ha: n('c-cultiv'),
-      action: v('c-action'), ranger: v('c-ranger') || s.name, notes: v('c-notes'),
-      key_display: `${v('c-type')} — ${v('c-location')}`
-    };
-  } else if (type === 'imet') {
-    const scores = [n('im-context'),n('im-planning'),n('im-inputs'),n('im-process'),n('im-outputs'),n('im-outcomes')];
-    const avg = scores.filter(x=>x).reduce((a,b)=>a+b,0)/(scores.filter(x=>x).length||1);
-    rec = { ...rec,
-      date: v('im-date'), ecosystem: v('im-eco'), area: v('im-area'),
-      context: n('im-context'), planning: n('im-planning'), inputs: n('im-inputs'),
-      process: n('im-process'), outputs: n('im-outputs'), outcomes: n('im-outcomes'),
-      avg_score: Math.round(avg), assessor: v('im-assessor'), notes: v('im-notes'),
-      key_display: `${v('im-area')} — IMET: ${Math.round(avg)}%`
-    };
-  } else if (type === 'habitat') {
-    rec = { ...rec,
-      date: v('hab-date'), ecosystem: v('hab-eco'), site: v('hab-site'),
-      total_ha: n('hab-total'), natural_ha: n('hab-nat'), degraded_ha: n('hab-deg'),
-      restoration_ha: n('hab-rest'), ndvi: n('hab-ndvi'), surveyor: v('hab-surveyor') || s.name, notes: v('hab-notes'),
-      key_display: `${v('hab-site')} — Degraded: ${v('hab-deg')||0} ha`
-    };
-  } else if (type === 'livelihoods') {
-    const fcs = (n('l-fcs1')||0)*2+(n('l-fcs2')||0)*3+(n('l-fcs3')||0)*1+(n('l-fcs4')||0)*1+(n('l-fcs5')||0)*4+(n('l-fcs6')||0)*4+(n('l-fcs7')||0)*0.5;
-    rec = { ...rec,
-      date: v('l-date'), ecosystem: v('l-eco'), village: v('l-village'),
-      gender: v('l-gender'), age_group: v('l-age'), ip: v('l-ip'), hh_type: v('l-hhtype'),
-      fcs_score: Math.round(fcs), livelihood: v('l-livelihood'), nbl_adopted: v('l-nbl'),
-      green_job: v('l-job'), value_chain: v('l-vc'), income_kes: n('l-income'),
-      training_received: v('l-training'), notes: v('l-notes'), collector: s.name,
-      key_display: `${v('l-village')} — FCS: ${Math.round(fcs)}, ${v('l-gender')}`
-    };
-  } else if (type === 'ranger-patrol') {
-    rec = { ...rec,
-      date: v('r-date'), ecosystem: v('r-eco'), team: v('r-team'),
-      lead_ranger: v('r-ranger') || s.name, team_size: n('r-size'),
-      women_on_patrol: n('r-women'), duration_hrs: n('r-hours'), area_km2: n('r-area'),
-      hwc_incidents: n('r-hwc'), hwc_type: v('r-hwctype'),
-      crimes_detected: n('r-crimes'), arrests: n('r-arrests'), notes: v('r-notes'),
-      key_display: `${v('r-team')||v('r-eco')} — HWC: ${v('r-hwc')||0}, Crimes: ${v('r-crimes')||0}`
-    };
-  } else if (type === 'restoration') {
-    rec = { ...rec,
-      date: v('res-date'), ecosystem: v('res-eco'), rest_type: v('res-type'),
-      site: v('res-site'), lat: n('res-lat'), lon: n('res-lon'),
-      area_value: n('res-area'), area_unit: v('res-unit'),
-      seedlings: n('res-seedlings'), species: v('res-species'),
-      veg_cover_pct: n('res-cover'), survival_pct: n('res-survival'),
-      community_workers: n('res-workers'), women_workers: n('res-womenwork'),
-      surveyor: v('res-surveyor') || s.name, notes: v('res-notes'),
-      key_display: `${v('res-site')} — ${v('res-area')||0} ${v('res-unit')} ${v('res-type')}`
-    };
-  } else if (type === 'training') {
-    rec = { ...rec,
-      date: v('tr-date'), topic: v('tr-topic'), indicator: v('tr-indicator'),
-      ecosystem: v('tr-eco'), venue: v('tr-venue'), org: v('tr-org') || s.org,
-      total: n('tr-total'), women: n('tr-women'), youth: n('tr-youth'), ip: n('tr-ip'),
-      pre_score: n('tr-pre'), post_score: n('tr-post'), notes: v('tr-notes'), collector: s.name,
-      key_display: `${v('tr-topic')} — ${v('tr-total')||0} participants`
-    };
-  }
-
-  if (!rec.date && !rec.ecosystem) { showToast('Please fill in required fields', 'error'); return; }
-
-  addRecord(rec);
-  showToast(`✓ ${type} record saved${navigator.onLine ? ' & synced' : ' — queued for sync'}`, 'success');
-  updateQueueBadge();
-  clearForm(type);
-}
-
-function v(id){ const e=document.getElementById(id); return e ? e.value : ''; }
-function n(id){ const val=v(id); return val===''||val===null ? null : parseFloat(val); }
-
-function clearForm(type) {
-  const fields = document.querySelectorAll(`#view-form-${type} input, #view-form-${type} textarea`);
-  fields.forEach(f => { if (f.type !== 'submit') f.value = ''; });
-}
-
-// ═══════════════════════════════════════════════════
-//  DASHBOARD
-// ═══════════════════════════════════════════════════
-let charts = {};
-function destroyChart(id) { if (charts[id]) { charts[id].destroy(); delete charts[id]; } }
-
-async function renderDashboard() {
-  // Show loading state while fetching from Kobo
-  ['stat-records','stat-people','stat-cbos'].forEach(id => {
-    const el = document.getElementById(id);
-    if (el) el.textContent = '…';
-  });
-  const haEl = document.getElementById('stat-ha');
-  if (haEl) haEl.textContent = '…';
-
-  const db = await getDB();
-  // Stats
-  const people = db.filter(r=>r.form_type==='training').reduce((a,r)=>a+(r.total||0),0)
-    + db.filter(r=>r.form_type==='livelihoods').length;
-  const ha = db.filter(r=>r.form_type==='restoration').reduce((a,r)=>a+(r.area_unit==='ha'?r.area_value||0:0),0);
-  const cbos = new Set(db.filter(r=>r.form_type==='governance').map(r=>r.cbo)).size;
-
-  document.getElementById('stat-records').textContent = db.length;
-  document.getElementById('stat-people').textContent = people.toLocaleString();
-  document.getElementById('stat-ha').textContent = ha.toFixed(0)+' ha';
-  document.getElementById('stat-cbos').textContent = cbos;
-
-  // Progress chart
-  const indicators = [
-    { label:'CBOs Trained', current: cbos, target: 13 },
-    { label:'People Trained', current: db.filter(r=>r.form_type==='training').reduce((a,r)=>a+(r.total||0),0), target: 2000 },
-    { label:'Restoration (ha)', current: ha, target: 7700 },
-    { label:'Ranger Records', current: db.filter(r=>r.form_type==='ranger-patrol').length, target: 50 },
-    { label:'Livelihood Records', current: db.filter(r=>r.form_type==='livelihoods').length, target: 500 },
-    { label:'Crime Incidents', current: db.filter(r=>r.form_type==='wildlife-crime').length, target: 30 },
-  ];
-  destroyChart('progress');
-  charts['progress'] = new Chart(document.getElementById('chart-progress'), {
-    type:'bar',
-    data: {
-      labels: indicators.map(i=>i.label),
-      datasets: [
-        { label:'Current', data: indicators.map(i=>i.current), backgroundColor:'rgba(56,139,253,.7)', borderRadius:4 },
-        { label:'Target', data: indicators.map(i=>i.target), backgroundColor:'rgba(255,255,255,.1)', borderRadius:4 }
-      ]
-    },
-    options:{ responsive:true, maintainAspectRatio:true,
-      plugins:{legend:{labels:{color:'#8b949e',font:{size:11}}}},
-      scales:{ x:{ticks:{color:'#8b949e',font:{size:10}},grid:{color:'rgba(255,255,255,.05)'}},
-               y:{ticks:{color:'#8b949e',font:{size:10}},grid:{color:'rgba(255,255,255,.05)'}} }
-    }
-  });
-
-  // Monthly submissions
-  const months = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
-  const monthly = Array(12).fill(0);
-  db.forEach(r => {
-    if (r.submitted_at) { const m = new Date(r.submitted_at).getMonth(); monthly[m]++; }
-  });
-  destroyChart('monthly');
-  charts['monthly'] = new Chart(document.getElementById('chart-monthly'), {
-    type:'line',
-    data: { labels: months, datasets:[{ label:'Submissions', data:monthly, borderColor:'var(--green)', backgroundColor:'rgba(63,185,80,.1)', tension:.4, fill:true, pointBackgroundColor:'var(--green)', pointRadius:3 }] },
-    options:{ responsive:true, maintainAspectRatio:true,
-      plugins:{legend:{labels:{color:'#8b949e',font:{size:11}}}},
-      scales:{ x:{ticks:{color:'#8b949e',font:{size:10}},grid:{color:'rgba(255,255,255,.05)'}},
-               y:{ticks:{color:'#8b949e',font:{size:10}},grid:{color:'rgba(255,255,255,.05)'}} }
-    }
-  });
-
-  // Gender chart
-  const trainRecs = db.filter(r=>r.form_type==='training');
-  const totalTr = trainRecs.reduce((a,r)=>a+(r.total||0),0);
-  const womenTr = trainRecs.reduce((a,r)=>a+(r.women||0),0);
-  const youthTr = trainRecs.reduce((a,r)=>a+(r.youth||0),0);
-  const ipTr    = trainRecs.reduce((a,r)=>a+(r.ip||0),0);
-  const otherTr = Math.max(0, totalTr - womenTr - ipTr);
-  destroyChart('gender');
-  charts['gender'] = new Chart(document.getElementById('chart-gender'), {
-    type:'doughnut',
-    data: { labels:['Women','Men/Other','Youth','IPs'], datasets:[{ data:[womenTr,otherTr,youthTr,ipTr], backgroundColor:['#a371f7','#388bfd','#3fb950','#e3b341'], borderColor:'#161b22', borderWidth:2 }] },
-    options:{ responsive:true, maintainAspectRatio:true,
-      plugins:{legend:{position:'bottom',labels:{color:'#8b949e',font:{size:10},padding:8}}} }
-  });
-
-  // Crime chart
-  const crimeMonths = Array(12).fill(0);
-  db.filter(r=>r.form_type==='wildlife-crime').forEach(r => {
-    if (r.date) { const m = new Date(r.date).getMonth(); crimeMonths[m]++; }
-  });
-  destroyChart('crime');
-  charts['crime'] = new Chart(document.getElementById('chart-crime'), {
-    type:'bar',
-    data: { labels: months, datasets:[{ label:'Incidents', data:crimeMonths, backgroundColor:'rgba(248,81,73,.6)', borderRadius:4 }] },
-    options:{ responsive:true, maintainAspectRatio:true,
-      plugins:{legend:{labels:{color:'#8b949e',font:{size:11}}}},
-      scales:{ x:{ticks:{color:'#8b949e',font:{size:10}},grid:{color:'rgba(255,255,255,.05)'}},
-               y:{ticks:{color:'#8b949e',font:{size:10}},grid:{color:'rgba(255,255,255,.05)'}} }
-    }
-  });
-
-  // Forms pie
-  const formCounts = {};
-  db.forEach(r => { formCounts[r.form_type] = (formCounts[r.form_type]||0)+1; });
-  destroyChart('forms');
-  charts['forms'] = new Chart(document.getElementById('chart-forms'), {
-    type:'pie',
-    data: { labels: Object.keys(formCounts), datasets:[{ data:Object.values(formCounts), backgroundColor:['#388bfd','#3fb950','#e3b341','#f85149','#a371f7','#4BACC6','#58a6ff','#39d353','#ff7b72','#ffa657'], borderColor:'#161b22', borderWidth:2 }] },
-    options:{ responsive:true, maintainAspectRatio:true,
-      plugins:{legend:{position:'bottom',labels:{color:'#8b949e',font:{size:9},padding:6}}} }
-    });
-
-  // Indicator progress bars
-  const ipDiv = document.getElementById('indicator-progress');
-  const indList = [
-    { label:'1.1.1 CBOs with Governance Capacity', cur: cbos, tgt: 13, cls:'fill-blue' },
-    { label:'1.1.2 Members Trained', cur: db.filter(r=>r.form_type==='training').reduce((a,r)=>a+(r.total||0),0), tgt: 300, cls:'fill-blue' },
-    { label:'2.2.2 Rangers Trained', cur: db.filter(r=>r.form_type==='training' && r.topic==='Wildlife Crime / Ranger Skills').reduce((a,r)=>a+(r.total||0),0), tgt: 180, cls:'fill-green' },
-    { label:'2.3.1 Riparian Zone Restored (km)', cur: db.filter(r=>r.form_type==='restoration' && r.rest_type==='Riparian zone').reduce((a,r)=>a+(r.area_unit==='km'?r.area_value||0:0),0), tgt: 20, cls:'fill-green' },
-    { label:'2.3.2 Rangeland Restored (ha)', cur: db.filter(r=>r.form_type==='restoration' && r.rest_type==='Rangeland').reduce((a,r)=>a+(r.area_unit==='ha'?r.area_value||0:0),0), tgt: 7000, cls:'fill-green' },
-    { label:'3.1.2 People in Nature+ Production', cur: db.filter(r=>r.form_type==='livelihoods' && r.nbl_adopted?.includes('Yes')).length, tgt: 24000, cls:'fill-orange' },
-    { label:'3.3.2 Youth/Women with NBE Skills', cur: db.filter(r=>r.form_type==='training' && r.topic==='Enterprise / NBE Skills').reduce((a,r)=>a+(r.women||0)+(r.youth||0),0), tgt: 100, cls:'fill-orange' },
-  ];
-  ipDiv.innerHTML = indList.map(i => {
-    const pct = Math.min(100, Math.round((i.cur/i.tgt)*100));
-    return `<div class="prog-row">
-      <div class="prog-meta"><span>${i.label}</span><span>${i.cur} / ${i.tgt} (${pct}%)</span></div>
-      <div class="prog-bar"><div class="prog-fill ${i.cls}" style="width:${pct}%"></div></div>
-    </div>`;
-  }).join('');
-
-  // Recent records
-  const recent = [...db].sort((a,b)=>b.submitted_at?.localeCompare(a.submitted_at)).slice(0,8);
-  document.getElementById('recent-tbody').innerHTML = recent.map(r => `
-    <tr>
-      <td><span class="tag tag-${typeClass(r.form_type)}">${r.form_type}</span></td>
-      <td style="color:var(--text2)">${r.ecosystem||'—'}</td>
-      <td style="color:var(--text2)">${r.collector||'—'}</td>
-      <td style="font-size:11px;color:var(--text3);font-family:var(--mono)">${r.submitted_at ? r.submitted_at.slice(0,10) : '—'}</td>
-      <td><span class="tag ${r.synced ? 'tag-synced' : 'tag-pending'}">${r.synced ? '✓ synced' : '⏱ pending'}</span></td>
-    </tr>`).join('');
-}
-
-function typeClass(t) {
-  if (['governance','platform','nrgt'].includes(t)) return 'gov';
-  if (['wildlife-crime','imet','habitat'].includes(t)) return 'con';
-  if (['livelihoods'].includes(t)) return 'eco';
-  return 'impact';
-}
-
-// ═══════════════════════════════════════════════════
-//  DATABASE VIEW
-// ═══════════════════════════════════════════════════
-async function renderDatabase(data) {
-  const db = data || await getDB();
-  document.getElementById('dbCount').textContent = `${db.length} records`;
-  const tbody = document.getElementById('dbTbody');
-  tbody.innerHTML = db.length === 0
-    ? '<tr><td colspan="8" style="text-align:center;color:var(--text3);padding:30px">No records yet. Use the data collection forms to add records.</td></tr>'
-    : db.slice().reverse().map((r,i) => `
-    <tr>
-      <td style="font-family:var(--mono);font-size:11px;color:var(--text3)">${db.length-i}</td>
-      <td><span class="tag tag-${typeClass(r.form_type)}">${r.form_type}</span></td>
-      <td style="font-family:var(--mono);font-size:11px">${r.date || r.submitted_at?.slice(0,10) || '—'}</td>
-      <td style="color:var(--text2)">${r.ecosystem||'—'}</td>
-      <td style="color:var(--text2);font-size:12px;max-width:220px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap">${r.key_display||'—'}</td>
-      <td style="color:var(--text2)">${r.collector||r.ranger||r.surveyor||r.assessor||'—'}</td>
-      <td><span class="tag ${r.synced?'tag-synced':'tag-pending'}">${r.synced?'✓ synced':'⏱ pending'}</span></td>
-      <td><button class="btn btn-danger btn-icon" style="padding:3px 8px;font-size:11px" onclick="deleteRecord('${r.id}')">✕</button></td>
-    </tr>`).join('');
-}
-
-async function filterDB() {
-  const search = document.getElementById('dbSearch').value.toLowerCase();
-  const formF  = document.getElementById('dbFilter').value;
-  const ecoF   = document.getElementById('dbEco').value;
-  let db = await getDB();
-  if (formF) db = db.filter(r=>r.form_type===formF);
-  if (ecoF)  db = db.filter(r=>r.ecosystem===ecoF);
-  if (search) db = db.filter(r=>JSON.stringify(r).toLowerCase().includes(search));
-  renderDatabase(db);
-}
-
-function deleteRecord(id) {
-  const db = getDB().filter(r=>r.id!==id);
-  saveDB(db);
-  renderDatabase();
-  showToast('Record deleted', 'info');
-}
-
-// ═══════════════════════════════════════════════════
-//  INDICATORS
-// ═══════════════════════════════════════════════════
-async function renderIndicators() {
-  document.getElementById('indicatorCards').innerHTML = '<div style="color:var(--text2);padding:20px">Loading indicators from Kobo…</div>';
-  const db = await getDB();
-  const defs = [
-    { so:'SO1', label:'1.1.1 CBOs with Governance Capacity', calc: ()=>new Set(db.filter(r=>r.form_type==='governance').map(r=>r.cbo)).size, tgt:13, unit:'CBOs', cls:'tag-gov' },
-    { so:'SO1', label:'1.1.2 CBO Members Trained (Total)', calc: ()=>db.filter(r=>r.form_type==='training').reduce((a,r)=>a+(r.total||0),0), tgt:300, unit:'people', cls:'tag-gov' },
-    { so:'SO1', label:'1.1.2 Women Trained', calc: ()=>db.filter(r=>r.form_type==='training').reduce((a,r)=>a+(r.women||0),0), tgt:120, unit:'women', cls:'tag-gov' },
-    { so:'SO1', label:'1.2.2 Coordinated Platform Actions', calc: ()=>db.filter(r=>r.form_type==='platform').reduce((a,r)=>a+(r.actions_agreed||0),0), tgt:30, unit:'actions', cls:'tag-gov' },
-    { so:'SO1', label:'1.3.1 People Trained on Human Rights', calc: ()=>db.filter(r=>r.form_type==='training'&&r.topic==='Human Rights / HRBA').reduce((a,r)=>a+(r.total||0),0), tgt:2000, unit:'people', cls:'tag-gov' },
-    { so:'SO2', label:'2.2.1 Joint Patrol Teams Established', calc: ()=>new Set(db.filter(r=>r.form_type==='ranger-patrol').map(r=>r.team)).size, tgt:2, unit:'teams', cls:'tag-con' },
-    { so:'SO2', label:'2.2.2 Rangers / Scouts Trained', calc: ()=>db.filter(r=>r.form_type==='training'&&(r.topic||'').includes('Ranger')).reduce((a,r)=>a+(r.total||0),0), tgt:180, unit:'rangers', cls:'tag-con' },
-    { so:'SO2', label:'2.2.3 Outpost Records Filed', calc: ()=>0, tgt:3, unit:'outposts', cls:'tag-con' },
-    { so:'SO2', label:'2.3.1 Riparian Zone Restored (km)', calc: ()=>db.filter(r=>r.form_type==='restoration'&&r.rest_type==='Riparian zone'&&r.area_unit==='km').reduce((a,r)=>a+(r.area_value||0),0), tgt:20, unit:'km', cls:'tag-con' },
-    { so:'SO2', label:'2.3.2 Rangeland Restored (ha)', calc: ()=>db.filter(r=>r.form_type==='restoration'&&r.rest_type==='Rangeland'&&r.area_unit==='ha').reduce((a,r)=>a+(r.area_value||0),0), tgt:7000, unit:'ha', cls:'tag-con' },
-    { so:'SO2', label:'2.3.3 Forest Restored (ha)', calc: ()=>db.filter(r=>r.form_type==='restoration'&&r.rest_type==='Degraded forest'&&r.area_unit==='ha').reduce((a,r)=>a+(r.area_value||0),0), tgt:700, unit:'ha', cls:'tag-con' },
-    { so:'SO3', label:'3.1.2 People in Nature+ Production', calc: ()=>db.filter(r=>r.form_type==='livelihoods'&&r.nbl_adopted?.includes('Yes')).length, tgt:24000, unit:'people', cls:'tag-eco' },
-    { so:'SO3', label:'3.1.3 Lead Farmers Trained', calc: ()=>db.filter(r=>r.form_type==='training'&&r.topic==='Sustainable Agriculture').reduce((a,r)=>a+(r.total||0),0), tgt:570, unit:'farmers', cls:'tag-eco' },
-    { so:'SO3', label:'3.2.1 People with NBL Options', calc: ()=>db.filter(r=>r.form_type==='livelihoods'&&r.nbl_adopted?.includes('Yes')).length, tgt:500, unit:'people', cls:'tag-eco' },
-    { so:'SO3', label:'3.3.2 Youth/Women with NBE Skills', calc: ()=>db.filter(r=>r.form_type==='training'&&r.topic==='Enterprise / NBE Skills').reduce((a,r)=>a+(r.women||0)+(r.youth||0),0), tgt:100, unit:'people', cls:'tag-eco' },
-  ];
-  const grouped = {};
-  defs.forEach(d => { if (!grouped[d.so]) grouped[d.so]={}; grouped[d.so][d.so]=grouped[d.so][d.so]||[]; grouped[d.so].items = grouped[d.so].items||[]; grouped[d.so].items.push(d); });
-
-  const container = document.getElementById('indicatorCards');
-  container.innerHTML = Object.entries(grouped).map(([so, g]) => `
-    <div class="card">
-      <div class="card-title">${so} Indicators</div>
-      ${g.items.map(d => {
-        const cur = Math.round(d.calc()*10)/10;
-        const pct = Math.min(100, Math.round(cur/d.tgt*100));
-        const cls = pct>=75?'fill-green':pct>=40?'fill-orange':'fill-blue';
-        return `<div class="prog-row">
-          <div class="prog-meta">
-            <span><span class="tag ${d.cls}" style="margin-right:6px">${d.so}</span>${d.label}</span>
-            <span>${cur} ${d.unit} / ${d.tgt} ${d.unit} &nbsp; <strong>${pct}%</strong></span>
-          </div>
-          <div class="prog-bar"><div class="prog-fill ${cls}" style="width:${pct}%"></div></div>
-        </div>`;
-      }).join('')}
-    </div>`
-  ).join('');
-}
-
-// ═══════════════════════════════════════════════════
-//  MAP
-// ═══════════════════════════════════════════════════
-async function renderMap() {
-  const db = await getDB();
-  const sites = [
-    { label:'Mau CFA Area', x:28, y:35, color:'var(--blue)', eco:'Mau Forest' },
-    { label:'Upper Mau WRUA', x:32, y:42, color:'var(--blue)', eco:'Mau Forest' },
-    { label:'Mara Corridor', x:20, y:55, color:'var(--blue)', eco:'Mau Forest' },
-    { label:'Tsavo East', x:72, y:48, color:'var(--green)', eco:'Tsavo' },
-    { label:'Tsavo West', x:62, y:55, color:'var(--green)', eco:'Tsavo' },
-    { label:'Kimana', x:58, y:40, color:'var(--green)', eco:'Tsavo' },
-    { label:'Chyulu Hills', x:65, y:45, color:'var(--green)', eco:'Tsavo' },
-    { label:'Taita Hills', x:70, y:62, color:'var(--orange)', eco:'Tsavo' },
-  ];
-  const dotsDiv = document.getElementById('mapDots');
-  dotsDiv.innerHTML = sites.map(s => {
-    const count = db.filter(r=>r.ecosystem===s.eco).length;
-    return `<div class="map-dot" style="left:${s.x}%;top:${s.y}%;color:${s.color};background:${s.color}">
-      <div class="map-tooltip">${s.label} · ${count} records</div>
-    </div>`;
-  }).join('');
-
-  const statsDiv = document.getElementById('mapStats');
-  const mauCount = db.filter(r=>r.ecosystem==='Mau Forest').length;
-  const tsavoCount = db.filter(r=>r.ecosystem==='Tsavo').length;
-  statsDiv.innerHTML = [
-    { label:'Mau Forest Records', val:mauCount, cls:'blue' },
-    { label:'Tsavo Records', val:tsavoCount, cls:'green' },
-    { label:'Total Sites Active', val: new Set(db.map(r=>r.cbo||r.site||r.village||r.location).filter(Boolean)).size, cls:'orange' },
-  ].map(s=>`<div class="stat ${s.cls}"><div class="val">${s.val}</div><div class="lbl">${s.label}</div></div>`).join('');
-}
-
-// ═══════════════════════════════════════════════════
-//  OFFLINE QUEUE
-// ═══════════════════════════════════════════════════
-function renderQueue() {
-  const q = getQueue();
-  document.getElementById('queueList').innerHTML = q.length === 0
-    ? '<div class="alert alert-success"><span>✓</span> Queue is empty — all records are synced.</div>'
-    : q.map(r=>`
-      <div class="queue-item">
-        <span class="tag tag-${typeClass(r.form_type)}" style="width:100px;text-align:center">${r.form_type}</span>
-        <div class="qi-info">
-          <div class="qi-form">${r.key_display||r.ecosystem||'Record'}</div>
-          <div class="qi-time">${r.submitted_at?.slice(0,19).replace('T',' ')||'—'}</div>
-        </div>
-        <span class="tag tag-pending">⏱ pending</span>
-      </div>`).join('');
-  updateQueueBadge();
-}
-
-function updateQueueBadge() {
-  const q = getQueue();
-  const badge = document.getElementById('queueBadge');
-  const pbadge = document.getElementById('pendingBadge');
-  badge.textContent = q.length;
-  if (q.length > 0) {
-    pbadge.style.display = 'inline';
-    pbadge.textContent = `${q.length} pending`;
-  } else {
-    pbadge.style.display = 'none';
-  }
-}
-
-async function syncNow() {
-  if (!navigator.onLine) { showToast('Still offline — cannot sync with Kobo', 'error'); return; }
-  showToast('⟳ Fetching latest data from Kobo…', 'info');
-  try {
-    await getDB(true); // force cache refresh
-    localStorage.setItem('sok_last_sync', new Date().toLocaleString());
-    // Re-render the active view
-    const active = document.querySelector('.view.active');
-    if (active) {
-      const id = active.id.replace('view-','');
-      if (id==='dashboard')     await renderDashboard();
-      if (id==='database')      await renderDatabase();
-      if (id==='indicators')    await renderIndicators();
-      if (id==='map')           await renderMap();
-    }
-    updateQueueBadge();
-    showToast('✓ Kobo data refreshed successfully', 'success');
-  } catch(e) {
-    showToast('⚠ Sync failed — check connection', 'error');
-  }
-}
-
-function clearQueue() {
-  if (!confirm('Clear all pending records from the sync queue? (Records already saved to database will not be deleted)')) return;
-  saveQueue([]);
-  updateQueueBadge();
-  renderQueue();
-  showToast('Queue cleared', 'info');
-}
-
-// ═══════════════════════════════════════════════════
-//  SETTINGS
-// ═══════════════════════════════════════════════════
-async function renderSettings() {
-  const s = getSettings();
-  if (s.name) document.getElementById('set-name').value = s.name;
-  if (s.org)  document.getElementById('set-org').value = s.org;
-  if (s.eco)  document.getElementById('set-eco').value = s.eco;
-  if (s.role) document.getElementById('set-role').value = s.role;
-  const db = await getDB();
-  document.getElementById('storageInfo').textContent = `${db.length} records from Kobo + ${getQueue().length} local pending`;
-  document.getElementById('lastSync').textContent = localStorage.getItem('sok_last_sync') || 'Never';
-}
-
-function saveSettings() {
-  const s = { name: v('set-name'), org: v('set-org'), eco: v('set-eco'), role: v('set-role') };
-  localStorage.setItem(SETTINGS_KEY, JSON.stringify(s));
-  showToast('Settings saved', 'success');
-}
-
-// ═══════════════════════════════════════════════════
-//  EXPORT
-// ═══════════════════════════════════════════════════
-async function exportCSV() {
-  const db = await getDB();
-  if (!db.length) { showToast('No records to export', 'info'); return; }
-  const allKeys = [...new Set(db.flatMap(r=>Object.keys(r)))];
-  const csv = [allKeys.join(','), ...db.map(r=>allKeys.map(k=>JSON.stringify(r[k]??'')).join(','))].join('\n');
-  download('SOK_MIS_Export.csv', csv, 'text/csv');
-}
-async function exportJSON() {
-  download('SOK_MIS_Export.json', JSON.stringify(await getDB(),null,2), 'application/json');
-}
-function download(filename, data, mime) {
-  const a = document.createElement('a');
-  a.href = URL.createObjectURL(new Blob([data],{type:mime}));
-  a.download = filename; a.click();
-}
-function clearAllData() {
-  if (!confirm('Clear all local cache and pending records? (Kobo submissions are not affected)')) return;
-  saveDB([]); saveQueue([]);
-  localStorage.removeItem(CACHE_KEY);
-  localStorage.removeItem(CACHE_TS_KEY);
-  _dbCache = null; _dbCacheTs = 0;
-  updateQueueBadge();
-  renderSettings();
-  showToast('Local cache cleared — will re-fetch from Kobo on next load', 'info');
-}
-
-// ═══════════════════════════════════════════════════
-//  SEED / DEMO DATA
-// ═══════════════════════════════════════════════════
-
-
-function loadSeedData() {
-  showToast('ℹ Data now comes live from Kobo. Use KoboCollect or Kobo web forms to submit records — they will appear here automatically.', 'info');
-}
-
-// ═══════════════════════════════════════════════════
-//  DEBUG FUNCTIONS
-// ═══════════════════════════════════════════════════
-function dbg(msg) {
-  const el = document.getElementById('debugOutput');
-  if (el) el.textContent += msg + '\n';
-}
-function dbgClear() {
-  const el = document.getElementById('debugOutput');
-  if (el) el.textContent = '';
-}
-
-async function runDiagnostics() {
-  dbgClear();
-  dbg('═══ SOK MIS Kobo Diagnostics ═══');
-  dbg(`Timestamp : ${new Date().toISOString()}`);
-  dbg(`Online    : ${navigator.onLine}`);
-  dbg(`Token     : ${KOBO_TOKEN.slice(0,8)}...${KOBO_TOKEN.slice(-4)}`);
-  dbg('');
-
-  // Test each form
-  for (const [formType, uid] of Object.entries(FORM_UIDS)) {
-    dbg(`Testing [${formType}] uid=${uid}`);
-    try {
-      const url = `${KOBO_BASE}/${uid}/data/?format=json&limit=3`;
-      const res = await fetch(url, { headers: { 'Authorization': `Token ${KOBO_TOKEN}` } });
-      dbg(`  HTTP status : ${res.status} ${res.statusText}`);
-      if (res.ok) {
-        const json = await res.json();
-        const count = json.count || 0;
-        const sample = (json.results || []).length;
-        dbg(`  Total submissions : ${count}`);
-        dbg(`  Sample returned   : ${sample}`);
-        if (sample > 0) {
-          const keys = Object.keys(json.results[0]).filter(k => !k.startsWith('_'));
-          dbg(`  Field count : ${keys.length}`);
-          dbg(`  Sample fields : ${keys.slice(0,6).join(', ')}...`);
-        }
-      } else {
-        const txt = await res.text();
-        dbg(`  ERROR: ${txt.slice(0,200)}`);
-      }
-    } catch (err) {
-      dbg(`  NETWORK ERROR: ${err.message}`);
-      dbg(`  → Is the MIS hosted at https://? (file:// blocks API calls)`);
-    }
-    dbg('');
-  }
-
-  // Show what getDB() returns
-  dbg('─── getDB() result ───');
-  try {
-    const db = await getDB(true);
-    dbg(`Total records loaded: ${db.length}`);
-    const byType = {};
-    db.forEach(r => { byType[r.form_type] = (byType[r.form_type]||0)+1; });
-    for (const [t, c] of Object.entries(byType)) dbg(`  ${t}: ${c}`);
-  } catch(e) {
-    dbg(`getDB error: ${e.message}`);
-  }
-  dbg('');
-  dbg('═══ Diagnostics complete ═══');
-}
-
-async function testSingleForm() {
-  dbgClear();
-  dbg('Testing Form 6 – Training (aebdXYj7dimfAvyHsbnaLx)...');
-  const uid = FORM_UIDS['training'];
-  const url = `${KOBO_BASE}/${uid}/data/?format=json&limit=3`;
-  try {
-    const res = await fetch(url, { headers: { 'Authorization': `Token ${KOBO_TOKEN}` } });
-    dbg(`HTTP ${res.status}`);
-    if (!res.ok) { dbg(await res.text()); return; }
-    const json = await res.json();
-    dbg(`Count: ${json.count}, Results: ${(json.results||[]).length}`);
-    if ((json.results||[]).length > 0) {
-      dbg('\nFirst raw record (all fields):');
-      dbg(JSON.stringify(json.results[0], null, 2).slice(0, 2000));
-      dbg('\nFlattened + mapped:');
-      const flat = flattenKoboRow(json.results[0], 'training');
-      dbg(JSON.stringify(flat, null, 2).slice(0, 1500));
-    } else {
-      dbg('No submissions found for this form yet.');
-      dbg('Submit a test record via KoboCollect or the Kobo web form, then try again.');
-    }
-  } catch(err) {
-    dbg(`ERROR: ${err.message}`);
-    if (err.message.includes('Failed to fetch') || err.message.includes('NetworkError')) {
-      dbg('');
-      dbg('CAUSE: CORS/network block.');
-      dbg('SOLUTION: The MIS must be hosted at an https:// URL.');
-      dbg('  Option A: Upload to GitHub Pages (https://your-org.github.io/sok-mis/)');
-      dbg('  Option B: Upload to Netlify (https://sok-mis.netlify.app)');
-      dbg('  Option C: Run locally with: python -m http.server 8080');
-      dbg('            Then open http://localhost:8080/SOK_MIS_KoboConnected.html');
-    }
-  }
-}
-
-async function showRawSample() {
-  dbgClear();
-  const cache = localStorage.getItem('sok_mis_kobo_cache');
-  if (cache) {
-    const records = JSON.parse(cache);
-    dbg(`Cache has ${records.length} records. Showing first 2:`);
-    records.slice(0,2).forEach((r,i) => {
-      dbg(`\n── Record ${i+1} (form_type: ${r.form_type}) ──`);
-      dbg(JSON.stringify(r, null, 2).slice(0, 1200));
-    });
-  } else {
-    dbg('No cached data. Click "Run Diagnostics" or "⟳ Sync" first.');
-  }
-}
-
-// ═══════════════════════════════════════════════════
-//  ONLINE / OFFLINE
-// ═══════════════════════════════════════════════════
-function updateOnlineStatus() {
-  const online = navigator.onLine;
-  document.getElementById('syncDot').className = 'sync-dot' + (online ? '' : ' offline');
-  document.getElementById('syncLabel').textContent = online ? 'Kobo Live' : 'Offline';
-  if (online) { setTimeout(() => syncNow(), 1500); }
-  updateOfflineAlerts();
-}
-function updateOfflineAlerts() {
-  document.querySelectorAll('[id^="offlineAlert-"]').forEach(el => {
-    el.style.display = navigator.onLine ? 'none' : 'flex';
+    r.onmouseleave = () => { cross.style.display = "none"; $("#tip").style.display = "none"; };
   });
 }
-window.addEventListener('online',  updateOnlineStatus);
-window.addEventListener('offline', updateOnlineStatus);
 
-// ═══════════════════════════════════════════════════
-//  TOAST
-// ═══════════════════════════════════════════════════
-let toastTimer;
-function showToast(msg, type='info') {
-  const t = document.getElementById('toast');
-  t.textContent = msg;
-  t.className = `toast ${type} show`;
-  clearTimeout(toastTimer);
-  toastTimer = setTimeout(() => { t.className = 'toast'; }, 4000);
+/* ============================================================ tooltip for marks with data-tip */
+function tip(ev, html) {
+  const t = $("#tip"); t.innerHTML = html; t.style.display = "block";
+  t.style.left = Math.min(window.innerWidth - 270, ev.clientX + 14) + "px"; t.style.top = (ev.clientY + 14) + "px";
 }
-
-// ═══════════════════════════════════════════════════
-//  INIT
-// ═══════════════════════════════════════════════════
-updateOnlineStatus();
-updateQueueBadge();
-renderDashboard();
-
-// Auto-refresh Kobo data every 5 minutes when dashboard is active
-setInterval(() => {
-  if (document.getElementById('view-dashboard').classList.contains('active')) {
-    _dbCache = null; // invalidate cache to force fresh fetch
-    renderDashboard();
-  }
-}, 5 * 60 * 1000);
-
-// Set today's date on all date fields
-document.querySelectorAll('input[type="date"]').forEach(el => {
-  el.value = new Date().toISOString().slice(0,10);
-});
+document.addEventListener("mousemove", e => { const el = e.target.closest && e.target.closest("[data-tip]"); if (el) tip(e, esc(el.dataset.tip)); else if (!e.target.closest("rect[data-p]")) $("#tip").style.display = "none"; });
 </script>
 </body>
 </html>

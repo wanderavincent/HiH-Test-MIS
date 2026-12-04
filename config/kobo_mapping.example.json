@@ -1,0 +1,16 @@
+[
+  {
+    "_comment": "Example only. Copy a rule into kobo_mapping.json once the form's field names are known (run fetch_kobo.py --list first).",
+    "form_uid": "aXXXXXXXXXXXXXXXXXXXXX",
+    "indicator_code": "O1.1-2",
+    "partner": "KWCA/TTWCA",
+    "aggregate": "sum",
+    "field": "participants_total",
+    "date_field": "training_date",
+    "landscape_field": "landscape",
+    "landscape_map": {"mau": "MAU", "tsavo": "TSV"},
+    "female_field": "participants_female",
+    "male_field": "participants_male",
+    "youth_field": "participants_youth"
+  }
+]
