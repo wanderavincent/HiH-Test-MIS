@@ -3,7 +3,7 @@
 Raw submissions (names, GPS, household records) are never written into the repository.
 
   python scripts/fetch_kobo.py --list        # print the forms this token can see (uid, name, submissions)
-  python scripts/fetch_kobo.py               # apply config/kobo_mapping.json -> data/csv/values_kobo.csv
+  python scripts/fetch_kobo.py               # apply config/kobo_mapping.json -> data/source/kobo_entries.csv
 
 Environment
   KOBO_TOKEN   API token (a repository secret on GitHub, never in the code)
@@ -36,12 +36,14 @@ import time
 import urllib.error
 import urllib.request
 
-from hih import INDS, ROOT, date_to_q
+from hih import REG, ROOT, date_to_p as date_to_q
+
+INDS = {i["code"]: i for i in REG["indicators"]}
 
 SERVER = os.environ.get("KOBO_SERVER", "https://eu.kobotoolbox.org").rstrip("/")
 TOKEN = os.environ.get("KOBO_TOKEN", "")
-COLS = ["period", "indicator_code", "landscape", "disagg_type", "disagg_value", "value", "partner", "source",
-        "source_document", "reference", "submitted_on", "is_demo"]
+COLS = ["period", "indicator_code", "partner", "landscape", "description", "site", "start_date", "end_date", "value",
+        "women", "men", "youth", "ip", "status", "mov_type", "mov_link", "remarks", "source", "source_file", "is_demo"]
 
 
 def api(path):
@@ -135,17 +137,14 @@ def run():
                         a[tag] += v
                         a["has_" + tag] = True
         for (per, ls), a in sorted(agg.items()):
-            base = dict(period=per, indicator_code=code, landscape=ls, partner=rule.get("partner", "WWF-Kenya"), source="kobo",
-                        source_document=f"Kobo form {uid}", reference="", submitted_on=latest[(per, ls)], is_demo="N")
-            out_rows.append({**base, "disagg_type": "total", "disagg_value": "All", "value": a["total"]})
-            if a["has_f"]:
-                out_rows.append({**base, "disagg_type": "sex", "disagg_value": "Female", "value": a["f"]})
-            if a["has_m"]:
-                out_rows.append({**base, "disagg_type": "sex", "disagg_value": "Male", "value": a["m"]})
-            if a["has_y"]:
-                out_rows.append({**base, "disagg_type": "youth", "disagg_value": "Youth", "value": a["y"]})
+            out_rows.append(dict(period=per, indicator_code=code, partner=rule.get("partner", "WWF"), landscape=ls,
+                                 description=f"Kobo form {uid} ({len(recs)} submissions)", site="", start_date="",
+                                 end_date=latest[(per, ls)], value=a["total"], women=a["f"] if a["has_f"] else "",
+                                 men=a["m"] if a["has_m"] else "", youth=a["y"] if a["has_y"] else "", ip="",
+                                 status="Completed", mov_type="Kobo submissions", mov_link=f"{SERVER}/#/forms/{uid}/data/table",
+                                 remarks="", source="kobo", source_file="", is_demo="N"))
         print(f"{code} <- {uid}: {len(recs)} submissions")
-    path = os.path.join(ROOT, "data", "csv", "values_kobo.csv")
+    path = os.path.join(ROOT, "data", "source", "kobo_entries.csv")
     os.makedirs(os.path.dirname(path), exist_ok=True)
     with open(path, "w", newline="", encoding="utf-8") as f:
         w = csv.DictWriter(f, fieldnames=COLS)

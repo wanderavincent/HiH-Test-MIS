@@ -1,0 +1,164 @@
+period,indicator_code,partner,landscape,description,site,start_date,end_date,value,women,men,youth,ip,status,mov_type,mov_link,remarks,source,source_file,is_demo
+Y1-Q4,IMP-1,WWF,MAU,[DEMO] PA connectivity: % of ecosystem covered by connected protected areas,Kiptunga CFA,2026-03-01,2026-03-31,41.24,,,,,Completed,Activity report,MoVs/WWF/Y1-Q4/demo_1.pdf,,demo,,Y
+Y1-Q4,IMP-1,WWF,TSV,[DEMO] PA connectivity: % of ecosystem covered by connected protected areas,Mbale Conservancy,2026-03-01,2026-03-31,19.68,,,,,Completed,Activity report,MoVs/WWF/Y1-Q4/demo_2.pdf,,demo,,Y
+Y1-Q4,IMP-2,WWF,MAU,"[DEMO] Annual land cover change, natural to anthropic",Kiptunga CFA,2026-03-01,2026-03-31,14.28,,,,,Completed,Activity report,,,demo,,Y
+Y1-Q1,IMP-4,Rhino Ark,MAU,"[DEMO] Number of conflict events (natural resources / gender), per year",Nyangores CFA,2025-06-01,2025-06-30,1,,,,,Completed,Activity report,MoVs/Rhino Ark/Y1-Q1/demo_4.pdf,,demo,,Y
+Y1-Q2,IMP-4,Rhino Ark,MAU,"[DEMO] Number of conflict events (natural resources / gender), per year",Nyangores CFA,2025-09-01,2025-09-30,1,,,,,Completed,Activity report,MoVs/Rhino Ark/Y1-Q2/demo_5.pdf,,demo,,Y
+Y1-Q3,IMP-4,Rhino Ark,MAU,"[DEMO] Number of conflict events (natural resources / gender), per year",Kiptunga CFA,2025-12-01,2025-12-31,1,,,,,Completed,Activity report,MoVs/Rhino Ark/Y1-Q3/demo_6.pdf,,demo,,Y
+Y1-Q4,IMP-4,Rhino Ark,MAU,"[DEMO] Number of conflict events (natural resources / gender), per year",Nyangores CFA,2026-03-01,2026-03-31,1,,,,,Completed,Activity report,MoVs/Rhino Ark/Y1-Q4/demo_7.pdf,,demo,,Y
+Y2-Q1,IMP-4,Rhino Ark,MAU,"[DEMO] Number of conflict events (natural resources / gender), per year",Kiptunga CFA,2026-06-01,2026-06-30,1,,,,,Completed,Activity report,,,demo,,Y
+Y2-Q2,IMP-4,Rhino Ark,MAU,"[DEMO] Number of conflict events (natural resources / gender), per year",Olenguruone CFA,2026-09-01,2026-09-30,1,,,,,Completed,Activity report,MoVs/Rhino Ark/Y2-Q2/demo_9.pdf,,demo,,Y
+Y1-Q1,IMP-4,KWCA,TSV,"[DEMO] Number of conflict events (natural resources / gender), per year",Bura Conservancy,2025-06-01,2025-06-30,1,,,,,Completed,Activity report,MoVs/KWCA/Y1-Q1/demo_10.pdf,,demo,,Y
+Y1-Q2,IMP-4,KWCA,TSV,"[DEMO] Number of conflict events (natural resources / gender), per year",Mbale Conservancy,2025-09-01,2025-09-30,1,,,,,Completed,Activity report,MoVs/KWCA/Y1-Q2/demo_11.pdf,,demo,,Y
+Y1-Q3,IMP-4,KWCA,TSV,"[DEMO] Number of conflict events (natural resources / gender), per year",Bura Conservancy,2025-12-01,2025-12-31,1,,,,,Completed,Activity report,,,demo,,Y
+Y1-Q4,IMP-4,KWCA,TSV,"[DEMO] Number of conflict events (natural resources / gender), per year",Mbale Conservancy,2026-03-01,2026-03-31,1,,,,,Completed,Activity report,MoVs/KWCA/Y1-Q4/demo_13.pdf,,demo,,Y
+Y2-Q1,IMP-4,KWCA,TSV,"[DEMO] Number of conflict events (natural resources / gender), per year",Kasigau,2026-06-01,2026-06-30,1,,,,,Completed,Activity report,MoVs/KWCA/Y2-Q1/demo_14.pdf,,demo,,Y
+Y2-Q2,IMP-4,KWCA,TSV,"[DEMO] Number of conflict events (natural resources / gender), per year",Kasigau,2026-09-01,2026-09-30,1,,,,,Completed,Activity report,MoVs/KWCA/Y2-Q2/demo_15.pdf,,demo,,Y
+Y1-Q1,SO1-1.4,WWF,SOK,[DEMO] Grants leveraged for SOK,Nairobi,2025-06-01,2025-06-30,900000.0,,,,,Completed,Activity report,MoVs/WWF/Y1-Q1/demo_16.pdf,,demo,,Y
+Y1-Q2,SO1-1.4,WWF,SOK,[DEMO] Grants leveraged for SOK,Voi,2025-09-01,2025-09-30,920000.0,,,,,Completed,Activity report,MoVs/WWF/Y1-Q2/demo_17.pdf,,demo,,Y
+Y1-Q3,SO1-1.4,WWF,SOK,[DEMO] Grants leveraged for SOK,Voi,2025-12-01,2025-12-31,920000.0,,,,,Completed,Activity report,,,demo,,Y
+Y1-Q4,SO1-1.4,WWF,SOK,[DEMO] Grants leveraged for SOK,Voi,2026-03-01,2026-03-31,900000.0,,,,,Completed,Activity report,MoVs/WWF/Y1-Q4/demo_19.pdf,,demo,,Y
+Y2-Q1,SO1-1.4,WWF,SOK,[DEMO] Grants leveraged for SOK,Voi,2026-06-01,2026-06-30,910000.0,,,,,Completed,Activity report,MoVs/WWF/Y2-Q1/demo_20.pdf,,demo,,Y
+Y2-Q2,SO1-1.4,WWF,SOK,[DEMO] Grants leveraged for SOK,Nairobi,2026-09-01,2026-09-30,920000.0,,,,,Completed,Activity report,MoVs/WWF/Y2-Q2/demo_21.pdf,,demo,,Y
+Y1-Q4,SO2-1,WWF,MAU,[DEMO] Natural habitat degraded (% of ecosystem),Nairotia CFA,2026-03-01,2026-03-31,31.35,,,,,Completed,Activity report,MoVs/WWF/Y1-Q4/demo_22.pdf,,demo,,Y
+Y1-Q4,SO2-1,WWF,TSV,[DEMO] Natural habitat degraded (% of ecosystem),Bura Conservancy,2026-03-01,2026-03-31,24.53,,,,,Completed,Activity report,MoVs/WWF/Y1-Q4/demo_23.pdf,,demo,,Y
+Y1-Q1,SO2-2,Rhino Ark,MAU,[DEMO] Wildlife and forestry crime incidents per year (Mau: logged trees; Tsavo: incidents),Nairotia CFA,2025-06-01,2025-06-30,54,,,,,Completed,Activity report,MoVs/Rhino Ark/Y1-Q1/demo_24.pdf,,demo,,Y
+Y1-Q2,SO2-2,Rhino Ark,MAU,[DEMO] Wildlife and forestry crime incidents per year (Mau: logged trees; Tsavo: incidents),Olenguruone CFA,2025-09-01,2025-09-30,42,,,,,Completed,Activity report,,,demo,,Y
+Y1-Q3,SO2-2,Rhino Ark,MAU,[DEMO] Wildlife and forestry crime incidents per year (Mau: logged trees; Tsavo: incidents),Kiptunga CFA,2025-12-01,2025-12-31,42,,,,,Completed,Activity report,MoVs/Rhino Ark/Y1-Q3/demo_26.pdf,,demo,,Y
+Y1-Q4,SO2-2,Rhino Ark,MAU,[DEMO] Wildlife and forestry crime incidents per year (Mau: logged trees; Tsavo: incidents),Kiptunga CFA,2026-03-01,2026-03-31,41,,,,,Completed,Activity report,MoVs/Rhino Ark/Y1-Q4/demo_27.pdf,,demo,,Y
+Y2-Q1,SO2-2,Rhino Ark,MAU,[DEMO] Wildlife and forestry crime incidents per year (Mau: logged trees; Tsavo: incidents),Kiptunga CFA,2026-06-01,2026-06-30,34,,,,,Completed,Activity report,MoVs/Rhino Ark/Y2-Q1/demo_28.pdf,,demo,,Y
+Y2-Q2,SO2-2,Rhino Ark,MAU,[DEMO] Wildlife and forestry crime incidents per year (Mau: logged trees; Tsavo: incidents),Nairotia CFA,2026-09-01,2026-09-30,45,,,,,Completed,Activity report,,,demo,,Y
+Y1-Q1,SO2-2,KWCA,TSV,[DEMO] Wildlife and forestry crime incidents per year (Mau: logged trees; Tsavo: incidents),Bura Conservancy,2025-06-01,2025-06-30,1,,,,,Completed,Activity report,MoVs/KWCA/Y1-Q1/demo_30.pdf,,demo,,Y
+Y1-Q2,SO2-2,KWCA,TSV,[DEMO] Wildlife and forestry crime incidents per year (Mau: logged trees; Tsavo: incidents),Bura Conservancy,2025-09-01,2025-09-30,1,,,,,Completed,Activity report,MoVs/KWCA/Y1-Q2/demo_31.pdf,,demo,,Y
+Y1-Q3,SO2-2,KWCA,TSV,[DEMO] Wildlife and forestry crime incidents per year (Mau: logged trees; Tsavo: incidents),Kasigau,2025-12-01,2025-12-31,1,,,,,Completed,Activity report,MoVs/KWCA/Y1-Q3/demo_32.pdf,,demo,,Y
+Y1-Q4,SO2-2,KWCA,TSV,[DEMO] Wildlife and forestry crime incidents per year (Mau: logged trees; Tsavo: incidents),Amaka Conservancy,2026-03-01,2026-03-31,1,,,,,Completed,Activity report,,,demo,,Y
+Y2-Q1,SO2-2,KWCA,TSV,[DEMO] Wildlife and forestry crime incidents per year (Mau: logged trees; Tsavo: incidents),Mbale Conservancy,2026-06-01,2026-06-30,1,,,,,Completed,Activity report,MoVs/KWCA/Y2-Q1/demo_34.pdf,,demo,,Y
+Y2-Q2,SO2-2,KWCA,TSV,[DEMO] Wildlife and forestry crime incidents per year (Mau: logged trees; Tsavo: incidents),Bura Conservancy,2026-09-01,2026-09-30,1,,,,,Completed,Activity report,MoVs/KWCA/Y2-Q2/demo_35.pdf,,demo,,Y
+Y1-Q4,SO2-4,CIFOR-ICRAF,MAU,[DEMO] Land degradation trend (change in erosion in Tsavo / deforestation in Mau),Olenguruone CFA,2026-03-01,2026-03-31,0.0,,,,,Completed,Activity report,MoVs/CIFOR-ICRAF/Y1-Q4/demo_36.pdf,,demo,,Y
+Y1-Q4,SO2-4,CIFOR-ICRAF,TSV,[DEMO] Land degradation trend (change in erosion in Tsavo / deforestation in Mau),Amaka Conservancy,2026-03-01,2026-03-31,0.0,,,,,Completed,Activity report,MoVs/CIFOR-ICRAF/Y1-Q4/demo_37.pdf,,demo,,Y
+Y1-Q1,SO3-2,KWCA,MAU,[DEMO] Green jobs created (50% women/youth),Nairotia CFA,2025-06-01,2025-06-30,9,5,4,4,1,Completed,Attendance list,MoVs/KWCA/Y1-Q1/demo_38.pdf,,demo,,Y
+Y1-Q2,SO3-2,CIFOR-ICRAF,TSV,[DEMO] Green jobs created (50% women/youth),Kasigau,2025-09-01,2025-09-30,10,5,5,3,1,Completed,Attendance list,,,demo,,Y
+Y1-Q3,SO3-2,CIFOR-ICRAF,TSV,[DEMO] Green jobs created (50% women/youth),Bura Conservancy,2025-12-01,2025-12-31,10,,,2,0,Completed,Activity report,MoVs/CIFOR-ICRAF/Y1-Q3/demo_40.pdf,,demo,,Y
+Y1-Q4,SO3-2,CIFOR-ICRAF,MAU,[DEMO] Green jobs created (50% women/youth),Olenguruone CFA,2026-03-01,2026-03-31,9,,,2,0,Completed,Activity report,MoVs/CIFOR-ICRAF/Y1-Q4/demo_41.pdf,,demo,,Y
+Y2-Q1,SO3-2,CIFOR-ICRAF,MAU,[DEMO] Green jobs created (50% women/youth),Nyangores CFA,2026-06-01,2026-06-30,10,6,4,3,0,Completed,Attendance list,MoVs/CIFOR-ICRAF/Y2-Q1/demo_42.pdf,,demo,,Y
+Y2-Q2,SO3-2,KWCA,TSV,[DEMO] Green jobs created (50% women/youth),Bura Conservancy,2026-09-01,2026-09-30,9,5,4,2,1,Completed,Attendance list,,,demo,,Y
+Y1-Q1,SO3-3,WWF,MAU,[DEMO] Investment in green projects (MSMEs / investors),Nyangores CFA,2025-06-01,2025-06-30,450000.0,,,,,Completed,Activity report,MoVs/WWF/Y1-Q1/demo_44.pdf,,demo,,Y
+Y1-Q2,SO3-3,WWF,TSV,[DEMO] Investment in green projects (MSMEs / investors),Amaka Conservancy,2025-09-01,2025-09-30,460000.0,,,,,Completed,Activity report,MoVs/WWF/Y1-Q2/demo_45.pdf,,demo,,Y
+Y1-Q3,SO3-3,WWF,MAU,[DEMO] Investment in green projects (MSMEs / investors),Kiptunga CFA,2025-12-01,2025-12-31,460000.0,,,,,Completed,Activity report,MoVs/WWF/Y1-Q3/demo_46.pdf,,demo,,Y
+Y1-Q4,SO3-3,CIFOR-ICRAF,MAU,[DEMO] Investment in green projects (MSMEs / investors),Nairotia CFA,2026-03-01,2026-03-31,450000.0,,,,,Completed,Activity report,MoVs/CIFOR-ICRAF/Y1-Q4/demo_47.pdf,,demo,,Y
+Y2-Q1,SO3-3,CIFOR-ICRAF,MAU,[DEMO] Investment in green projects (MSMEs / investors),Nairotia CFA,2026-06-01,2026-06-30,455000.0,,,,,Completed,Activity report,MoVs/CIFOR-ICRAF/Y2-Q1/demo_48.pdf,,demo,,Y
+Y2-Q2,SO3-3,CIFOR-ICRAF,MAU,[DEMO] Investment in green projects (MSMEs / investors),Olenguruone CFA,2026-09-01,2026-09-30,460000.0,,,,,Completed,Activity report,MoVs/CIFOR-ICRAF/Y2-Q2/demo_49.pdf,,demo,,Y
+Y1-Q1,O1.1-1,TTWCA,TSV,[DEMO] CBOs with increased capacity (inclusive governance),Bura Conservancy,2025-06-01,2025-06-30,1.0,,,,,Completed,Activity report,MoVs/TTWCA/Y1-Q1/demo_50.pdf,,demo,,Y
+Y1-Q2,O1.1-1,KWCA,TSV,[DEMO] CBOs with increased capacity (inclusive governance),Amaka Conservancy,2025-09-01,2025-09-30,1.0,,,,,Completed,Activity report,,,demo,,Y
+Y1-Q4,O1.1-1,KWCA,TSV,[DEMO] CBOs with increased capacity (inclusive governance),Bura Conservancy,2026-03-01,2026-03-31,1.0,,,,,Completed,Activity report,MoVs/KWCA/Y1-Q4/demo_52.pdf,,demo,,Y
+Y2-Q1,O1.1-1,TTWCA,MAU,[DEMO] CBOs with increased capacity (inclusive governance),Olenguruone CFA,2026-06-01,2026-06-30,1.0,,,,,Completed,Activity report,MoVs/TTWCA/Y2-Q1/demo_53.pdf,,demo,,Y
+Y2-Q2,O1.1-1,KWCA,MAU,[DEMO] CBOs with increased capacity (inclusive governance),Nairotia CFA,2026-09-01,2026-09-30,1.0,,,,,Completed,Activity report,MoVs/KWCA/Y2-Q2/demo_54.pdf,,demo,,Y
+Y1-Q1,O1.1-2,KWCA,TSV,[DEMO] CBO members trained (incl. governance),Kasigau,2025-06-01,2025-06-30,9,4,5,2,1,Completed,Attendance list,MoVs/KWCA/Y1-Q1/demo_55.pdf,,demo,,Y
+Y1-Q2,O1.1-2,KWCA,MAU,[DEMO] CBO members trained (incl. governance),Kiptunga CFA,2025-09-01,2025-09-30,10,,,2,1,Completed,Activity report,MoVs/KWCA/Y1-Q2/demo_56.pdf,,demo,,Y
+Y1-Q3,O1.1-2,KWCA,TSV,[DEMO] CBO members trained (incl. governance),Mbale Conservancy,2025-12-01,2025-12-31,10,4,6,2,1,Completed,Attendance list,MoVs/KWCA/Y1-Q3/demo_57.pdf,,demo,,Y
+Y1-Q4,O1.1-2,TTWCA,MAU,[DEMO] CBO members trained (incl. governance),Kiptunga CFA,2026-03-01,2026-03-31,9,5,4,4,0,Completed,Attendance list,MoVs/TTWCA/Y1-Q4/demo_58.pdf,,demo,,Y
+Y2-Q1,O1.1-2,TTWCA,MAU,[DEMO] CBO members trained (incl. governance),Olenguruone CFA,2026-06-01,2026-06-30,10,4,6,2,1,Completed,Attendance list,MoVs/TTWCA/Y2-Q1/demo_59.pdf,,demo,,Y
+Y2-Q2,O1.1-2,KWCA,TSV,[DEMO] CBO members trained (incl. governance),Amaka Conservancy,2026-09-01,2026-09-30,9,4,5,2,0,Completed,Attendance list,MoVs/KWCA/Y2-Q2/demo_60.pdf,,demo,,Y
+Y1-Q1,O1.1-3,KWCA,MAU,[DEMO] New CBO members registered,Nairotia CFA,2025-06-01,2025-06-30,150,70,80,55,5,Completed,Attendance list,MoVs/KWCA/Y1-Q1/demo_61.pdf,,demo,,Y
+Y1-Q2,O1.1-3,KWCA,MAU,[DEMO] New CBO members registered,Nyangores CFA,2025-09-01,2025-09-30,153,63,90,66,8,Completed,Attendance list,MoVs/KWCA/Y1-Q2/demo_62.pdf,,demo,,Y
+Y1-Q3,O1.1-3,KWCA,MAU,[DEMO] New CBO members registered,Olenguruone CFA,2025-12-01,2025-12-31,154,66,88,59,3,Completed,Attendance list,MoVs/KWCA/Y1-Q3/demo_63.pdf,,demo,,Y
+Y1-Q4,O1.1-3,KWCA,TSV,[DEMO] New CBO members registered,Amaka Conservancy,2026-03-01,2026-03-31,150,79,71,72,4,Completed,Attendance list,MoVs/KWCA/Y1-Q4/demo_64.pdf,,demo,,Y
+Y2-Q1,O1.1-3,TTWCA,MAU,[DEMO] New CBO members registered,Nyangores CFA,2026-06-01,2026-06-30,151,57,94,33,4,Completed,Attendance list,MoVs/TTWCA/Y2-Q1/demo_65.pdf,,demo,,Y
+Y2-Q2,O1.1-3,KWCA,TSV,[DEMO] New CBO members registered,Amaka Conservancy,2026-09-01,2026-09-30,154,88,66,64,10,Completed,Attendance list,MoVs/KWCA/Y2-Q2/demo_66.pdf,,demo,,Y
+Y1-Q1,O1.2-1,WWF,SOK,[DEMO] Existing at baseline,Voi,2025-06-01,2025-06-30,1,,,,,Completed,Activity report,MoVs/WWF/Y1-Q1/demo_67.pdf,,demo,,Y
+Y1-Q4,O1.2-1,KWCA,SOK,[DEMO] Platforms established or formalised,Voi,2026-03-01,2026-03-31,1.0,,,,,Completed,Activity report,,,demo,,Y
+Y1-Q1,O1.2-2,WWF,SOK,[DEMO] Coordinated actions undertaken by platforms,Voi,2025-06-01,2025-06-30,2.0,,,,,Completed,Activity report,MoVs/WWF/Y1-Q1/demo_69.pdf,,demo,,Y
+Y1-Q2,O1.2-2,KWCA,SOK,[DEMO] Coordinated actions undertaken by platforms,Voi,2025-09-01,2025-09-30,2.0,,,,,Completed,Activity report,MoVs/KWCA/Y1-Q2/demo_70.pdf,,demo,,Y
+Y1-Q3,O1.2-2,WWF,SOK,[DEMO] Coordinated actions undertaken by platforms,Voi,2025-12-01,2025-12-31,2.0,,,,,Completed,Activity report,,,demo,,Y
+Y1-Q4,O1.2-2,KWCA,SOK,[DEMO] Coordinated actions undertaken by platforms,Nairobi,2026-03-01,2026-03-31,2.0,,,,,Completed,Activity report,MoVs/KWCA/Y1-Q4/demo_72.pdf,,demo,,Y
+Y2-Q1,O1.2-2,TTWCA,SOK,[DEMO] Coordinated actions undertaken by platforms,Nairobi,2026-06-01,2026-06-30,2.0,,,,,Completed,Activity report,,,demo,,Y
+Y2-Q2,O1.2-2,WWF,SOK,[DEMO] Coordinated actions undertaken by platforms,Nairobi,2026-09-01,2026-09-30,2.0,,,,,Completed,Activity report,MoVs/WWF/Y2-Q2/demo_74.pdf,,demo,,Y
+Y1-Q4,O1.2-3,WWF,SOK,[DEMO] % women in platform meetings (youth and IP shares tracked alongside),Nairobi,2026-03-01,2026-03-31,32.3,32.3,,12.0,,Completed,Attendance list,MoVs/WWF/Y1-Q4/demo_75.pdf,,demo,,Y
+Y2-Q1,O1.2-3,WWF,SOK,[DEMO] % women in platform meetings (youth and IP shares tracked alongside),Voi,2026-06-01,2026-06-30,33.7,33.7,,13.5,,Completed,Attendance list,MoVs/WWF/Y2-Q1/demo_76.pdf,,demo,,Y
+Y2-Q2,O1.2-3,WWF,SOK,[DEMO] % women in platform meetings (youth and IP shares tracked alongside),Voi,2026-09-01,2026-09-30,36.0,36.0,,15.0,,Completed,Attendance list,MoVs/WWF/Y2-Q2/demo_77.pdf,,demo,,Y
+Y1-Q1,O1.3-1,WWF,TSV,[DEMO] People trained on human rights principles,Mbale Conservancy,2025-06-01,2025-06-30,94,41,53,41,2,Completed,Attendance list,MoVs/WWF/Y1-Q1/demo_78.pdf,,demo,,Y
+Y1-Q2,O1.3-1,WWF,MAU,[DEMO] People trained on human rights principles,Olenguruone CFA,2025-09-01,2025-09-30,96,36,60,37,2,Completed,Attendance list,MoVs/WWF/Y1-Q2/demo_79.pdf,,demo,,Y
+Y1-Q3,O1.3-1,KWCA,TSV,[DEMO] People trained on human rights principles,Amaka Conservancy,2025-12-01,2025-12-31,97,42,55,46,3,Completed,Attendance list,,,demo,,Y
+Y1-Q4,O1.3-1,KWCA,MAU,[DEMO] People trained on human rights principles,Olenguruone CFA,2026-03-01,2026-03-31,94,56,38,24,9,Completed,Attendance list,MoVs/KWCA/Y1-Q4/demo_81.pdf,,demo,,Y
+Y2-Q1,O1.3-1,TTWCA,MAU,[DEMO] People trained on human rights principles,Olenguruone CFA,2026-06-01,2026-06-30,95,44,51,27,8,Completed,Attendance list,,,demo,,Y
+Y2-Q2,O1.3-1,WWF,MAU,[DEMO] People trained on human rights principles,Nairotia CFA,2026-09-01,2026-09-30,96,46,50,34,2,Completed,Attendance list,,,demo,,Y
+Y1-Q3,O1.3-2,WWF,TSV,"[DEMO] HR policies, guidelines and tools developed",Kasigau,2025-12-01,2025-12-31,1.0,,,,,Completed,Activity report,MoVs/WWF/Y1-Q3/demo_84.pdf,,demo,,Y
+Y1-Q1,O1.3-3,KWCA,MAU,[DEMO] CBOs and associations adopting the ranger code of conduct,Olenguruone CFA,2025-06-01,2025-06-30,1.0,,,,,Completed,Activity report,MoVs/KWCA/Y1-Q1/demo_85.pdf,,demo,,Y
+Y1-Q2,O1.3-3,TTWCA,MAU,[DEMO] CBOs and associations adopting the ranger code of conduct,Olenguruone CFA,2025-09-01,2025-09-30,1.0,,,,,Completed,Activity report,MoVs/TTWCA/Y1-Q2/demo_86.pdf,,demo,,Y
+Y1-Q3,O1.3-3,KWCA,MAU,[DEMO] CBOs and associations adopting the ranger code of conduct,Nyangores CFA,2025-12-01,2025-12-31,2.0,,,,,Completed,Activity report,MoVs/KWCA/Y1-Q3/demo_87.pdf,,demo,,Y
+Y1-Q4,O1.3-3,TTWCA,TSV,[DEMO] CBOs and associations adopting the ranger code of conduct,Amaka Conservancy,2026-03-01,2026-03-31,1.0,,,,,Completed,Activity report,,,demo,,Y
+Y2-Q1,O1.3-3,Rhino Ark,TSV,[DEMO] CBOs and associations adopting the ranger code of conduct,Bura Conservancy,2026-06-01,2026-06-30,1.0,,,,,Completed,Activity report,MoVs/Rhino Ark/Y2-Q1/demo_89.pdf,,demo,,Y
+Y2-Q2,O1.3-3,KWCA,TSV,[DEMO] CBOs and associations adopting the ranger code of conduct,Kasigau,2026-09-01,2026-09-30,1.0,,,,,Completed,Activity report,MoVs/KWCA/Y2-Q2/demo_90.pdf,,demo,,Y
+Y1-Q4,O2.1-1,WWF,TSV,[DEMO] Ecosystem management plans adopted,Bura Conservancy,2026-03-01,2026-03-31,1.0,,,,,Completed,Activity report,MoVs/WWF/Y1-Q4/demo_91.pdf,,demo,,Y
+Y1-Q1,O2.1-2,KWCA,TSV,[DEMO] CBO management plans implemented,Mbale Conservancy,2025-06-01,2025-06-30,1.0,,,,,Completed,Activity report,MoVs/KWCA/Y1-Q1/demo_92.pdf,,demo,,Y
+Y1-Q3,O2.1-2,KWCA,TSV,[DEMO] CBO management plans implemented,Bura Conservancy,2025-12-01,2025-12-31,1.0,,,,,Completed,Activity report,MoVs/KWCA/Y1-Q3/demo_93.pdf,,demo,,Y
+Y2-Q1,O2.1-2,TTWCA,TSV,[DEMO] CBO management plans implemented,Mbale Conservancy,2026-06-01,2026-06-30,1.0,,,,,Completed,Activity report,MoVs/TTWCA/Y2-Q1/demo_94.pdf,,demo,,Y
+Y1-Q1,O1.1-4,TTWCA,MAU,[DEMO] FSTP sub-grant projects developed and implemented,Nyangores CFA,2025-06-01,2025-06-30,1.0,,,,,Completed,Activity report,,,demo,,Y
+Y1-Q3,O1.1-4,KWCA,MAU,[DEMO] FSTP sub-grant projects developed and implemented,Nairotia CFA,2025-12-01,2025-12-31,1.0,,,,,Completed,Activity report,MoVs/KWCA/Y1-Q3/demo_96.pdf,,demo,,Y
+Y1-Q4,O1.1-4,KWCA,TSV,[DEMO] FSTP sub-grant projects developed and implemented,Bura Conservancy,2026-03-01,2026-03-31,1.0,,,,,Completed,Activity report,MoVs/KWCA/Y1-Q4/demo_97.pdf,,demo,,Y
+Y2-Q2,O1.1-4,KWCA,MAU,[DEMO] FSTP sub-grant projects developed and implemented,Kiptunga CFA,2026-09-01,2026-09-30,1.0,,,,,Completed,Activity report,MoVs/KWCA/Y2-Q2/demo_98.pdf,,demo,,Y
+Y1-Q1,O2.2-1,KWCA,MAU,[DEMO] Existing at baseline,Nairotia CFA,2025-06-01,2025-06-30,1,,,,,Completed,Activity report,MoVs/KWCA/Y1-Q1/demo_99.pdf,,demo,,Y
+Y2-Q1,O2.2-1,WWF,TSV,[DEMO] Joint community/government patrol teams (min 15% female),Bura Conservancy,2026-06-01,2026-06-30,1.0,,,,,Completed,Activity report,MoVs/WWF/Y2-Q1/demo_100.pdf,,demo,,Y
+Y1-Q1,O2.2-2,KWCA,MAU,[DEMO] Rangers/scouts with improved HWC and crime-response capacity,Kiptunga CFA,2025-06-01,2025-06-30,10,6,4,4,0,Completed,Attendance list,MoVs/KWCA/Y1-Q1/demo_101.pdf,,demo,,Y
+Y1-Q2,O2.2-2,Rhino Ark,MAU,[DEMO] Rangers/scouts with improved HWC and crime-response capacity,Kiptunga CFA,2025-09-01,2025-09-30,10,5,5,4,1,Completed,Attendance list,,,demo,,Y
+Y1-Q3,O2.2-2,KWCA,MAU,[DEMO] Rangers/scouts with improved HWC and crime-response capacity,Nyangores CFA,2025-12-01,2025-12-31,9,5,4,3,0,Completed,Attendance list,MoVs/KWCA/Y1-Q3/demo_103.pdf,,demo,,Y
+Y1-Q4,O2.2-2,TTWCA,MAU,[DEMO] Rangers/scouts with improved HWC and crime-response capacity,Nyangores CFA,2026-03-01,2026-03-31,10,4,6,2,1,Completed,Attendance list,MoVs/TTWCA/Y1-Q4/demo_104.pdf,,demo,,Y
+Y2-Q1,O2.2-2,Rhino Ark,MAU,[DEMO] Rangers/scouts with improved HWC and crime-response capacity,Kiptunga CFA,2026-06-01,2026-06-30,10,5,5,2,0,Completed,Attendance list,MoVs/Rhino Ark/Y2-Q1/demo_105.pdf,,demo,,Y
+Y2-Q2,O2.2-2,TTWCA,TSV,[DEMO] Rangers/scouts with improved HWC and crime-response capacity,Mbale Conservancy,2026-09-01,2026-09-30,10,,,5,0,Completed,Activity report,MoVs/TTWCA/Y2-Q2/demo_106.pdf,,demo,,Y
+Y1-Q3,O2.2-3,Rhino Ark,MAU,[DEMO] Outposts established or improved,Kiptunga CFA,2025-12-01,2025-12-31,1.0,,,,,Completed,Activity report,MoVs/Rhino Ark/Y1-Q3/demo_107.pdf,,demo,,Y
+Y1-Q4,O2.2-4,WWF,MAU,[DEMO] Ranger welfare satisfaction score,Olenguruone CFA,2026-03-01,2026-03-31,54.7,,,,,Completed,Activity report,MoVs/WWF/Y1-Q4/demo_108.pdf,,demo,,Y
+Y1-Q4,O2.2-4,WWF,TSV,[DEMO] Ranger welfare satisfaction score,Kasigau,2026-03-01,2026-03-31,52.51,,,,,Completed,Activity report,,,demo,,Y
+Y1-Q1,O2.3-1,Rhino Ark,MAU,[DEMO] Length of riparian zone restored,Nairotia CFA,2025-06-01,2025-06-30,0.8,,,,,Completed,Activity report,MoVs/Rhino Ark/Y1-Q1/demo_110.pdf,,demo,,Y
+Y1-Q2,O2.3-1,Rhino Ark,MAU,[DEMO] Length of riparian zone restored,Nairotia CFA,2025-09-01,2025-09-30,0.8,,,,,Completed,Activity report,MoVs/Rhino Ark/Y1-Q2/demo_111.pdf,,demo,,Y
+Y1-Q3,O2.3-1,Rhino Ark,MAU,[DEMO] Length of riparian zone restored,Olenguruone CFA,2025-12-01,2025-12-31,0.9,,,,,Completed,Activity report,MoVs/Rhino Ark/Y1-Q3/demo_112.pdf,,demo,,Y
+Y1-Q4,O2.3-1,WWF,MAU,[DEMO] Length of riparian zone restored,Olenguruone CFA,2026-03-01,2026-03-31,0.8,,,,,Completed,Activity report,MoVs/WWF/Y1-Q4/demo_113.pdf,,demo,,Y
+Y2-Q1,O2.3-1,Rhino Ark,MAU,[DEMO] Length of riparian zone restored,Nairotia CFA,2026-06-01,2026-06-30,0.8,,,,,Completed,Activity report,MoVs/Rhino Ark/Y2-Q1/demo_114.pdf,,demo,,Y
+Y2-Q2,O2.3-1,Rhino Ark,MAU,[DEMO] Length of riparian zone restored,Nyangores CFA,2026-09-01,2026-09-30,0.8,,,,,Completed,Activity report,,,demo,,Y
+Y1-Q1,O2.3-2,KWCA,TSV,[DEMO] Area of rangeland under restoration,Amaka Conservancy,2025-06-01,2025-06-30,329.4,,,,,Completed,Activity report,MoVs/KWCA/Y1-Q1/demo_116.pdf,,demo,,Y
+Y1-Q2,O2.3-2,CIFOR-ICRAF,TSV,[DEMO] Area of rangeland under restoration,Bura Conservancy,2025-09-01,2025-09-30,336.8,,,,,Completed,Activity report,MoVs/CIFOR-ICRAF/Y1-Q2/demo_117.pdf,,demo,,Y
+Y1-Q3,O2.3-2,KWCA,TSV,[DEMO] Area of rangeland under restoration,Mbale Conservancy,2025-12-01,2025-12-31,336.7,,,,,Completed,Activity report,,,demo,,Y
+Y1-Q4,O2.3-2,TTWCA,TSV,[DEMO] Area of rangeland under restoration,Kasigau,2026-03-01,2026-03-31,329.5,,,,,Completed,Activity report,MoVs/TTWCA/Y1-Q4/demo_119.pdf,,demo,,Y
+Y2-Q1,O2.3-2,CIFOR-ICRAF,TSV,[DEMO] Area of rangeland under restoration,Bura Conservancy,2026-06-01,2026-06-30,333.1,,,,,Completed,Activity report,MoVs/CIFOR-ICRAF/Y2-Q1/demo_120.pdf,,demo,,Y
+Y2-Q2,O2.3-2,KWCA,TSV,[DEMO] Area of rangeland under restoration,Mbale Conservancy,2026-09-01,2026-09-30,336.7,,,,,Completed,Activity report,MoVs/KWCA/Y2-Q2/demo_121.pdf,,demo,,Y
+Y1-Q1,O2.3-3,Rhino Ark,MAU,[DEMO] Area of degraded forest under restoration,Kiptunga CFA,2025-06-01,2025-06-30,28.2,,,,,Completed,Activity report,MoVs/Rhino Ark/Y1-Q1/demo_122.pdf,,demo,,Y
+Y1-Q2,O2.3-3,Rhino Ark,MAU,[DEMO] Area of degraded forest under restoration,Olenguruone CFA,2025-09-01,2025-09-30,28.9,,,,,Completed,Activity report,,,demo,,Y
+Y1-Q3,O2.3-3,Rhino Ark,MAU,[DEMO] Area of degraded forest under restoration,Olenguruone CFA,2025-12-01,2025-12-31,28.9,,,,,Completed,Activity report,MoVs/Rhino Ark/Y1-Q3/demo_124.pdf,,demo,,Y
+Y1-Q4,O2.3-3,WWF,MAU,[DEMO] Area of degraded forest under restoration,Olenguruone CFA,2026-03-01,2026-03-31,28.2,,,,,Completed,Activity report,,,demo,,Y
+Y2-Q1,O2.3-3,Rhino Ark,MAU,[DEMO] Area of degraded forest under restoration,Kiptunga CFA,2026-06-01,2026-06-30,28.6,,,,,Completed,Activity report,MoVs/Rhino Ark/Y2-Q1/demo_126.pdf,,demo,,Y
+Y2-Q2,O2.3-3,Rhino Ark,MAU,[DEMO] Area of degraded forest under restoration,Kiptunga CFA,2026-09-01,2026-09-30,28.8,,,,,Completed,Activity report,MoVs/Rhino Ark/Y2-Q2/demo_127.pdf,,demo,,Y
+Y1-Q2,O3.1-1,CIFOR-ICRAF,MAU,[DEMO] Agricultural and food value chains strengthened or created,Kiptunga CFA,2025-09-01,2025-09-30,1.0,,,,,Completed,Activity report,MoVs/CIFOR-ICRAF/Y1-Q2/demo_128.pdf,,demo,,Y
+Y2-Q1,O3.1-1,CIFOR-ICRAF,MAU,[DEMO] Agricultural and food value chains strengthened or created,Nairotia CFA,2026-06-01,2026-06-30,1.0,,,,,Completed,Activity report,MoVs/CIFOR-ICRAF/Y2-Q1/demo_129.pdf,,demo,,Y
+Y1-Q1,O3.1-2,WWF,TSV,[DEMO] People engaged in nature-positive production (50% women/youth),Bura Conservancy,2025-06-01,2025-06-30,753,273,480,179,36,Completed,Attendance list,MoVs/WWF/Y1-Q1/demo_130.pdf,,demo,,Y
+Y1-Q2,O3.1-2,CIFOR-ICRAF,TSV,[DEMO] People engaged in nature-positive production (50% women/youth),Mbale Conservancy,2025-09-01,2025-09-30,770,348,422,266,52,Completed,Attendance list,,,demo,,Y
+Y1-Q3,O3.1-2,CIFOR-ICRAF,MAU,[DEMO] People engaged in nature-positive production (50% women/youth),Olenguruone CFA,2025-12-01,2025-12-31,769,309,460,268,17,Completed,Attendance list,MoVs/CIFOR-ICRAF/Y1-Q3/demo_132.pdf,,demo,,Y
+Y1-Q4,O3.1-2,CIFOR-ICRAF,TSV,[DEMO] People engaged in nature-positive production (50% women/youth),Mbale Conservancy,2026-03-01,2026-03-31,753,290,463,171,26,Completed,Attendance list,MoVs/CIFOR-ICRAF/Y1-Q4/demo_133.pdf,,demo,,Y
+Y2-Q1,O3.1-2,CIFOR-ICRAF,TSV,[DEMO] People engaged in nature-positive production (50% women/youth),Kasigau,2026-06-01,2026-06-30,762,421,341,157,66,Completed,Attendance list,MoVs/CIFOR-ICRAF/Y2-Q1/demo_134.pdf,,demo,,Y
+Y2-Q2,O3.1-2,CIFOR-ICRAF,MAU,[DEMO] People engaged in nature-positive production (50% women/youth),Olenguruone CFA,2026-09-01,2026-09-30,769,321,448,269,44,Completed,Attendance list,,,demo,,Y
+Y1-Q1,O3.1-3,WWF,MAU,[DEMO] Lead farmers implementing sustainable agriculture/livestock practices,Olenguruone CFA,2025-06-01,2025-06-30,28,12,16,9,1,Completed,Attendance list,MoVs/WWF/Y1-Q1/demo_136.pdf,,demo,,Y
+Y1-Q2,O3.1-3,CIFOR-ICRAF,MAU,[DEMO] Lead farmers implementing sustainable agriculture/livestock practices,Nairotia CFA,2025-09-01,2025-09-30,29,10,19,14,1,Completed,Attendance list,,,demo,,Y
+Y1-Q3,O3.1-3,CIFOR-ICRAF,TSV,[DEMO] Lead farmers implementing sustainable agriculture/livestock practices,Mbale Conservancy,2025-12-01,2025-12-31,29,17,12,7,0,Completed,Attendance list,MoVs/CIFOR-ICRAF/Y1-Q3/demo_138.pdf,,demo,,Y
+Y1-Q4,O3.1-3,CIFOR-ICRAF,TSV,[DEMO] Lead farmers implementing sustainable agriculture/livestock practices,Mbale Conservancy,2026-03-01,2026-03-31,28,,,12,1,Completed,Activity report,MoVs/CIFOR-ICRAF/Y1-Q4/demo_139.pdf,,demo,,Y
+Y2-Q1,O3.1-3,CIFOR-ICRAF,TSV,[DEMO] Lead farmers implementing sustainable agriculture/livestock practices,Mbale Conservancy,2026-06-01,2026-06-30,29,15,14,10,2,Completed,Attendance list,,,demo,,Y
+Y2-Q2,O3.1-3,CIFOR-ICRAF,MAU,[DEMO] Lead farmers implementing sustainable agriculture/livestock practices,Nairotia CFA,2026-09-01,2026-09-30,29,12,17,6,2,Completed,Attendance list,MoVs/CIFOR-ICRAF/Y2-Q2/demo_141.pdf,,demo,,Y
+Y1-Q1,O3.1-4,WWF,MAU,[DEMO] Value chain actors supporting farmers,Kiptunga CFA,2025-06-01,2025-06-30,1.0,,,,,Completed,Activity report,MoVs/WWF/Y1-Q1/demo_142.pdf,,demo,,Y
+Y1-Q2,O3.1-4,CIFOR-ICRAF,MAU,[DEMO] Value chain actors supporting farmers,Olenguruone CFA,2025-09-01,2025-09-30,1.0,,,,,Completed,Activity report,,,demo,,Y
+Y1-Q3,O3.1-4,CIFOR-ICRAF,MAU,[DEMO] Value chain actors supporting farmers,Nairotia CFA,2025-12-01,2025-12-31,2.0,,,,,Completed,Activity report,,,demo,,Y
+Y1-Q4,O3.1-4,CIFOR-ICRAF,MAU,[DEMO] Value chain actors supporting farmers,Olenguruone CFA,2026-03-01,2026-03-31,1.0,,,,,Completed,Activity report,MoVs/CIFOR-ICRAF/Y1-Q4/demo_145.pdf,,demo,,Y
+Y2-Q1,O3.1-4,CIFOR-ICRAF,MAU,[DEMO] Value chain actors supporting farmers,Nairotia CFA,2026-06-01,2026-06-30,1.0,,,,,Completed,Activity report,MoVs/CIFOR-ICRAF/Y2-Q1/demo_146.pdf,,demo,,Y
+Y2-Q2,O3.1-4,CIFOR-ICRAF,TSV,[DEMO] Value chain actors supporting farmers,Mbale Conservancy,2026-09-01,2026-09-30,1.0,,,,,Completed,Activity report,MoVs/CIFOR-ICRAF/Y2-Q2/demo_147.pdf,,demo,,Y
+Y1-Q1,O3.2-1,WWF,MAU,[DEMO] People with diversified nature-positive livelihoods (75% women/youth),Nairotia CFA,2025-06-01,2025-06-30,27,13,14,12,1,Completed,Attendance list,MoVs/WWF/Y1-Q1/demo_148.pdf,,demo,,Y
+Y1-Q2,O3.2-1,CIFOR-ICRAF,TSV,[DEMO] People with diversified nature-positive livelihoods (75% women/youth),Kasigau,2025-09-01,2025-09-30,27,16,11,7,1,Completed,Attendance list,MoVs/CIFOR-ICRAF/Y1-Q2/demo_149.pdf,,demo,,Y
+Y1-Q3,O3.2-1,CIFOR-ICRAF,MAU,[DEMO] People with diversified nature-positive livelihoods (75% women/youth),Kiptunga CFA,2025-12-01,2025-12-31,28,11,17,7,3,Completed,Attendance list,MoVs/CIFOR-ICRAF/Y1-Q3/demo_150.pdf,,demo,,Y
+Y1-Q4,O3.2-1,CIFOR-ICRAF,MAU,[DEMO] People with diversified nature-positive livelihoods (75% women/youth),Nyangores CFA,2026-03-01,2026-03-31,27,12,15,13,2,Completed,Attendance list,MoVs/CIFOR-ICRAF/Y1-Q4/demo_151.pdf,,demo,,Y
+Y2-Q1,O3.2-1,CIFOR-ICRAF,TSV,[DEMO] People with diversified nature-positive livelihoods (75% women/youth),Kasigau,2026-06-01,2026-06-30,27,11,16,11,0,Completed,Attendance list,MoVs/CIFOR-ICRAF/Y2-Q1/demo_152.pdf,,demo,,Y
+Y2-Q2,O3.2-1,KWCA,TSV,[DEMO] People with diversified nature-positive livelihoods (75% women/youth),Mbale Conservancy,2026-09-01,2026-09-30,27,,,8,1,Completed,Activity report,MoVs/KWCA/Y2-Q2/demo_153.pdf,,demo,,Y
+Y1-Q3,O3.2-2,CIFOR-ICRAF,TSV,[DEMO] Enterprises with new market linkages,Bura Conservancy,2025-12-01,2025-12-31,1.0,,,,,Completed,Activity report,MoVs/CIFOR-ICRAF/Y1-Q3/demo_154.pdf,,demo,,Y
+Y1-Q2,O3.3-1,CIFOR-ICRAF,MAU,[DEMO] Nature-based enterprises supported (all women/youth-led),Nairotia CFA,2025-09-01,2025-09-30,1.0,,,,,Completed,Activity report,MoVs/CIFOR-ICRAF/Y1-Q2/demo_155.pdf,,demo,,Y
+Y1-Q4,O3.3-1,CIFOR-ICRAF,TSV,[DEMO] Nature-based enterprises supported (all women/youth-led),Bura Conservancy,2026-03-01,2026-03-31,1.0,,,,,Completed,Activity report,MoVs/CIFOR-ICRAF/Y1-Q4/demo_156.pdf,,demo,,Y
+Y2-Q2,O3.3-1,CIFOR-ICRAF,TSV,[DEMO] Nature-based enterprises supported (all women/youth-led),Kasigau,2026-09-01,2026-09-30,1.0,,,,,Completed,Activity report,MoVs/CIFOR-ICRAF/Y2-Q2/demo_157.pdf,,demo,,Y
+Y1-Q1,O3.3-2,WWF,TSV,[DEMO] Youth and women with new NBE skills,Amaka Conservancy,2025-06-01,2025-06-30,5,2,3,2,0,Completed,Attendance list,MoVs/WWF/Y1-Q1/demo_158.pdf,,demo,,Y
+Y1-Q2,O3.3-2,KWCA,TSV,[DEMO] Youth and women with new NBE skills,Bura Conservancy,2025-09-01,2025-09-30,6,3,3,2,0,Completed,Attendance list,MoVs/KWCA/Y1-Q2/demo_159.pdf,,demo,,Y
+Y1-Q3,O3.3-2,CIFOR-ICRAF,TSV,[DEMO] Youth and women with new NBE skills,Mbale Conservancy,2025-12-01,2025-12-31,5,3,2,2,0,Completed,Attendance list,,,demo,,Y
+Y1-Q4,O3.3-2,CIFOR-ICRAF,MAU,[DEMO] Youth and women with new NBE skills,Olenguruone CFA,2026-03-01,2026-03-31,6,3,3,3,0,Completed,Attendance list,MoVs/CIFOR-ICRAF/Y1-Q4/demo_161.pdf,,demo,,Y
+Y2-Q1,O3.3-2,CIFOR-ICRAF,TSV,[DEMO] Youth and women with new NBE skills,Amaka Conservancy,2026-06-01,2026-06-30,5,3,2,2,0,Completed,Attendance list,MoVs/CIFOR-ICRAF/Y2-Q1/demo_162.pdf,,demo,,Y
+Y2-Q2,O3.3-2,KWCA,TSV,[DEMO] Youth and women with new NBE skills,Kasigau,2026-09-01,2026-09-30,6,3,3,2,0,Completed,Attendance list,MoVs/KWCA/Y2-Q2/demo_163.pdf,,demo,,Y

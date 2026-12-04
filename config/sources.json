@@ -1,0 +1,6 @@
+{
+ "_help": "Paths are relative to this MIS folder. * picks the newest matching file. Change 'database' when you move the database.",
+ "database": "../Database/HiH_Project_Database_*.xlsx",
+ "trackers": ["../Quarterly Tracker/*.xlsx"],
+ "include_demo": false
+}

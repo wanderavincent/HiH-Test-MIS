@@ -1,64 +1,49 @@
 # Harmony in Habitat: Monitoring Information System (MIS)
 
-A light-weight MIS for the EU-funded Harmony in Habitat project (Mau and Tsavo landscapes). It shows progress on all 41 logframe indicators against the baseline, the 2027 milestone and the 2030 target, by landscape, gender and youth, and shows which partners have reported.
+A dashboard for the EU-funded Harmony in Habitat project (WWF-Kenya with KWCA, TTWCA, Rhino Ark and CIFOR-ICRAF). It shows all 41 logframe indicators against the baseline, the 2026 target, the 2027 milestone and the 2030 target, by Mau and Tsavo, women, men and youth, and partner.
 
-**Live page (GitHub Pages):** `https://wanderavincent.github.io/HiH-Test-MIS/` (once Pages is switched on, see below)
+> **This GitHub repository is the public demo. Every figure in it is invented** (a banner says so on the page). Real project data is built on the MEL laptop and is never pushed here.
 
-> **This repository is a public demo. All figures in it are invented** (flagged `is_demo = Y`, with a banner on the page). Do not put real partner data, household records or GPS points here. For real data use the private `HIH_Project` repo, or keep the CSVs in OneDrive/SharePoint and use Power BI.
+## How it fits together
 
-## How data gets in
+```
+Partners ──► Quarterly tracker (one per partner, MEL/Quarterly Tracker/)
+                 │  one row per activity/result: value, women, men, youth, IP, MoV link
+                 ▼
+WWF MEL ──► HiH project database (MEL/Database/HiH_Project_Database_*.xlsx)
+                 │  verified cumulative values, MEL status and notes, activity records
+                 ▼
+          Update_MIS.bat  ─►  data/mis.js + data/csv/*.csv
+                 ▼                       ▼
+          index.html (the MIS)     Power BI (powerbi/)
+```
 
-Partners have their own tools and are not keen on new ones, so there are two routes into **one** indicator table:
+## Each quarter (on the MEL laptop)
+1. Save the partners' quarterly trackers into `MEL/Quarterly Tracker/` and update the database as usual.
+2. Double-click **`Update_MIS.bat`** in the MIS folder. It rebuilds the data and opens the dashboard.
+3. Use the **Quarterly report** tab (print or save as PDF) and send each partner their one-page summary from the **Partners** tab.
+4. Work through the **Data quality** tab with partners (missing MoV links, missing values, women/men splits, database vs tracker gaps).
 
-| Route | Who | How |
-|---|---|---|
-| **Quarterly return** (default) | Every partner | Fill the Excel template in `templates/` from the narrative report, financial report and attendance sheets. Optional `Events_Log` sheet turns attendance sheets into totals by sex and youth automatically. |
-| **Kobo forms** (optional) | Partners who like them | Submissions are pulled **on request**, aggregated, and mapped to indicators. Raw submissions are never stored in the repo. |
+If you move the database, edit one line in `config/sources.json`. `*` in a path picks the newest matching file.
 
-There is no nightly job. Data refreshes when someone presses the button or drops a return in `data/inbox/`.
-
-## Day to day
-
-1. Partner sends the filled return. Save it into `data/inbox/` (GitHub: Add file > Upload files).
-2. The **Refresh MIS data** workflow runs by itself (or run it: Actions > Refresh MIS data > Run workflow). It reads the returns, checks them (`data/csv/return_issues.csv` lists any problems), recomputes status and updates the page and the CSVs.
-3. The MIS page and Power BI both read the refreshed files.
-
-## Switching Kobo on
-
-1. Kobo: Account settings > Security > API token. In this repo: Settings > Secrets and variables > Actions > **New repository secret** named `KOBO_TOKEN`. (If the account is on the global server, add a variable `KOBO_SERVER` = `https://kf.kobotoolbox.org`.)
-2. Actions > Refresh MIS data > Run workflow with **Only list the forms** ticked. The log shows each form's uid, name and number of submissions.
-3. For each form add a rule to `config/kobo_mapping.json` (example in `config/kobo_mapping.example.json`): which indicator it feeds, which fields hold the date, landscape, counts, women, men and youth.
-4. Run the workflow again with **Also pull from KoboToolbox** ticked.
-
-## Going from demo to real data
-Untick **Include the demo data** when running the workflow (or set `include_demo` to `false` in `config/settings.json`) and delete `data/demo/`. Keep the repo private if partner returns are stored in it.
-
-## What is where
-
-| Path | What |
-|---|---|
-| `index.html` | The MIS page (no build step, no libraries) |
-| `config/registry.json` | **The indicator register**: baselines, milestones, targets, direction, partners. Edit `scripts/make_registry.py` and run it to change an indicator. |
-| `templates/` | One quarterly return workbook per partner (made by `scripts/build_template.py`) |
-| `data/inbox/` | Partner returns waiting to be read |
-| `data/csv/` | Clean tables for Power BI: `progress`, `values`, `indicators`, `periods`, `reporting_status` |
-| `data/mis.json` | What the page reads |
-| `powerbi/` | Power Query, DAX, theme and a page-by-page build guide |
-| `scripts/` | `parse_returns`, `fetch_kobo`, `build_data`, `generate_demo`, `make_registry`, `build_template` |
+## Tabs
+Overview · Indicator table (IPTT, with an Excel download) · Mau and Tsavo · Women, men and youth · Partners (reporting record, contribution, one-page partner summary) · Data quality · Quarterly report (printable) · About.
 
 ## How status is worked out
-Expected value = straight line from the baseline at project start to the 2027 milestone, then to the 2030 target (no milestone: straight to 2030). **On track** = at least 90% of the expected progress, **Watch** = 60-89%, **Off track** = under 60%. Works in both directions (lower is better for crime and degradation). Rolling indicators add up four quarters. Counts add up across partners; levels (%, scores) take the latest return, and the project-wide level is the average of Mau and Tsavo. Indicators with a TBD baseline or target are shown but not assessed.
+Plan line: baseline at 1 April 2025, then the 2026 target, the 2027 milestone and the 2030 target. **On track** = at least 90% of the expected progress, **At risk** = 60–89%, **Off track** = under 60%. Lower-is-better indicators count downwards. Survey indicators show "Baseline only" until a new round is measured. Indicators with separate Mau and Tsavo targets are judged per landscape. The thresholds are in `scripts/make_registry.py` (`status_rules`).
 
-## Assumptions to confirm
-Project start 1 April 2025 and youth = 18-35 years (both confirmed); partner allocation of indicators is proposed (see `config/registry.json`); `O2.1-3` is the FSTP indicator that the MEL Plan IPTT numbers `1.1.3` (duplicate number).
+## Files
+| Path | What |
+|---|---|
+| `index.html` | The dashboard. Opens straight from the folder; no server needed |
+| `Update_MIS.bat` | Rebuild and open (uses Anaconda's Python if present) |
+| `config/sources.json` | Where the database and trackers are |
+| `config/registry.json` | Indicator rules: direction, landscapes, numeric baselines/targets, partners. Edit `scripts/make_registry.py` and run it |
+| `scripts/build_mis.py` | Reads the database and trackers, works out progress and status, writes `data/` |
+| `scripts/fetch_kobo.py` | Optional: pulls Kobo submissions as aggregated entries (`--list` shows the forms) |
+| `tools/make_quarterly_tracker.py` | Converted the monthly tracker into the quarterly one |
+| `data/csv/` | Tables for Power BI and Excel |
+| `powerbi/` | Power Query, DAX, WWF theme and a page-by-page guide |
 
-## Rebuild locally
-```
-pip install openpyxl
-python scripts/make_registry.py
-python scripts/build_template.py
-python scripts/generate_demo.py      # demo only
-python scripts/parse_returns.py
-python scripts/build_data.py
-python -m http.server                # open http://localhost:8000
-```
+## Demo site
+`python scripts/generate_demo.py && python scripts/build_mis.py --demo` rebuilds the invented data. The GitHub Action does this on demand.

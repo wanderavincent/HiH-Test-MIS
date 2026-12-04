@@ -2,16 +2,18 @@
  "config": {
   "project": "Harmony in Habitat (EU)",
   "start_date": "2025-04-01",
+  "target2026_date": "2026-12-31",
   "milestone_date": "2027-12-31",
   "target_date": "2030-12-31",
   "youth_definition": "18-35 years",
   "status_rules": {
    "on_track": 0.9,
-   "watch": 0.6
+   "at_risk": 0.6
   },
   "partners": [
-   "WWF-Kenya",
-   "KWCA/TTWCA",
+   "WWF",
+   "KWCA",
+   "TTWCA",
    "Rhino Ark",
    "CIFOR-ICRAF"
   ]
@@ -25,7 +27,7 @@
    "calc": "latest",
    "direction": "up",
    "partners": [
-    "WWF-Kenya"
+    "WWF"
    ],
    "landscapes": [
     "MAU",
@@ -60,7 +62,7 @@
    "calc": "latest",
    "direction": "down",
    "partners": [
-    "WWF-Kenya"
+    "WWF"
    ],
    "landscapes": [
     "MAU"
@@ -94,7 +96,7 @@
    "calc": "latest",
    "direction": "up",
    "partners": [
-    "WWF-Kenya"
+    "WWF"
    ],
    "landscapes": [
     "MAU",
@@ -106,8 +108,8 @@
    "route": "kobo_survey",
    "baseline": {
     "all": null,
-    "MAU": 62,
-    "TSV": 46
+    "MAU": 60.5,
+    "TSV": 71.6
    },
    "milestone": {
     "all": null,
@@ -119,7 +121,7 @@
     "MAU": null,
     "TSV": null
    },
-   "notes": "Targets TBD. Source: Mau/Tsavo BNS-FCS Kobo surveys (baseline 2021/22)"
+   "notes": "Targets TBD. BNS baseline 2025/26"
   },
   {
    "code": "IMP-4",
@@ -129,8 +131,9 @@
    "calc": "rolling12",
    "direction": "down",
    "partners": [
-    "KWCA/TTWCA",
-    "WWF-Kenya"
+    "KWCA",
+    "TTWCA",
+    "WWF"
    ],
    "landscapes": [
     "MAU",
@@ -161,11 +164,11 @@
    "code": "SO1-1",
    "level": "Outcome SO1",
    "name": "NRGT governance score",
-   "unit": "% score",
+   "unit": "score",
    "calc": "latest",
    "direction": "up",
    "partners": [
-    "WWF-Kenya"
+    "WWF"
    ],
    "landscapes": [
     "MAU",
@@ -177,8 +180,8 @@
    "route": "kobo_survey",
    "baseline": {
     "all": null,
-    "MAU": null,
-    "TSV": null
+    "MAU": 0.79,
+    "TSV": 0.48
    },
    "milestone": {
     "all": null,
@@ -190,7 +193,7 @@
     "MAU": null,
     "TSV": null
    },
-   "notes": "Baseline and targets TBD; baseline = Mau/Tsavo NRGT Kobo forms"
+   "notes": "Targets TBD; NRGT baseline 2025/26 (0-1 score)"
   },
   {
    "code": "SO1-1.3",
@@ -200,7 +203,8 @@
    "calc": "latest",
    "direction": "up",
    "partners": [
-    "KWCA/TTWCA"
+    "KWCA",
+    "TTWCA"
    ],
    "landscapes": [
     "MAU",
@@ -235,7 +239,7 @@
    "calc": "sum",
    "direction": "up",
    "partners": [
-    "WWF-Kenya"
+    "WWF"
    ],
    "landscapes": [
     "SOK"
@@ -269,7 +273,7 @@
    "calc": "latest",
    "direction": "down",
    "partners": [
-    "WWF-Kenya"
+    "WWF"
    ],
    "landscapes": [
     "MAU",
@@ -305,7 +309,8 @@
    "direction": "down",
    "partners": [
     "Rhino Ark",
-    "KWCA/TTWCA"
+    "KWCA",
+    "TTWCA"
    ],
    "landscapes": [
     "MAU",
@@ -340,20 +345,20 @@
    "calc": "latest",
    "direction": "up",
    "partners": [
-    "WWF-Kenya"
+    "WWF"
    ],
    "landscapes": [
     "MAU",
     "TSV"
    ],
-   "scope": "combined",
+   "scope": "split",
    "people": false,
    "periodicity": "biennial",
    "route": "kobo_survey",
    "baseline": {
     "all": null,
-    "MAU": null,
-    "TSV": null
+    "MAU": 39.88,
+    "TSV": 46.52
    },
    "milestone": {
     "all": null,
@@ -361,11 +366,11 @@
     "TSV": null
    },
    "target": {
-    "all": 70,
-    "MAU": null,
-    "TSV": null
+    "all": null,
+    "MAU": 70,
+    "TSV": 70
    },
-   "notes": "Baseline TBD"
+   "notes": "IMET baseline 2025/26"
   },
   {
    "code": "SO2-4",
@@ -410,7 +415,7 @@
    "calc": "latest",
    "direction": "up",
    "partners": [
-    "WWF-Kenya"
+    "WWF"
    ],
    "landscapes": [
     "MAU",
@@ -422,8 +427,8 @@
    "route": "kobo_survey",
    "baseline": {
     "all": null,
-    "MAU": null,
-    "TSV": null
+    "MAU": 69.4,
+    "TSV": 51.0
    },
    "milestone": {
     "all": null,
@@ -435,7 +440,7 @@
     "MAU": null,
     "TSV": null
    },
-   "notes": "Baseline and targets TBD; baseline = Mau/Tsavo BNS-FCS Kobo surveys"
+   "notes": "Targets TBD; FCS baseline 2025/26"
   },
   {
    "code": "SO3-2",
@@ -446,7 +451,8 @@
    "direction": "up",
    "partners": [
     "CIFOR-ICRAF",
-    "KWCA/TTWCA"
+    "KWCA",
+    "TTWCA"
    ],
    "landscapes": [
     "MAU",
@@ -482,7 +488,7 @@
    "direction": "up",
    "partners": [
     "CIFOR-ICRAF",
-    "WWF-Kenya"
+    "WWF"
    ],
    "landscapes": [
     "MAU",
@@ -517,7 +523,8 @@
    "calc": "sum",
    "direction": "up",
    "partners": [
-    "KWCA/TTWCA"
+    "KWCA",
+    "TTWCA"
    ],
    "landscapes": [
     "MAU",
@@ -552,7 +559,8 @@
    "calc": "sum",
    "direction": "up",
    "partners": [
-    "KWCA/TTWCA"
+    "KWCA",
+    "TTWCA"
    ],
    "landscapes": [
     "MAU",
@@ -587,7 +595,8 @@
    "calc": "sum",
    "direction": "up",
    "partners": [
-    "KWCA/TTWCA"
+    "KWCA",
+    "TTWCA"
    ],
    "landscapes": [
     "MAU",
@@ -622,8 +631,9 @@
    "calc": "sum",
    "direction": "up",
    "partners": [
-    "WWF-Kenya",
-    "KWCA/TTWCA"
+    "WWF",
+    "KWCA",
+    "TTWCA"
    ],
    "landscapes": [
     "SOK"
@@ -657,8 +667,9 @@
    "calc": "sum",
    "direction": "up",
    "partners": [
-    "WWF-Kenya",
-    "KWCA/TTWCA"
+    "WWF",
+    "KWCA",
+    "TTWCA"
    ],
    "landscapes": [
     "SOK"
@@ -692,8 +703,9 @@
    "calc": "latest",
    "direction": "up",
    "partners": [
-    "WWF-Kenya",
-    "KWCA/TTWCA"
+    "WWF",
+    "KWCA",
+    "TTWCA"
    ],
    "landscapes": [
     "SOK"
@@ -727,8 +739,9 @@
    "calc": "sum",
    "direction": "up",
    "partners": [
-    "KWCA/TTWCA",
-    "WWF-Kenya"
+    "KWCA",
+    "TTWCA",
+    "WWF"
    ],
    "landscapes": [
     "MAU",
@@ -763,7 +776,7 @@
    "calc": "sum",
    "direction": "up",
    "partners": [
-    "WWF-Kenya"
+    "WWF"
    ],
    "landscapes": [
     "MAU",
@@ -798,7 +811,8 @@
    "calc": "sum",
    "direction": "up",
    "partners": [
-    "KWCA/TTWCA",
+    "KWCA",
+    "TTWCA",
     "Rhino Ark"
    ],
    "landscapes": [
@@ -834,7 +848,7 @@
    "calc": "sum",
    "direction": "up",
    "partners": [
-    "WWF-Kenya"
+    "WWF"
    ],
    "landscapes": [
     "MAU",
@@ -869,7 +883,8 @@
    "calc": "sum",
    "direction": "up",
    "partners": [
-    "KWCA/TTWCA",
+    "KWCA",
+    "TTWCA",
     "Rhino Ark"
    ],
    "landscapes": [
@@ -898,15 +913,17 @@
    "notes": ""
   },
   {
-   "code": "O2.1-3",
+   "code": "O1.1-4",
    "level": "Output O2.1",
    "name": "FSTP sub-grant projects developed and implemented",
    "unit": "# projects",
    "calc": "sum",
    "direction": "up",
    "partners": [
-    "KWCA/TTWCA",
-    "WWF-Kenya"
+    "KWCA",
+    "TTWCA",
+    "Rhino Ark",
+    "WWF"
    ],
    "landscapes": [
     "MAU",
@@ -931,7 +948,7 @@
     "MAU": null,
     "TSV": null
    },
-   "notes": "Coded 1.1.3 in the MEL Plan IPTT (duplicate number); renamed O2.1-3 here"
+   "notes": "Logframe ref. 1.1.4"
   },
   {
    "code": "O2.2-1",
@@ -941,7 +958,8 @@
    "calc": "sum",
    "direction": "up",
    "partners": [
-    "KWCA/TTWCA",
+    "KWCA",
+    "TTWCA",
     "Rhino Ark"
    ],
    "landscapes": [
@@ -977,7 +995,8 @@
    "calc": "sum",
    "direction": "up",
    "partners": [
-    "KWCA/TTWCA",
+    "KWCA",
+    "TTWCA",
     "Rhino Ark"
    ],
    "landscapes": [
@@ -1014,7 +1033,8 @@
    "direction": "up",
    "partners": [
     "Rhino Ark",
-    "KWCA/TTWCA"
+    "KWCA",
+    "TTWCA"
    ],
    "landscapes": [
     "MAU",
@@ -1049,7 +1069,7 @@
    "calc": "latest",
    "direction": "up",
    "partners": [
-    "WWF-Kenya"
+    "WWF"
    ],
    "landscapes": [
     "MAU",
@@ -1119,7 +1139,8 @@
    "direction": "up",
    "partners": [
     "CIFOR-ICRAF",
-    "KWCA/TTWCA"
+    "KWCA",
+    "TTWCA"
    ],
    "landscapes": [
     "TSV"
@@ -1328,7 +1349,8 @@
    "direction": "up",
    "partners": [
     "CIFOR-ICRAF",
-    "KWCA/TTWCA"
+    "KWCA",
+    "TTWCA"
    ],
    "landscapes": [
     "MAU",
@@ -1399,7 +1421,8 @@
    "direction": "up",
    "partners": [
     "CIFOR-ICRAF",
-    "KWCA/TTWCA"
+    "KWCA",
+    "TTWCA"
    ],
    "landscapes": [
     "MAU",
@@ -1435,7 +1458,8 @@
    "direction": "up",
    "partners": [
     "CIFOR-ICRAF",
-    "KWCA/TTWCA"
+    "KWCA",
+    "TTWCA"
    ],
    "landscapes": [
     "MAU",

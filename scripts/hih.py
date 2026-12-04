@@ -1,188 +1,198 @@
-"""Shared logic: periods, time-phased expectations, aggregation and status.
+"""Shared logic for the HiH MIS: project quarters, planned path and status.
 
-The MIS page and the Power BI CSVs both use the numbers this module produces
-(data/mis.json and data/csv/progress.csv), so the maths lives in exactly one place.
+Project years start on 1 April (Y1 = Apr 2025 - Mar 2026). A period id looks like 'Y2-Q2'
+(Jul-Sep 2026). The MIS page and the Power BI CSVs both use the numbers worked out here.
 """
 import datetime as dt
 import json
 import os
+import re
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 REG = json.load(open(os.path.join(ROOT, "config", "registry.json"), encoding="utf-8"))
 CFG = REG["config"]
-INDS = {i["code"]: i for i in REG["indicators"]}
 
 START = dt.date.fromisoformat(CFG["start_date"])
+D2026 = dt.date.fromisoformat(CFG.get("target2026_date", "2026-12-31"))
 MILESTONE_DATE = dt.date.fromisoformat(CFG["milestone_date"])
 TARGET_DATE = dt.date.fromisoformat(CFG["target_date"])
-ON_TRACK, WATCH = CFG["status_rules"]["on_track"], CFG["status_rules"]["watch"]
+ON_TRACK = CFG["status_rules"]["on_track"]
+AT_RISK = CFG["status_rules"].get("at_risk", CFG["status_rules"].get("watch", 0.6))
 
 STATUS_LABEL = {
-    "on_track": "On track", "watch": "Watch", "off_track": "Off track", "target_met": "Target met",
-    "no_data": "No data yet", "baseline_tbd": "Baseline TBD", "target_tbd": "Target TBD", "partial": "12 months incomplete",
+    "on_track": "On track", "at_risk": "At risk", "off_track": "Off track", "target_met": "Target met",
+    "no_data": "No data yet", "baseline_only": "Baseline only", "baseline_tbd": "Baseline TBD",
+    "target_tbd": "Target TBD", "partial": "12 months incomplete", "project_level": "Judged project-wide",
 }
+MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"]
 
 
 # ------------------------------------------------------------------ periods
-def parse_q(p):
-    y, q = p.split("-Q")
-    return int(y), int(q)
+def p_index(pid):
+    y, q = re.fullmatch(r"Y(\d+)-Q([1-4])", pid).groups()
+    return (int(y) - 1) * 4 + int(q) - 1
 
 
-def q_index(p):
-    y, q = parse_q(p)
-    return y * 4 + q - 1
+def p_from_index(i):
+    return f"Y{i // 4 + 1}-Q{i % 4 + 1}"
 
 
-def q_from_index(i):
-    return f"{i // 4}-Q{i % 4 + 1}"
+def p_start(pid):
+    i = p_index(pid)
+    m = START.month - 1 + 3 * i
+    return dt.date(START.year + m // 12, m % 12 + 1, 1)
 
 
-def q_end(p):
-    y, q = parse_q(p)
-    m = q * 3
-    nxt = dt.date(y + (m // 12), (m % 12) + 1, 1)
-    return nxt - dt.timedelta(days=1)
+def p_end(pid):
+    return p_start(p_from_index(p_index(pid) + 1)) - dt.timedelta(days=1)
+
+
+def p_label(pid, short=False):
+    s, e = p_start(pid), p_end(pid)
+    y, q = pid.split("-")
+    if short:
+        return f"{y} {q}"
+    yr = f"{s.year}" if s.year == e.year else f"{s.year}/{str(e.year)[2:]}"
+    return f"{y} {q} ({MONTHS[s.month - 1]}–{MONTHS[e.month - 1]} {yr})"
+
+
+def date_to_p(d):
+    months = (d.year - START.year) * 12 + d.month - START.month
+    return p_from_index(max(0, months // 3))
+
+
+def parse_period(text):
+    """'Y2 Q1 (Apr–Jun 2026)', 'Y2-Q1', 'Jul 2026', 'Y1 (2025-26)' or a date -> period id."""
+    if text is None or text == "":
+        return None
+    if isinstance(text, dt.datetime):
+        return date_to_p(text.date())
+    if isinstance(text, dt.date):
+        return date_to_p(text)
+    t = str(text).strip()
+    m = re.match(r"Y(\d)\s*[- ]?\s*Q([1-4])", t)
+    if m:
+        return f"Y{m.group(1)}-Q{m.group(2)}"
+    m = re.match(r"([A-Za-z]{3})[a-z]*\s+(\d{4})", t)
+    if m and m.group(1).title() in MONTHS:
+        return date_to_p(dt.date(int(m.group(2)), MONTHS.index(m.group(1).title()) + 1, 1))
+    m = re.match(r"Y(\d)\b", t)
+    if m:
+        return f"Y{m.group(1)}-Q4"   # a whole project year: counted at its last quarter
+    return None
 
 
 def periods_between(a, b):
-    return [q_from_index(i) for i in range(q_index(a), q_index(b) + 1)]
+    return [p_from_index(i) for i in range(p_index(a), p_index(b) + 1)]
 
 
-def date_to_q(d):
-    return f"{d.year}-Q{(d.month - 1) // 3 + 1}"
-
-
-# ------------------------------------------------------------------ expectation
-def _clamp(x):
-    return max(0.0, min(1.0, x))
-
-
-def expected(B, M, T, end):
-    """Time-phased value we expect by `end`: straight line from baseline at project start to the
-    2027 milestone, then on to the 2030 target. With no milestone: baseline straight to 2030 target."""
-    if B is None or T is None:
-        return None
-    if M is None:
-        f = _clamp((end - START).days / (TARGET_DATE - START).days)
-        return B + (T - B) * f
-    if end <= MILESTONE_DATE:
-        f = _clamp((end - START).days / (MILESTONE_DATE - START).days)
-        return B + (M - B) * f
-    f = _clamp((end - MILESTONE_DATE).days / (TARGET_DATE - MILESTONE_DATE).days)
-    return M + (T - M) * f
-
-
+# ------------------------------------------------------------------ planned path
 def pick(ind, kind, landscape):
-    """Baseline / milestone / target for a landscape. Split-scope indicators use the landscape's own
-    number; combined-scope use the project-wide number."""
-    d = ind[kind]
-    if ind["scope"] == "split" and landscape in ("MAU", "TSV"):
-        return d.get(landscape)
+    """Number for a landscape. 'split' indicators have their own Mau / Tsavo numbers."""
+    d = ind.get(kind) or {}
     if ind["scope"] == "split":
-        return None
+        return d.get(landscape) if landscape in ("MAU", "TSV") else None
     return d.get("all")
 
 
-# ------------------------------------------------------------------ aggregation
-class Store:
-    """Values for one indicator, indexed by (landscape, disagg_type, disagg_value) -> {period: value}."""
-
-    def __init__(self, ind, rows):
-        self.ind = ind
-        self.s = {}
-        latest_sub = {}
-        for r in rows:
-            k = (r["landscape"], r["disagg_type"], r["disagg_value"])
-            per = r["period"]
-            v = float(r["value"])
-            d = self.s.setdefault(k, {})
-            if ind["calc"] == "latest":
-                # several partners for a level indicator: most recently submitted wins
-                sub = r.get("submitted_on") or ""
-                if per not in d or sub >= latest_sub.get((k, per), ""):
-                    d[per] = v
-                    latest_sub[(k, per)] = sub
-            else:
-                d[per] = d.get(per, 0.0) + v  # partners' results add up
-
-    def landscape_value(self, ls, dtype, dval, period):
-        """Return (value, n_quarters_with_data, observed_period) for one landscape at `period`, excluding baseline."""
-        d = self.s.get((ls, dtype, dval))
-        if not d:
-            return None, 0, None
-        pi = q_index(period)
-        calc = self.ind["calc"]
-        if calc == "sum":
-            ps = [p for p in d if q_index(p) <= pi]
-            return (sum(d[p] for p in ps), len(ps), period) if ps else (None, 0, None)
-        if calc == "rolling12":
-            ps = [p for p in d if pi - 3 <= q_index(p) <= pi]
-            return (sum(d[p] for p in ps), len(ps), period) if ps else (None, 0, None)
-        ps = [p for p in d if q_index(p) <= pi]
-        if not ps:
-            return None, 0, None
-        last = max(ps, key=q_index)
-        return d[last], 1, last   # a level is judged at the quarter it was measured
-
-    def value(self, landscape, dtype, dval, period):
-        """Aggregate for 'ALL' (project-wide) or a single landscape. Returns (value, n_quarters)."""
-        ind = self.ind
-        if landscape != "ALL":
-            return self.landscape_value(landscape, dtype, dval, period)
-        parts = [self.landscape_value(ls, dtype, dval, period) for ls in ind["landscapes"]]
-        parts = [p for p in parts if p[0] is not None]
-        if not parts:
-            return None, 0, None
-        nq = min(p[1] for p in parts)
-        obs = max((p[2] for p in parts), key=q_index)
-        if ind["calc"] == "latest":
-            return sum(p[0] for p in parts) / len(parts), nq, obs   # simple mean of landscape levels
-        return sum(p[0] for p in parts), nq, obs
-
-
-def assess(ind, landscape, dtype, V, nq, period):
-    """Status of value V against the time-phased expectation. Only the total (dtype 'total') is assessed."""
-    out = dict(value=V, baseline=None, expected=None, milestone=None, target=None, pct_of_target=None, ratio=None, status=None)
+def plan_points(ind, landscape):
     B = pick(ind, "baseline", landscape)
-    M = pick(ind, "milestone", landscape)
-    T = pick(ind, "target", landscape)
-    if ind["scope"] == "combined" and landscape != "ALL" and len(ind["landscapes"]) > 1:
-        return out   # one project-wide target: judged at project level only
-    if ind["scope"] == "split" and landscape == "ALL":
-        return out   # separate Mau / Tsavo targets: judged per landscape, never as a blended number
-    if ind["calc"] == "sum" and B is None:
+    if B is None and ind["calc"] == "sum":
         B = 0.0
-    if ind["calc"] == "sum" and landscape == "ALL":
-        V = V + (B or 0.0) if (V is not None and dtype == "total") else V
-    out.update(value=V, baseline=B, milestone=M, target=T)
-    if dtype != "total":
+    if B is None:
+        return None
+    pts = [(START, B)]
+    up = ind["direction"] == "up"
+    for kind, d in (("target2026", D2026), ("milestone", MILESTONE_DATE), ("target", TARGET_DATE)):
+        v = pick(ind, kind, landscape)
+        if v is None:
+            continue
+        if (up and v < pts[-1][1]) or (not up and v > pts[-1][1]):
+            continue   # e.g. a 2026 target written as 'new' items below the baseline: ignore
+        pts.append((d, v))
+    return pts if len(pts) > 1 else None
+
+
+def plan_value(pts, when):
+    if not pts:
+        return None
+    if when <= pts[0][0]:
+        return pts[0][1]
+    for (d0, v0), (d1, v1) in zip(pts, pts[1:]):
+        if when <= d1:
+            return v0 + (v1 - v0) * (when - d0).days / (d1 - d0).days
+    return pts[-1][1]
+
+
+def assess(ind, landscape, value, n_quarters, period, observed_period=None):
+    """Status of `value` (already including the baseline for counts) against the planned path."""
+    out = dict(expected=None, baseline=None, milestone=None, target=None, target2026=None,
+               pct_of_target=None, ratio=None, status=None)
+    if ind["scope"] == "combined" and landscape in ("MAU", "TSV"):
+        out["status"] = "project_level"
         return out
-    if V is None:
+    if ind["scope"] == "split" and landscape == "ALL":
+        out["status"] = "project_level"   # judged per landscape
+        return out
+    B = pick(ind, "baseline", landscape)
+    if B is None and ind["calc"] == "sum":
+        B = 0.0
+    T, M, T26 = pick(ind, "target", landscape), pick(ind, "milestone", landscape), pick(ind, "target2026", landscape)
+    out.update(baseline=B, milestone=M, target=T, target2026=T26)
+    if value is None:
         out["status"] = "no_data"
         return out
-    if ind["calc"] == "rolling12" and nq < 4:
+    if ind["calc"] == "rolling12" and n_quarters < 4:
         out["status"] = "partial"
         return out
     if B is None:
         out["status"] = "baseline_tbd"
         return out
-    if T is None and M is None:
-        out["status"] = "target_tbd"
+    if ind["calc"] == "latest" and abs(value - B) < 1e-9:
+        out["status"] = "baseline_only"   # no new measurement since the baseline
         return out
-    tgt = T if T is not None else M
-    out["pct_of_target"] = (V - B) / (tgt - B) if tgt != B else None
-    exp = expected(B, M, tgt if T is None else T, q_end(period))
+    pts = plan_points(ind, landscape)
+    if not pts:
+        out["status"] = "baseline_only" if value == B else "target_tbd"
+        return out
+    final = pts[-1][1]
+    if final != B:
+        out["pct_of_target"] = (value - B) / (final - B)
+    exp = plan_value(pts, p_end(observed_period or period))
     out["expected"] = exp
-    met = V >= tgt if ind["direction"] == "up" else V <= tgt
-    if met and (T is not None):
+    up = ind["direction"] == "up"
+    if T is not None and ((up and value >= T) or (not up and value <= T)):
         out["status"] = "target_met"
-        out["ratio"] = None
         return out
     if exp is None or exp == B:
-        out["status"] = "on_track" if (V - B) * (1 if ind["direction"] == "up" else -1) >= 0 else "off_track"
+        out["status"] = "on_track" if (value - B) * (1 if up else -1) >= 0 else "off_track"
         return out
-    ratio = (V - B) / (exp - B)
+    ratio = (value - B) / (exp - B)
     out["ratio"] = ratio
-    out["status"] = "on_track" if ratio >= ON_TRACK else "watch" if ratio >= WATCH else "off_track"
+    out["status"] = "on_track" if ratio >= ON_TRACK else "at_risk" if ratio >= AT_RISK else "off_track"
+    return out
+
+
+# ------------------------------------------------------------------ text helpers
+def to_number(x):
+    """Plain numbers only: 13, '1,000', '≥300', '<5%', '53%'. Anything with words -> None."""
+    if x is None or isinstance(x, bool):
+        return None
+    if isinstance(x, (int, float)):
+        return float(x)
+    t = str(x).strip().replace("≥", "").replace("≤", "").lstrip("<>~ ").rstrip("% ")
+    if re.fullmatch(r"-?\d[\d,]*\.?\d*", t):
+        return float(t.replace(",", ""))
+    return None
+
+
+def landscape_numbers(text):
+    """'MAU: 41% / TSV: 20%' or 'MAU: 0.79 / TSV: 0.48' -> {'MAU': 41.0, 'TSV': 20.0}."""
+    out = {}
+    if not text:
+        return out
+    for key, ls in (("MAU", "MAU"), ("Mau", "MAU"), ("TSV", "TSV"), ("Tsavo", "TSV")):
+        m = re.search(key + r"\s*[:=]\s*(-?\d[\d,]*\.?\d*)", str(text))
+        if m and ls not in out:
+            out[ls] = float(m.group(1).replace(",", ""))
     return out

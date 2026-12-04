@@ -1,60 +1,63 @@
 // =====================================================================
 // Harmony in Habitat: Power BI loader (Power Query M)
-// In Power BI Desktop: Home > Get data > Blank query > Advanced editor.
-// Create one query per block below, named exactly as the heading.
+// Home > Get data > Blank query > Advanced editor. One query per block, named as the heading.
 // =====================================================================
 
-// ---------- Query: BaseUrl  (a text parameter; change it once, every query follows)
-// Public demo repo:
-"https://raw.githubusercontent.com/wanderavincent/HiH-Test-MIS/main/data/csv/"
-// For a OneDrive/SharePoint synced folder use e.g.  "C:\Users\you\OneDrive\HiH\data\csv\"  and swap
-// Web.Contents(BaseUrl & "x.csv")  for  File.Contents(BaseUrl & "x.csv")  in the blocks below.
+// ---------- Query: CsvFolder  (text parameter: the MIS data\csv folder on your laptop)
+"D:\Work\Harmony in Habitat\MEL\MIS\data\csv\"
+
+// ---------- Query: fnCsv  (helper function)
+(name as text) as table =>
+let
+    Source   = Csv.Document(File.Contents(CsvFolder & name), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true])
+in
+    Promoted
 
 // ---------- Query: Indicators
 let
-    Source   = Csv.Document(Web.Contents(BaseUrl & "indicators.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
-    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
-    Typed    = Table.TransformColumnTypes(Promoted, {
-                 {"baseline_all", type number}, {"baseline_mau", type number}, {"baseline_tsv", type number},
-                 {"milestone2027_all", type number}, {"milestone2027_mau", type number}, {"milestone2027_tsv", type number},
-                 {"target2030_all", type number}, {"target2030_mau", type number}, {"target2030_tsv", type number}}, "en-US"),
-    LevelGroup = Table.AddColumn(Typed, "level_group", each Text.BeforeDelimiter([level], " "), type text)
+    T = fnCsv("indicators.csv"),
+    LevelGroup = Table.AddColumn(T, "level_group", each Text.BeforeDelimiter([level], " "), type text)
 in
     LevelGroup
 
-// ---------- Query: Periods
+// ---------- Query: Periods   (project quarters: Y2-Q2 = Jul-Sep 2026)
 let
-    Source   = Csv.Document(Web.Contents(BaseUrl & "periods.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
-    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
-    Typed    = Table.TransformColumnTypes(Promoted, {{"year", Int64.Type}, {"quarter", Int64.Type}, {"period_start", type date}, {"period_end", type date}}, "en-US"),
-    Sort     = Table.AddColumn(Typed, "period_sort", each [year] * 4 + [quarter], Int64.Type)
-in
-    Sort
-
-// ---------- Query: Progress   (one row per indicator x quarter x landscape x sex/youth; status is already worked out)
-let
-    Source   = Csv.Document(Web.Contents(BaseUrl & "progress.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
-    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
-    Typed    = Table.TransformColumnTypes(Promoted, {
-                 {"value", type number}, {"baseline", type number}, {"expected", type number},
-                 {"milestone_2027", type number}, {"target_2030", type number},
-                 {"pct_of_target", type number}, {"ratio_to_expected", type number}}, "en-US"),
-    ViewKey  = Table.AddColumn(Typed, "view_key", each [disagg_type] & "|" & [disagg_value], type text)
-in
-    ViewKey
-
-// ---------- Query: Values   (every submitted number with partner and source; for audit and drill-through)
-let
-    Source   = Csv.Document(Web.Contents(BaseUrl & "values.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
-    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
-    Typed    = Table.TransformColumnTypes(Promoted, {{"value", type number}, {"submitted_on", type date}}, "en-US")
+    T = fnCsv("periods.csv"),
+    Typed = Table.TransformColumnTypes(T, {{"start", type date}, {"end", type date}, {"sort", Int64.Type}}, "en-US")
 in
     Typed
 
-// ---------- Query: Reporting   (partner x quarter return status)
+// ---------- Query: Progress   (indicator x quarter x landscape; status already worked out)
 let
-    Source   = Csv.Document(Web.Contents(BaseUrl & "reporting_status.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
-    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
-    Typed    = Table.TransformColumnTypes(Promoted, {{"rows_expected", Int64.Type}, {"rows_reported", Int64.Type}, {"completeness", type number}, {"submitted_on", type date}}, "en-US")
+    T = fnCsv("progress.csv"),
+    Typed = Table.TransformColumnTypes(T, {
+        {"value", type number}, {"entries_value", type number}, {"women", type number}, {"men", type number},
+        {"youth", type number}, {"ip", type number}, {"sex_coverage", type number}, {"youth_coverage", type number},
+        {"baseline", type number}, {"expected", type number}, {"target2026", type number},
+        {"milestone_2027", type number}, {"target_2030", type number}, {"pct_of_target", type number},
+        {"ratio_to_expected", type number}}, "en-US")
 in
     Typed
+
+// ---------- Query: Entries   (every tracker entry: partner, landscape, women/men/youth, MoV, checks)
+let
+    T = fnCsv("entries.csv"),
+    Typed = Table.TransformColumnTypes(T, {{"value", type number}, {"women", type number}, {"men", type number},
+        {"youth", type number}, {"ip", type number}}, "en-US")
+in
+    Typed
+
+// ---------- Query: Reporting   (partner x quarter)
+let
+    T = fnCsv("reporting.csv"),
+    Typed = Table.TransformColumnTypes(T, {{"entries", Int64.Type}, {"indicator_entries", Int64.Type},
+        {"with_value", Int64.Type}, {"with_mov", Int64.Type}, {"issues", Int64.Type}})
+in
+    Typed
+
+// ---------- Query: DataChecks
+let
+    T = fnCsv("data_checks.csv")
+in
+    T

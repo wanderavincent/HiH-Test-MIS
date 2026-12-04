@@ -1,8 +1,7 @@
-name: Refresh MIS data
+name: Rebuild demo MIS
 
-# No nightly schedule. The data refreshes when you ask it to:
-#   1. Actions tab > "Refresh MIS data" > Run workflow   (optionally pulling Kobo)
-#   2. automatically when a partner return is added to data/inbox/
+# Public demo only: rebuilds the page from the invented demo entries.
+# Real project data is built on the MEL laptop with Update_MIS.bat and is not pushed here.
 
 on:
   workflow_dispatch:
@@ -15,15 +14,10 @@ on:
         description: "Only list the forms the Kobo token can see, then stop"
         type: boolean
         default: false
-      use_demo:
-        description: "Include the demo data (turn off once real data is in)"
-        type: boolean
-        default: true
   push:
     paths:
-      - "data/inbox/**"
-      - "config/registry.json"
-      - "config/kobo_mapping.json"
+      - "config/**"
+      - "scripts/**"
 
 permissions:
   contents: write
@@ -33,54 +27,36 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
-  refresh:
+  rebuild:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-
       - run: pip install openpyxl
-
       - name: List Kobo forms (nothing is saved)
         if: ${{ inputs.list_kobo_forms }}
         env:
           KOBO_TOKEN: ${{ secrets.KOBO_TOKEN }}
           KOBO_SERVER: ${{ vars.KOBO_SERVER || 'https://eu.kobotoolbox.org' }}
         run: python scripts/fetch_kobo.py --list
-
-      - name: Set demo switch
-        if: ${{ !inputs.list_kobo_forms && github.event_name == 'workflow_dispatch' }}
-        run: |
-          python - <<'PY'
-          import json
-          p = "config/settings.json"
-          s = json.load(open(p))
-          s["include_demo"] = "${{ inputs.use_demo }}" == "true"
-          json.dump(s, open(p, "w"), indent=1)
-          PY
-
-      - name: Read partner returns
-        if: ${{ !inputs.list_kobo_forms }}
-        run: python scripts/parse_returns.py
-
       - name: Pull Kobo (aggregated values only)
         if: ${{ !inputs.list_kobo_forms && inputs.pull_kobo }}
         env:
           KOBO_TOKEN: ${{ secrets.KOBO_TOKEN }}
           KOBO_SERVER: ${{ vars.KOBO_SERVER || 'https://eu.kobotoolbox.org' }}
         run: python scripts/fetch_kobo.py
-
-      - name: Build MIS data
+      - name: Build demo data
         if: ${{ !inputs.list_kobo_forms }}
-        run: python scripts/build_data.py
-
-      - name: Commit refreshed data
+        run: |
+          python scripts/make_registry.py
+          python scripts/generate_demo.py
+          python scripts/build_mis.py --demo
+      - name: Commit
         if: ${{ !inputs.list_kobo_forms }}
         run: |
           git config user.name "hih-mis-bot"
           git config user.email "hih-mis-bot@users.noreply.github.com"
           git add data config
-          if git diff --cached --quiet; then echo "No changes"; else git commit -m "Refresh MIS data"; git push; fi
+          if git diff --cached --quiet; then echo "No changes"; else git commit -m "Rebuild demo MIS data"; git push; fi
