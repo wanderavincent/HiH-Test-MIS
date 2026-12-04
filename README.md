@@ -50,7 +50,7 @@ Untick **Include the demo data** when running the workflow (or set `include_demo
 Expected value = straight line from the baseline at project start to the 2027 milestone, then to the 2030 target (no milestone: straight to 2030). **On track** = at least 90% of the expected progress, **Watch** = 60-89%, **Off track** = under 60%. Works in both directions (lower is better for crime and degradation). Rolling indicators add up four quarters. Counts add up across partners; levels (%, scores) take the latest return, and the project-wide level is the average of Mau and Tsavo. Indicators with a TBD baseline or target are shown but not assessed.
 
 ## Assumptions to confirm
-Project start 2025-01-01; youth = 18-35 years; partner allocation of indicators is proposed (see `config/registry.json`); `O2.1-3` is the FSTP indicator that the MEL Plan IPTT numbers `1.1.3` (duplicate number).
+Project start 1 April 2025 and youth = 18-35 years (both confirmed); partner allocation of indicators is proposed (see `config/registry.json`); `O2.1-3` is the FSTP indicator that the MEL Plan IPTT numbers `1.1.3` (duplicate number).
 
 ## Rebuild locally
 ```

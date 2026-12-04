@@ -26,11 +26,11 @@ REG = json.load(open(os.path.join(ROOT, "config", "registry.json"), encoding="ut
 CFG, INDS = REG["config"], REG["indicators"]
 
 FONT = "Arial"
-HDR_FILL = PatternFill("solid", fgColor="1F5C4D")
+HDR_FILL = PatternFill("solid", fgColor="000000")
 INPUT_FILL = PatternFill("solid", fgColor="FFF6CC")
 CALC_FILL = PatternFill("solid", fgColor="EEF1F0")
 NA_FILL = PatternFill("solid", fgColor="D9D9D9")
-LEVEL_FILL = PatternFill("solid", fgColor="DCE9E4")
+LEVEL_FILL = PatternFill("solid", fgColor="ECEBE4")
 thin = Side(style="thin", color="BFBFBF")
 BORDER = Border(left=thin, right=thin, top=thin, bottom=thin)
 LAND = {"MAU": "Mau", "TSV": "Tsavo", "SOK": "SOK-wide"}
@@ -77,7 +77,7 @@ def build(partner):
     for col in "CDEFGH":
         rm.column_dimensions[col].width = 16
     rm["B2"] = f"Harmony in Habitat: quarterly return ({partner})"
-    rm["B2"].font = f(True, "1F5C4D", 15)
+    rm["B2"].font = f(True, "000000", 15)
     rm["B3"] = "One short return each quarter, filled from the reports you already write. No new tool needed."
     rm["B3"].font = f(italic=True, color="595959")
     steps = [
@@ -125,7 +125,7 @@ def build(partner):
     ws = wb.create_sheet("Quarterly Return", 1)
     ws.sheet_view.showGridLines = False
     ws["A1"] = f"Quarterly return: {partner}"
-    ws["A1"].font = f(True, "1F5C4D", 14)
+    ws["A1"].font = f(True, "000000", 14)
     ws["A2"] = "Yellow cells are yours to fill. Blank = not reported. Zero = reported, and nothing happened."
     ws["A2"].font = f(italic=True, color="595959")
     meta = [("Partner", partner, False), ("Reporting period", None, True), ("Prepared by", None, True),
@@ -151,7 +151,7 @@ def build(partner):
         for ls_code in i["landscapes"]:
             if i["level"] != level:
                 level = i["level"]
-                ws.cell(r, 1, level).font = f(True, "1F5C4D")
+                ws.cell(r, 1, level).font = f(True, "000000")
                 for c in range(1, 14):
                     ws.cell(r, c).fill = LEVEL_FILL
                 r += 1
@@ -223,7 +223,7 @@ def build(partner):
     lg = wb.create_sheet("Events_Log", 2)
     lg.sheet_view.showGridLines = False
     lg["A1"] = "Events log (optional): trainings, meetings and other events with participants"
-    lg["A1"].font = f(True, "1F5C4D", 14)
+    lg["A1"].font = f(True, "000000", 14)
     lg["A2"] = ("Copy one line per event from your attendance sheets. Pick the indicator code that the event counts toward. "
                 "Youth = participants aged 18-35 (counted inside Female and Male). The Quarterly Return sheet picks these up automatically.")
     lg["A2"].font = f(italic=True, color="595959")

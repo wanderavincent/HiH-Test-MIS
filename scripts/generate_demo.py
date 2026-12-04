@@ -15,7 +15,7 @@ import random
 from hih import INDS, ROOT, expected, periods_between, q_end, q_index
 
 random.seed(42)
-FIRST, LAST = "2025-Q1", "2026-Q3"
+FIRST, LAST = "2025-Q2", "2026-Q3"
 QS = periods_between(FIRST, LAST)
 WWF, KT, RA, CI = "WWF-Kenya", "KWCA/TTWCA", "Rhino Ark", "CIFOR-ICRAF"
 
@@ -24,7 +24,7 @@ SUBMITTED = {
     WWF: set(QS),
     KT: set(QS) - {"2025-Q3", "2026-Q3"},
     RA: set(QS) - {"2025-Q4", "2026-Q3"},
-    CI: set(QS) - {"2025-Q1", "2026-Q3"},
+    CI: set(QS) - {"2025-Q2", "2026-Q3"},
 }
 COLS = ["period", "indicator_code", "landscape", "disagg_type", "disagg_value", "value", "partner", "source",
         "source_document", "reference", "submitted_on", "is_demo"]
@@ -70,7 +70,7 @@ def fmt(ind, x):
 
 
 PERF = [0.45, 0.7, 0.85, 0.95, 1.0, 1.0, 1.05, 1.15]
-FIRST_PARTNER_START = {CI: "2025-Q2"}
+FIRST_PARTNER_START = {CI: "2025-Q3"}
 
 
 def main():

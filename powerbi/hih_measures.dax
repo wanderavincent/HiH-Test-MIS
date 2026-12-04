@@ -84,10 +84,10 @@ CALCULATE ( SELECTEDVALUE ( Progress[status] ), Progress[period] = [Selected Per
 Status Colour =
 SWITCH (
     [Status Code],
-    "target_met", "#0AAC23",
-    "on_track",   "#0AAC23",
-    "watch",      "#FBB315",
-    "off_track",  "#DC3C3D",
+    "target_met", "#007932",
+    "on_track",   "#007932",
+    "watch",      "#F5D200",
+    "off_track",  "#DA1D52",
     "#8A918E"
 )
 
@@ -126,7 +126,7 @@ Return Completeness = AVERAGE ( Reporting[completeness] )
 Reporting Colour =
 VAR s = SELECTEDVALUE ( Reporting[status] )
 VAR c = SELECTEDVALUE ( Reporting[completeness], 0 )
-RETURN IF ( s = "Not submitted", "#DC3C3D", IF ( c >= 0.9, "#0AAC23", "#FBB315" ) )
+RETURN IF ( s = "Not submitted", "#DA1D52", IF ( c >= 0.9, "#007932", "#F5D200" ) )
 
 -- ---------- data freshness
 Last Return Received = MAX ( Values[submitted_on] )

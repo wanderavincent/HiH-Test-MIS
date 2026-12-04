@@ -150,10 +150,10 @@ R += [
 
 CONFIG = {
     "project": "Harmony in Habitat (EU)",
-    "start_date": "2025-01-01",      # ASSUMPTION: confirm contract start date
+    "start_date": "2025-04-01",      # confirmed by MEL lead, 4 Dec 2026
     "milestone_date": "2027-12-31",  # 2027 milestone
     "target_date": "2030-12-31",     # 2030 target
-    "youth_definition": "18-35 years",  # ASSUMPTION: Kenyan youth definition; confirm with donor
+    "youth_definition": "18-35 years",  # confirmed by MEL lead, 4 Dec 2026
     "status_rules": {"on_track": 0.90, "watch": 0.60},
     "partners": [WWF, KT, RA, CI],
 }

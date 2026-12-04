@@ -1,923 +1,749 @@
 period,indicator_code,landscape,disagg_type,disagg_value,value,partner,source,source_document,reference,submitted_on,is_demo
-2025-Q4,IMP-1,MAU,total,All,43.5,WWF-Kenya,demo,GIS / remote sensing,"2025-Q4 report, p.2",2026-02-01,Y
-2025-Q4,IMP-1,TSV,total,All,21.0,WWF-Kenya,demo,GIS / remote sensing,"2025-Q4 report, p.10",2026-01-16,Y
-2025-Q4,IMP-2,MAU,total,All,13.2,WWF-Kenya,demo,GIS / remote sensing,"2025-Q4 report, p.6",2026-02-01,Y
-2025-Q1,IMP-4,MAU,total,All,2,WWF-Kenya,demo,Narrative report,"2025-Q1 report, p.5",2025-04-30,Y
-2025-Q2,IMP-4,MAU,total,All,3,WWF-Kenya,demo,Narrative report,"2025-Q2 report, p.4",2025-07-27,Y
-2025-Q3,IMP-4,MAU,total,All,1,WWF-Kenya,demo,Narrative report,"2025-Q3 report, p.15",2025-10-10,Y
-2025-Q4,IMP-4,MAU,total,All,2,WWF-Kenya,demo,Narrative report,"2025-Q4 report, p.2",2026-01-11,Y
-2026-Q1,IMP-4,MAU,total,All,2,WWF-Kenya,demo,Narrative report,"2026-Q1 report, p.8",2026-04-16,Y
-2026-Q2,IMP-4,MAU,total,All,1,WWF-Kenya,demo,Narrative report,"2026-Q2 report, p.18",2026-07-28,Y
-2026-Q3,IMP-4,MAU,total,All,2,WWF-Kenya,demo,Narrative report,"2026-Q3 report, p.2",2026-10-26,Y
-2025-Q1,IMP-4,TSV,total,All,1,KWCA/TTWCA,demo,Narrative report,"2025-Q1 report, p.8",2025-05-01,Y
-2025-Q2,IMP-4,TSV,total,All,0,KWCA/TTWCA,demo,Narrative report,"2025-Q2 report, p.15",2025-07-16,Y
-2025-Q4,IMP-4,TSV,total,All,2,KWCA/TTWCA,demo,Narrative report,"2025-Q4 report, p.16",2026-01-27,Y
-2026-Q1,IMP-4,TSV,total,All,0,KWCA/TTWCA,demo,Narrative report,"2026-Q1 report, p.10",2026-05-04,Y
-2026-Q2,IMP-4,TSV,total,All,1,KWCA/TTWCA,demo,Narrative report,"2026-Q2 report, p.2",2026-08-02,Y
-2025-Q4,SO1-1,MAU,total,All,54.0,WWF-Kenya,demo,Survey or assessment report,"2025-Q4 report, p.15",2026-01-19,Y
-2025-Q4,SO1-1,TSV,total,All,47.0,WWF-Kenya,demo,Survey or assessment report,"2025-Q4 report, p.10",2026-01-13,Y
-2025-Q2,SO1-1.3,MAU,total,All,38.6,KWCA/TTWCA,demo,Narrative report,"2025-Q2 report, p.5",2025-07-11,Y
-2025-Q2,SO1-1.3,MAU,sex,Female,38.6,KWCA/TTWCA,demo,Narrative report,"2025-Q2 report, p.5",2025-07-11,Y
-2025-Q2,SO1-1.3,MAU,youth,Youth,15.8,KWCA/TTWCA,demo,Narrative report,"2025-Q2 report, p.5",2025-07-11,Y
-2025-Q4,SO1-1.3,MAU,total,All,40.6,KWCA/TTWCA,demo,Narrative report,"2025-Q4 report, p.13",2026-01-28,Y
-2025-Q4,SO1-1.3,MAU,sex,Female,40.6,KWCA/TTWCA,demo,Narrative report,"2025-Q4 report, p.13",2026-01-28,Y
-2025-Q4,SO1-1.3,MAU,youth,Youth,18.0,KWCA/TTWCA,demo,Narrative report,"2025-Q4 report, p.13",2026-01-28,Y
-2026-Q1,SO1-1.3,MAU,total,All,41.3,KWCA/TTWCA,demo,Narrative report,"2026-Q1 report, p.16",2026-04-26,Y
-2026-Q1,SO1-1.3,MAU,sex,Female,41.3,KWCA/TTWCA,demo,Narrative report,"2026-Q1 report, p.16",2026-04-26,Y
-2026-Q1,SO1-1.3,MAU,youth,Youth,18.9,KWCA/TTWCA,demo,Narrative report,"2026-Q1 report, p.16",2026-04-26,Y
-2026-Q2,SO1-1.3,MAU,total,All,42.0,KWCA/TTWCA,demo,Narrative report,"2026-Q2 report, p.4",2026-07-26,Y
-2026-Q2,SO1-1.3,MAU,sex,Female,42.0,KWCA/TTWCA,demo,Narrative report,"2026-Q2 report, p.4",2026-07-26,Y
-2026-Q2,SO1-1.3,MAU,youth,Youth,21.7,KWCA/TTWCA,demo,Narrative report,"2026-Q2 report, p.4",2026-07-26,Y
-2025-Q2,SO1-1.3,TSV,total,All,32.7,KWCA/TTWCA,demo,Narrative report,"2025-Q2 report, p.13",2025-07-27,Y
-2025-Q2,SO1-1.3,TSV,sex,Female,32.7,KWCA/TTWCA,demo,Narrative report,"2025-Q2 report, p.13",2025-07-27,Y
-2025-Q2,SO1-1.3,TSV,youth,Youth,10.6,KWCA/TTWCA,demo,Narrative report,"2025-Q2 report, p.13",2025-07-27,Y
-2025-Q4,SO1-1.3,TSV,total,All,34.3,KWCA/TTWCA,demo,Narrative report,"2025-Q4 report, p.9",2026-02-02,Y
-2025-Q4,SO1-1.3,TSV,sex,Female,34.3,KWCA/TTWCA,demo,Narrative report,"2025-Q4 report, p.9",2026-02-02,Y
-2025-Q4,SO1-1.3,TSV,youth,Youth,12.5,KWCA/TTWCA,demo,Narrative report,"2025-Q4 report, p.9",2026-02-02,Y
-2026-Q1,SO1-1.3,TSV,total,All,35.3,KWCA/TTWCA,demo,Narrative report,"2026-Q1 report, p.9",2026-05-06,Y
-2026-Q1,SO1-1.3,TSV,sex,Female,35.3,KWCA/TTWCA,demo,Narrative report,"2026-Q1 report, p.9",2026-05-06,Y
-2026-Q1,SO1-1.3,TSV,youth,Youth,13.9,KWCA/TTWCA,demo,Narrative report,"2026-Q1 report, p.9",2026-05-06,Y
-2026-Q2,SO1-1.3,TSV,total,All,36.0,KWCA/TTWCA,demo,Narrative report,"2026-Q2 report, p.13",2026-07-14,Y
-2026-Q2,SO1-1.3,TSV,sex,Female,36.0,KWCA/TTWCA,demo,Narrative report,"2026-Q2 report, p.13",2026-07-14,Y
-2026-Q2,SO1-1.3,TSV,youth,Youth,15.6,KWCA/TTWCA,demo,Narrative report,"2026-Q2 report, p.13",2026-07-14,Y
-2025-Q1,SO1-1.4,SOK,total,All,1249000,WWF-Kenya,demo,Financial report,"2025-Q1 report, p.10",2025-05-08,Y
-2025-Q2,SO1-1.4,SOK,total,All,1271000,WWF-Kenya,demo,Financial report,"2025-Q2 report, p.9",2025-07-30,Y
-2025-Q3,SO1-1.4,SOK,total,All,1014000,WWF-Kenya,demo,Financial report,"2025-Q3 report, p.12",2025-11-04,Y
-2025-Q4,SO1-1.4,SOK,total,All,1533000,WWF-Kenya,demo,Financial report,"2025-Q4 report, p.3",2026-01-16,Y
-2026-Q1,SO1-1.4,SOK,total,All,1178000,WWF-Kenya,demo,Financial report,"2026-Q1 report, p.3",2026-05-04,Y
-2026-Q2,SO1-1.4,SOK,total,All,992000,WWF-Kenya,demo,Financial report,"2026-Q2 report, p.12",2026-07-21,Y
-2026-Q3,SO1-1.4,SOK,total,All,1450000,WWF-Kenya,demo,Financial report,"2026-Q3 report, p.10",2026-10-11,Y
-2025-Q4,SO2-1,MAU,total,All,28.2,WWF-Kenya,demo,GIS / remote sensing,"2025-Q4 report, p.12",2026-01-15,Y
-2025-Q4,SO2-1,TSV,total,All,23.3,WWF-Kenya,demo,GIS / remote sensing,"2025-Q4 report, p.17",2026-01-21,Y
-2025-Q1,SO2-2,MAU,total,All,201,Rhino Ark,demo,Narrative report,"2025-Q1 report, p.15",2025-05-07,Y
-2025-Q2,SO2-2,MAU,total,All,186,Rhino Ark,demo,Narrative report,"2025-Q2 report, p.14",2025-07-20,Y
-2025-Q3,SO2-2,MAU,total,All,164,Rhino Ark,demo,Narrative report,"2025-Q3 report, p.9",2025-10-13,Y
-2026-Q1,SO2-2,MAU,total,All,328,Rhino Ark,demo,Narrative report,"2026-Q1 report, p.18",2026-04-24,Y
-2026-Q2,SO2-2,MAU,total,All,159,Rhino Ark,demo,Narrative report,"2026-Q2 report, p.4",2026-08-02,Y
-2025-Q1,SO2-2,TSV,total,All,3,KWCA/TTWCA,demo,Narrative report,"2025-Q1 report, p.3",2025-05-06,Y
-2025-Q2,SO2-2,TSV,total,All,2,KWCA/TTWCA,demo,Narrative report,"2025-Q2 report, p.5",2025-07-13,Y
-2025-Q4,SO2-2,TSV,total,All,4,KWCA/TTWCA,demo,Narrative report,"2025-Q4 report, p.7",2026-02-03,Y
-2026-Q1,SO2-2,TSV,total,All,1,KWCA/TTWCA,demo,Narrative report,"2026-Q1 report, p.15",2026-04-28,Y
-2026-Q2,SO2-2,TSV,total,All,2,KWCA/TTWCA,demo,Narrative report,"2026-Q2 report, p.4",2026-07-21,Y
-2025-Q4,SO2-3,MAU,total,All,58.0,WWF-Kenya,demo,Survey or assessment report,"2025-Q4 report, p.16",2026-01-25,Y
-2025-Q4,SO2-3,TSV,total,All,61.0,WWF-Kenya,demo,Survey or assessment report,"2025-Q4 report, p.10",2026-01-26,Y
-2025-Q4,SO2-4,MAU,total,All,-2.5,CIFOR-ICRAF,demo,GIS / remote sensing,"2025-Q4 report, p.5",2026-01-30,Y
-2025-Q4,SO2-4,TSV,total,All,-2.5,CIFOR-ICRAF,demo,GIS / remote sensing,"2025-Q4 report, p.10",2026-02-02,Y
-2025-Q4,SO3-1,MAU,total,All,49.2,WWF-Kenya,demo,Survey or assessment report,"2025-Q4 report, p.5",2026-01-18,Y
-2025-Q4,SO3-1,TSV,total,All,41.7,WWF-Kenya,demo,Survey or assessment report,"2025-Q4 report, p.15",2026-01-14,Y
-2025-Q2,SO3-2,MAU,total,All,5,CIFOR-ICRAF,demo,Attendance sheet,"2025-Q2 report, p.7",2025-07-26,Y
-2025-Q2,SO3-2,MAU,sex,Female,3,CIFOR-ICRAF,demo,Attendance sheet,"2025-Q2 report, p.7",2025-07-26,Y
-2025-Q2,SO3-2,MAU,sex,Male,2,CIFOR-ICRAF,demo,Attendance sheet,"2025-Q2 report, p.7",2025-07-26,Y
-2025-Q2,SO3-2,MAU,youth,Youth,2,CIFOR-ICRAF,demo,Attendance sheet,"2025-Q2 report, p.7",2025-07-26,Y
-2025-Q3,SO3-2,MAU,total,All,3,CIFOR-ICRAF,demo,Attendance sheet,"2025-Q3 report, p.2",2025-10-28,Y
-2025-Q3,SO3-2,MAU,sex,Female,2,CIFOR-ICRAF,demo,Attendance sheet,"2025-Q3 report, p.2",2025-10-28,Y
-2025-Q3,SO3-2,MAU,sex,Male,1,CIFOR-ICRAF,demo,Attendance sheet,"2025-Q3 report, p.2",2025-10-28,Y
-2025-Q3,SO3-2,MAU,youth,Youth,1,CIFOR-ICRAF,demo,Attendance sheet,"2025-Q3 report, p.2",2025-10-28,Y
-2025-Q4,SO3-2,MAU,total,All,2,CIFOR-ICRAF,demo,Attendance sheet,"2025-Q4 report, p.13",2026-02-06,Y
-2025-Q4,SO3-2,MAU,sex,Female,1,CIFOR-ICRAF,demo,Attendance sheet,"2025-Q4 report, p.13",2026-02-06,Y
-2025-Q4,SO3-2,MAU,sex,Male,1,CIFOR-ICRAF,demo,Attendance sheet,"2025-Q4 report, p.13",2026-02-06,Y
-2025-Q4,SO3-2,MAU,youth,Youth,1,CIFOR-ICRAF,demo,Attendance sheet,"2025-Q4 report, p.13",2026-02-06,Y
-2026-Q1,SO3-2,MAU,total,All,3,CIFOR-ICRAF,demo,Attendance sheet,"2026-Q1 report, p.9",2026-04-10,Y
-2026-Q1,SO3-2,MAU,sex,Female,2,CIFOR-ICRAF,demo,Attendance sheet,"2026-Q1 report, p.9",2026-04-10,Y
-2026-Q1,SO3-2,MAU,sex,Male,1,CIFOR-ICRAF,demo,Attendance sheet,"2026-Q1 report, p.9",2026-04-10,Y
-2026-Q1,SO3-2,MAU,youth,Youth,1,CIFOR-ICRAF,demo,Attendance sheet,"2026-Q1 report, p.9",2026-04-10,Y
-2026-Q2,SO3-2,MAU,total,All,3,CIFOR-ICRAF,demo,Attendance sheet,"2026-Q2 report, p.4",2026-07-11,Y
-2026-Q2,SO3-2,MAU,sex,Female,2,CIFOR-ICRAF,demo,Attendance sheet,"2026-Q2 report, p.4",2026-07-11,Y
-2026-Q2,SO3-2,MAU,sex,Male,1,CIFOR-ICRAF,demo,Attendance sheet,"2026-Q2 report, p.4",2026-07-11,Y
-2026-Q2,SO3-2,MAU,youth,Youth,1,CIFOR-ICRAF,demo,Attendance sheet,"2026-Q2 report, p.4",2026-07-11,Y
-2025-Q1,SO3-2,MAU,total,All,2,KWCA/TTWCA,demo,Attendance sheet,"2025-Q1 report, p.6",2025-04-13,Y
-2025-Q1,SO3-2,MAU,sex,Female,1,KWCA/TTWCA,demo,Attendance sheet,"2025-Q1 report, p.6",2025-04-13,Y
-2025-Q1,SO3-2,MAU,sex,Male,1,KWCA/TTWCA,demo,Attendance sheet,"2025-Q1 report, p.6",2025-04-13,Y
-2025-Q1,SO3-2,MAU,youth,Youth,1,KWCA/TTWCA,demo,Attendance sheet,"2025-Q1 report, p.6",2025-04-13,Y
-2025-Q2,SO3-2,MAU,total,All,2,KWCA/TTWCA,demo,Attendance sheet,"2025-Q2 report, p.7",2025-07-17,Y
-2025-Q2,SO3-2,MAU,sex,Female,1,KWCA/TTWCA,demo,Attendance sheet,"2025-Q2 report, p.7",2025-07-17,Y
-2025-Q2,SO3-2,MAU,sex,Male,1,KWCA/TTWCA,demo,Attendance sheet,"2025-Q2 report, p.7",2025-07-17,Y
-2025-Q2,SO3-2,MAU,youth,Youth,1,KWCA/TTWCA,demo,Attendance sheet,"2025-Q2 report, p.7",2025-07-17,Y
-2025-Q4,SO3-2,MAU,total,All,3,KWCA/TTWCA,demo,Attendance sheet,"2025-Q4 report, p.8",2026-02-07,Y
-2025-Q4,SO3-2,MAU,sex,Female,2,KWCA/TTWCA,demo,Attendance sheet,"2025-Q4 report, p.8",2026-02-07,Y
-2025-Q4,SO3-2,MAU,sex,Male,1,KWCA/TTWCA,demo,Attendance sheet,"2025-Q4 report, p.8",2026-02-07,Y
-2025-Q4,SO3-2,MAU,youth,Youth,1,KWCA/TTWCA,demo,Attendance sheet,"2025-Q4 report, p.8",2026-02-07,Y
-2026-Q1,SO3-2,MAU,total,All,2,KWCA/TTWCA,demo,Attendance sheet,"2026-Q1 report, p.8",2026-05-01,Y
-2026-Q1,SO3-2,MAU,sex,Female,1,KWCA/TTWCA,demo,Attendance sheet,"2026-Q1 report, p.8",2026-05-01,Y
-2026-Q1,SO3-2,MAU,sex,Male,1,KWCA/TTWCA,demo,Attendance sheet,"2026-Q1 report, p.8",2026-05-01,Y
-2026-Q1,SO3-2,MAU,youth,Youth,1,KWCA/TTWCA,demo,Attendance sheet,"2026-Q1 report, p.8",2026-05-01,Y
-2026-Q2,SO3-2,MAU,total,All,2,KWCA/TTWCA,demo,Attendance sheet,"2026-Q2 report, p.13",2026-07-23,Y
-2026-Q2,SO3-2,MAU,sex,Female,1,KWCA/TTWCA,demo,Attendance sheet,"2026-Q2 report, p.13",2026-07-23,Y
-2026-Q2,SO3-2,MAU,sex,Male,1,KWCA/TTWCA,demo,Attendance sheet,"2026-Q2 report, p.13",2026-07-23,Y
-2026-Q2,SO3-2,MAU,youth,Youth,1,KWCA/TTWCA,demo,Attendance sheet,"2026-Q2 report, p.13",2026-07-23,Y
-2025-Q2,SO3-2,TSV,total,All,6,CIFOR-ICRAF,demo,Attendance sheet,"2025-Q2 report, p.9",2025-07-16,Y
-2025-Q2,SO3-2,TSV,sex,Female,3,CIFOR-ICRAF,demo,Attendance sheet,"2025-Q2 report, p.9",2025-07-16,Y
-2025-Q2,SO3-2,TSV,sex,Male,3,CIFOR-ICRAF,demo,Attendance sheet,"2025-Q2 report, p.9",2025-07-16,Y
-2025-Q2,SO3-2,TSV,youth,Youth,3,CIFOR-ICRAF,demo,Attendance sheet,"2025-Q2 report, p.9",2025-07-16,Y
-2025-Q3,SO3-2,TSV,total,All,3,CIFOR-ICRAF,demo,Attendance sheet,"2025-Q3 report, p.9",2025-10-27,Y
-2025-Q3,SO3-2,TSV,sex,Female,2,CIFOR-ICRAF,demo,Attendance sheet,"2025-Q3 report, p.9",2025-10-27,Y
-2025-Q3,SO3-2,TSV,sex,Male,1,CIFOR-ICRAF,demo,Attendance sheet,"2025-Q3 report, p.9",2025-10-27,Y
-2025-Q3,SO3-2,TSV,youth,Youth,1,CIFOR-ICRAF,demo,Attendance sheet,"2025-Q3 report, p.9",2025-10-27,Y
-2025-Q4,SO3-2,TSV,total,All,3,CIFOR-ICRAF,demo,Attendance sheet,"2025-Q4 report, p.3",2026-01-16,Y
-2025-Q4,SO3-2,TSV,sex,Female,2,CIFOR-ICRAF,demo,Attendance sheet,"2025-Q4 report, p.3",2026-01-16,Y
-2025-Q4,SO3-2,TSV,sex,Male,1,CIFOR-ICRAF,demo,Attendance sheet,"2025-Q4 report, p.3",2026-01-16,Y
-2025-Q4,SO3-2,TSV,youth,Youth,1,CIFOR-ICRAF,demo,Attendance sheet,"2025-Q4 report, p.3",2026-01-16,Y
-2026-Q1,SO3-2,TSV,total,All,4,CIFOR-ICRAF,demo,Attendance sheet,"2026-Q1 report, p.12",2026-04-11,Y
-2026-Q1,SO3-2,TSV,sex,Female,2,CIFOR-ICRAF,demo,Attendance sheet,"2026-Q1 report, p.12",2026-04-11,Y
-2026-Q1,SO3-2,TSV,sex,Male,2,CIFOR-ICRAF,demo,Attendance sheet,"2026-Q1 report, p.12",2026-04-11,Y
-2026-Q1,SO3-2,TSV,youth,Youth,2,CIFOR-ICRAF,demo,Attendance sheet,"2026-Q1 report, p.12",2026-04-11,Y
-2026-Q2,SO3-2,TSV,total,All,4,CIFOR-ICRAF,demo,Attendance sheet,"2026-Q2 report, p.17",2026-07-15,Y
-2026-Q2,SO3-2,TSV,sex,Female,2,CIFOR-ICRAF,demo,Attendance sheet,"2026-Q2 report, p.17",2026-07-15,Y
-2026-Q2,SO3-2,TSV,sex,Male,2,CIFOR-ICRAF,demo,Attendance sheet,"2026-Q2 report, p.17",2026-07-15,Y
-2026-Q2,SO3-2,TSV,youth,Youth,2,CIFOR-ICRAF,demo,Attendance sheet,"2026-Q2 report, p.17",2026-07-15,Y
-2025-Q1,SO3-2,TSV,total,All,2,KWCA/TTWCA,demo,Attendance sheet,"2025-Q1 report, p.17",2025-04-16,Y
-2025-Q1,SO3-2,TSV,sex,Female,1,KWCA/TTWCA,demo,Attendance sheet,"2025-Q1 report, p.17",2025-04-16,Y
-2025-Q1,SO3-2,TSV,sex,Male,1,KWCA/TTWCA,demo,Attendance sheet,"2025-Q1 report, p.17",2025-04-16,Y
-2025-Q1,SO3-2,TSV,youth,Youth,1,KWCA/TTWCA,demo,Attendance sheet,"2025-Q1 report, p.17",2025-04-16,Y
-2025-Q2,SO3-2,TSV,total,All,2,KWCA/TTWCA,demo,Attendance sheet,"2025-Q2 report, p.8",2025-07-12,Y
-2025-Q2,SO3-2,TSV,sex,Female,1,KWCA/TTWCA,demo,Attendance sheet,"2025-Q2 report, p.8",2025-07-12,Y
-2025-Q2,SO3-2,TSV,sex,Male,1,KWCA/TTWCA,demo,Attendance sheet,"2025-Q2 report, p.8",2025-07-12,Y
-2025-Q2,SO3-2,TSV,youth,Youth,1,KWCA/TTWCA,demo,Attendance sheet,"2025-Q2 report, p.8",2025-07-12,Y
-2025-Q4,SO3-2,TSV,total,All,4,KWCA/TTWCA,demo,Attendance sheet,"2025-Q4 report, p.15",2026-01-22,Y
-2025-Q4,SO3-2,TSV,sex,Female,2,KWCA/TTWCA,demo,Attendance sheet,"2025-Q4 report, p.15",2026-01-22,Y
-2025-Q4,SO3-2,TSV,sex,Male,2,KWCA/TTWCA,demo,Attendance sheet,"2025-Q4 report, p.15",2026-01-22,Y
-2025-Q4,SO3-2,TSV,youth,Youth,2,KWCA/TTWCA,demo,Attendance sheet,"2025-Q4 report, p.15",2026-01-22,Y
-2026-Q1,SO3-2,TSV,total,All,3,KWCA/TTWCA,demo,Attendance sheet,"2026-Q1 report, p.5",2026-04-10,Y
-2026-Q1,SO3-2,TSV,sex,Female,2,KWCA/TTWCA,demo,Attendance sheet,"2026-Q1 report, p.5",2026-04-10,Y
-2026-Q1,SO3-2,TSV,sex,Male,1,KWCA/TTWCA,demo,Attendance sheet,"2026-Q1 report, p.5",2026-04-10,Y
-2026-Q1,SO3-2,TSV,youth,Youth,1,KWCA/TTWCA,demo,Attendance sheet,"2026-Q1 report, p.5",2026-04-10,Y
-2026-Q2,SO3-2,TSV,total,All,2,KWCA/TTWCA,demo,Attendance sheet,"2026-Q2 report, p.5",2026-07-16,Y
-2026-Q2,SO3-2,TSV,sex,Female,1,KWCA/TTWCA,demo,Attendance sheet,"2026-Q2 report, p.5",2026-07-16,Y
-2026-Q2,SO3-2,TSV,sex,Male,1,KWCA/TTWCA,demo,Attendance sheet,"2026-Q2 report, p.5",2026-07-16,Y
-2026-Q2,SO3-2,TSV,youth,Youth,1,KWCA/TTWCA,demo,Attendance sheet,"2026-Q2 report, p.5",2026-07-16,Y
-2025-Q2,SO3-3,MAU,total,All,219000,CIFOR-ICRAF,demo,Financial report,"2025-Q2 report, p.2",2025-07-11,Y
-2025-Q3,SO3-3,MAU,total,All,140000,CIFOR-ICRAF,demo,Financial report,"2025-Q3 report, p.9",2025-10-14,Y
-2025-Q4,SO3-3,MAU,total,All,95000,CIFOR-ICRAF,demo,Financial report,"2025-Q4 report, p.15",2026-01-24,Y
-2026-Q1,SO3-3,MAU,total,All,141000,CIFOR-ICRAF,demo,Financial report,"2026-Q1 report, p.17",2026-04-15,Y
-2026-Q2,SO3-3,MAU,total,All,93000,CIFOR-ICRAF,demo,Financial report,"2026-Q2 report, p.14",2026-08-06,Y
-2025-Q1,SO3-3,MAU,total,All,73000,WWF-Kenya,demo,Financial report,"2025-Q1 report, p.3",2025-04-14,Y
-2025-Q2,SO3-3,MAU,total,All,73000,WWF-Kenya,demo,Financial report,"2025-Q2 report, p.14",2025-07-09,Y
-2025-Q3,SO3-3,MAU,total,All,93000,WWF-Kenya,demo,Financial report,"2025-Q3 report, p.14",2025-10-17,Y
-2025-Q4,SO3-3,MAU,total,All,64000,WWF-Kenya,demo,Financial report,"2025-Q4 report, p.16",2026-01-18,Y
-2026-Q1,SO3-3,MAU,total,All,93000,WWF-Kenya,demo,Financial report,"2026-Q1 report, p.15",2026-05-01,Y
-2026-Q2,SO3-3,MAU,total,All,63000,WWF-Kenya,demo,Financial report,"2026-Q2 report, p.17",2026-07-13,Y
-2026-Q3,SO3-3,MAU,total,All,45000,WWF-Kenya,demo,Financial report,"2026-Q3 report, p.8",2026-10-18,Y
-2025-Q2,SO3-3,TSV,total,All,235000,CIFOR-ICRAF,demo,Financial report,"2025-Q2 report, p.8",2025-07-10,Y
-2025-Q3,SO3-3,TSV,total,All,150000,CIFOR-ICRAF,demo,Financial report,"2025-Q3 report, p.3",2025-11-01,Y
-2025-Q4,SO3-3,TSV,total,All,102000,CIFOR-ICRAF,demo,Financial report,"2025-Q4 report, p.12",2026-01-10,Y
-2026-Q1,SO3-3,TSV,total,All,151000,CIFOR-ICRAF,demo,Financial report,"2026-Q1 report, p.3",2026-04-27,Y
-2026-Q2,SO3-3,TSV,total,All,101000,CIFOR-ICRAF,demo,Financial report,"2026-Q2 report, p.17",2026-07-25,Y
-2025-Q1,SO3-3,TSV,total,All,78000,WWF-Kenya,demo,Financial report,"2025-Q1 report, p.18",2025-04-14,Y
-2025-Q2,SO3-3,TSV,total,All,79000,WWF-Kenya,demo,Financial report,"2025-Q2 report, p.3",2025-07-25,Y
-2025-Q3,SO3-3,TSV,total,All,100000,WWF-Kenya,demo,Financial report,"2025-Q3 report, p.4",2025-11-05,Y
-2025-Q4,SO3-3,TSV,total,All,68000,WWF-Kenya,demo,Financial report,"2025-Q4 report, p.7",2026-01-11,Y
-2026-Q1,SO3-3,TSV,total,All,100000,WWF-Kenya,demo,Financial report,"2026-Q1 report, p.4",2026-04-30,Y
-2026-Q2,SO3-3,TSV,total,All,67000,WWF-Kenya,demo,Financial report,"2026-Q2 report, p.9",2026-07-21,Y
-2026-Q3,SO3-3,TSV,total,All,49000,WWF-Kenya,demo,Financial report,"2026-Q3 report, p.5",2026-11-06,Y
-2025-Q1,O1.1-1,MAU,total,All,1,KWCA/TTWCA,demo,Narrative report,"2025-Q1 report, p.6",2025-04-30,Y
-2025-Q2,O1.1-1,MAU,total,All,0,KWCA/TTWCA,demo,Narrative report,"2025-Q2 report, p.11",2025-07-23,Y
-2025-Q4,O1.1-1,MAU,total,All,1,KWCA/TTWCA,demo,Narrative report,"2025-Q4 report, p.12",2026-02-07,Y
-2026-Q1,O1.1-1,MAU,total,All,1,KWCA/TTWCA,demo,Narrative report,"2026-Q1 report, p.4",2026-04-09,Y
-2026-Q2,O1.1-1,MAU,total,All,0,KWCA/TTWCA,demo,Narrative report,"2026-Q2 report, p.16",2026-07-28,Y
-2025-Q1,O1.1-1,TSV,total,All,0,KWCA/TTWCA,demo,Narrative report,"2025-Q1 report, p.5",2025-04-11,Y
-2025-Q2,O1.1-1,TSV,total,All,1,KWCA/TTWCA,demo,Narrative report,"2025-Q2 report, p.8",2025-07-25,Y
-2025-Q4,O1.1-1,TSV,total,All,1,KWCA/TTWCA,demo,Narrative report,"2025-Q4 report, p.10",2026-01-13,Y
-2026-Q1,O1.1-1,TSV,total,All,0,KWCA/TTWCA,demo,Narrative report,"2026-Q1 report, p.13",2026-05-07,Y
-2026-Q2,O1.1-1,TSV,total,All,1,KWCA/TTWCA,demo,Narrative report,"2026-Q2 report, p.4",2026-08-06,Y
-2025-Q1,O1.1-2,MAU,total,All,6,KWCA/TTWCA,demo,Attendance sheet,"2025-Q1 report, p.6",2025-04-17,Y
-2025-Q1,O1.1-2,MAU,sex,Female,3,KWCA/TTWCA,demo,Attendance sheet,"2025-Q1 report, p.6",2025-04-17,Y
-2025-Q1,O1.1-2,MAU,sex,Male,3,KWCA/TTWCA,demo,Attendance sheet,"2025-Q1 report, p.6",2025-04-17,Y
-2025-Q1,O1.1-2,MAU,youth,Youth,3,KWCA/TTWCA,demo,Attendance sheet,"2025-Q1 report, p.6",2025-04-17,Y
-2025-Q2,O1.1-2,MAU,total,All,6,KWCA/TTWCA,demo,Attendance sheet,"2025-Q2 report, p.6",2025-07-17,Y
-2025-Q2,O1.1-2,MAU,sex,Female,2,KWCA/TTWCA,demo,Attendance sheet,"2025-Q2 report, p.6",2025-07-17,Y
-2025-Q2,O1.1-2,MAU,sex,Male,4,KWCA/TTWCA,demo,Attendance sheet,"2025-Q2 report, p.6",2025-07-17,Y
-2025-Q2,O1.1-2,MAU,youth,Youth,3,KWCA/TTWCA,demo,Attendance sheet,"2025-Q2 report, p.6",2025-07-17,Y
-2025-Q4,O1.1-2,MAU,total,All,13,KWCA/TTWCA,demo,Attendance sheet,"2025-Q4 report, p.12",2026-01-15,Y
-2025-Q4,O1.1-2,MAU,sex,Female,6,KWCA/TTWCA,demo,Attendance sheet,"2025-Q4 report, p.12",2026-01-15,Y
-2025-Q4,O1.1-2,MAU,sex,Male,7,KWCA/TTWCA,demo,Attendance sheet,"2025-Q4 report, p.12",2026-01-15,Y
-2025-Q4,O1.1-2,MAU,youth,Youth,6,KWCA/TTWCA,demo,Attendance sheet,"2025-Q4 report, p.12",2026-01-15,Y
-2026-Q1,O1.1-2,MAU,total,All,4,KWCA/TTWCA,demo,Attendance sheet,"2026-Q1 report, p.18",2026-04-24,Y
-2026-Q1,O1.1-2,MAU,sex,Female,2,KWCA/TTWCA,demo,Attendance sheet,"2026-Q1 report, p.18",2026-04-24,Y
-2026-Q1,O1.1-2,MAU,sex,Male,2,KWCA/TTWCA,demo,Attendance sheet,"2026-Q1 report, p.18",2026-04-24,Y
-2026-Q1,O1.1-2,MAU,youth,Youth,2,KWCA/TTWCA,demo,Attendance sheet,"2026-Q1 report, p.18",2026-04-24,Y
-2026-Q2,O1.1-2,MAU,total,All,9,KWCA/TTWCA,demo,Attendance sheet,"2026-Q2 report, p.3",2026-07-11,Y
-2026-Q2,O1.1-2,MAU,sex,Female,4,KWCA/TTWCA,demo,Attendance sheet,"2026-Q2 report, p.3",2026-07-11,Y
-2026-Q2,O1.1-2,MAU,sex,Male,5,KWCA/TTWCA,demo,Attendance sheet,"2026-Q2 report, p.3",2026-07-11,Y
-2026-Q2,O1.1-2,MAU,youth,Youth,5,KWCA/TTWCA,demo,Attendance sheet,"2026-Q2 report, p.3",2026-07-11,Y
-2025-Q1,O1.1-2,TSV,total,All,6,KWCA/TTWCA,demo,Attendance sheet,"2025-Q1 report, p.3",2025-04-09,Y
-2025-Q1,O1.1-2,TSV,sex,Female,3,KWCA/TTWCA,demo,Attendance sheet,"2025-Q1 report, p.3",2025-04-09,Y
-2025-Q1,O1.1-2,TSV,sex,Male,3,KWCA/TTWCA,demo,Attendance sheet,"2025-Q1 report, p.3",2025-04-09,Y
-2025-Q1,O1.1-2,TSV,youth,Youth,3,KWCA/TTWCA,demo,Attendance sheet,"2025-Q1 report, p.3",2025-04-09,Y
-2025-Q2,O1.1-2,TSV,total,All,6,KWCA/TTWCA,demo,Attendance sheet,"2025-Q2 report, p.10",2025-07-14,Y
-2025-Q2,O1.1-2,TSV,sex,Female,3,KWCA/TTWCA,demo,Attendance sheet,"2025-Q2 report, p.10",2025-07-14,Y
-2025-Q2,O1.1-2,TSV,sex,Male,3,KWCA/TTWCA,demo,Attendance sheet,"2025-Q2 report, p.10",2025-07-14,Y
-2025-Q2,O1.1-2,TSV,youth,Youth,3,KWCA/TTWCA,demo,Attendance sheet,"2025-Q2 report, p.10",2025-07-14,Y
-2025-Q4,O1.1-2,TSV,total,All,12,KWCA/TTWCA,demo,Attendance sheet,"2025-Q4 report, p.15",2026-01-26,Y
-2025-Q4,O1.1-2,TSV,sex,Female,6,KWCA/TTWCA,demo,Attendance sheet,"2025-Q4 report, p.15",2026-01-26,Y
-2025-Q4,O1.1-2,TSV,sex,Male,6,KWCA/TTWCA,demo,Attendance sheet,"2025-Q4 report, p.15",2026-01-26,Y
-2025-Q4,O1.1-2,TSV,youth,Youth,6,KWCA/TTWCA,demo,Attendance sheet,"2025-Q4 report, p.15",2026-01-26,Y
-2026-Q1,O1.1-2,TSV,total,All,3,KWCA/TTWCA,demo,Attendance sheet,"2026-Q1 report, p.6",2026-04-26,Y
-2026-Q1,O1.1-2,TSV,sex,Female,1,KWCA/TTWCA,demo,Attendance sheet,"2026-Q1 report, p.6",2026-04-26,Y
-2026-Q1,O1.1-2,TSV,sex,Male,2,KWCA/TTWCA,demo,Attendance sheet,"2026-Q1 report, p.6",2026-04-26,Y
-2026-Q1,O1.1-2,TSV,youth,Youth,1,KWCA/TTWCA,demo,Attendance sheet,"2026-Q1 report, p.6",2026-04-26,Y
-2026-Q2,O1.1-2,TSV,total,All,9,KWCA/TTWCA,demo,Attendance sheet,"2026-Q2 report, p.6",2026-07-22,Y
-2026-Q2,O1.1-2,TSV,sex,Female,4,KWCA/TTWCA,demo,Attendance sheet,"2026-Q2 report, p.6",2026-07-22,Y
-2026-Q2,O1.1-2,TSV,sex,Male,5,KWCA/TTWCA,demo,Attendance sheet,"2026-Q2 report, p.6",2026-07-22,Y
-2026-Q2,O1.1-2,TSV,youth,Youth,4,KWCA/TTWCA,demo,Attendance sheet,"2026-Q2 report, p.6",2026-07-22,Y
-2025-Q1,O1.1-3,MAU,total,All,83,KWCA/TTWCA,demo,Attendance sheet,"2025-Q1 report, p.6",2025-05-08,Y
-2025-Q1,O1.1-3,MAU,sex,Female,42,KWCA/TTWCA,demo,Attendance sheet,"2025-Q1 report, p.6",2025-05-08,Y
-2025-Q1,O1.1-3,MAU,sex,Male,41,KWCA/TTWCA,demo,Attendance sheet,"2025-Q1 report, p.6",2025-05-08,Y
-2025-Q1,O1.1-3,MAU,youth,Youth,44,KWCA/TTWCA,demo,Attendance sheet,"2025-Q1 report, p.6",2025-05-08,Y
-2025-Q2,O1.1-3,MAU,total,All,68,KWCA/TTWCA,demo,Attendance sheet,"2025-Q2 report, p.7",2025-08-06,Y
-2025-Q2,O1.1-3,MAU,sex,Female,35,KWCA/TTWCA,demo,Attendance sheet,"2025-Q2 report, p.7",2025-08-06,Y
-2025-Q2,O1.1-3,MAU,sex,Male,33,KWCA/TTWCA,demo,Attendance sheet,"2025-Q2 report, p.7",2025-08-06,Y
-2025-Q2,O1.1-3,MAU,youth,Youth,35,KWCA/TTWCA,demo,Attendance sheet,"2025-Q2 report, p.7",2025-08-06,Y
-2025-Q4,O1.1-3,MAU,total,All,179,KWCA/TTWCA,demo,Attendance sheet,"2025-Q4 report, p.12",2026-02-03,Y
-2025-Q4,O1.1-3,MAU,sex,Female,84,KWCA/TTWCA,demo,Attendance sheet,"2025-Q4 report, p.12",2026-02-03,Y
-2025-Q4,O1.1-3,MAU,sex,Male,95,KWCA/TTWCA,demo,Attendance sheet,"2025-Q4 report, p.12",2026-02-03,Y
-2025-Q4,O1.1-3,MAU,youth,Youth,81,KWCA/TTWCA,demo,Attendance sheet,"2025-Q4 report, p.12",2026-02-03,Y
-2026-Q1,O1.1-3,MAU,total,All,81,KWCA/TTWCA,demo,Attendance sheet,"2026-Q1 report, p.9",2026-04-17,Y
-2026-Q1,O1.1-3,MAU,sex,Female,42,KWCA/TTWCA,demo,Attendance sheet,"2026-Q1 report, p.9",2026-04-17,Y
-2026-Q1,O1.1-3,MAU,sex,Male,39,KWCA/TTWCA,demo,Attendance sheet,"2026-Q1 report, p.9",2026-04-17,Y
-2026-Q1,O1.1-3,MAU,youth,Youth,42,KWCA/TTWCA,demo,Attendance sheet,"2026-Q1 report, p.9",2026-04-17,Y
-2026-Q2,O1.1-3,MAU,total,All,64,KWCA/TTWCA,demo,Attendance sheet,"2026-Q2 report, p.14",2026-08-05,Y
-2026-Q2,O1.1-3,MAU,sex,Female,29,KWCA/TTWCA,demo,Attendance sheet,"2026-Q2 report, p.14",2026-08-05,Y
-2026-Q2,O1.1-3,MAU,sex,Male,35,KWCA/TTWCA,demo,Attendance sheet,"2026-Q2 report, p.14",2026-08-05,Y
-2026-Q2,O1.1-3,MAU,youth,Youth,32,KWCA/TTWCA,demo,Attendance sheet,"2026-Q2 report, p.14",2026-08-05,Y
-2025-Q1,O1.1-3,TSV,total,All,99,KWCA/TTWCA,demo,Attendance sheet,"2025-Q1 report, p.8",2025-05-05,Y
-2025-Q1,O1.1-3,TSV,sex,Female,44,KWCA/TTWCA,demo,Attendance sheet,"2025-Q1 report, p.8",2025-05-05,Y
-2025-Q1,O1.1-3,TSV,sex,Male,55,KWCA/TTWCA,demo,Attendance sheet,"2025-Q1 report, p.8",2025-05-05,Y
-2025-Q1,O1.1-3,TSV,youth,Youth,48,KWCA/TTWCA,demo,Attendance sheet,"2025-Q1 report, p.8",2025-05-05,Y
-2025-Q2,O1.1-3,TSV,total,All,80,KWCA/TTWCA,demo,Attendance sheet,"2025-Q2 report, p.9",2025-07-16,Y
-2025-Q2,O1.1-3,TSV,sex,Female,41,KWCA/TTWCA,demo,Attendance sheet,"2025-Q2 report, p.9",2025-07-16,Y
-2025-Q2,O1.1-3,TSV,sex,Male,39,KWCA/TTWCA,demo,Attendance sheet,"2025-Q2 report, p.9",2025-07-16,Y
-2025-Q2,O1.1-3,TSV,youth,Youth,38,KWCA/TTWCA,demo,Attendance sheet,"2025-Q2 report, p.9",2025-07-16,Y
-2025-Q4,O1.1-3,TSV,total,All,213,KWCA/TTWCA,demo,Attendance sheet,"2025-Q4 report, p.12",2026-01-17,Y
-2025-Q4,O1.1-3,TSV,sex,Female,94,KWCA/TTWCA,demo,Attendance sheet,"2025-Q4 report, p.12",2026-01-17,Y
-2025-Q4,O1.1-3,TSV,sex,Male,119,KWCA/TTWCA,demo,Attendance sheet,"2025-Q4 report, p.12",2026-01-17,Y
-2025-Q4,O1.1-3,TSV,youth,Youth,97,KWCA/TTWCA,demo,Attendance sheet,"2025-Q4 report, p.12",2026-01-17,Y
-2026-Q1,O1.1-3,TSV,total,All,96,KWCA/TTWCA,demo,Attendance sheet,"2026-Q1 report, p.10",2026-04-20,Y
-2026-Q1,O1.1-3,TSV,sex,Female,49,KWCA/TTWCA,demo,Attendance sheet,"2026-Q1 report, p.10",2026-04-20,Y
-2026-Q1,O1.1-3,TSV,sex,Male,47,KWCA/TTWCA,demo,Attendance sheet,"2026-Q1 report, p.10",2026-04-20,Y
-2026-Q1,O1.1-3,TSV,youth,Youth,51,KWCA/TTWCA,demo,Attendance sheet,"2026-Q1 report, p.10",2026-04-20,Y
-2026-Q2,O1.1-3,TSV,total,All,76,KWCA/TTWCA,demo,Attendance sheet,"2026-Q2 report, p.12",2026-07-09,Y
-2026-Q2,O1.1-3,TSV,sex,Female,37,KWCA/TTWCA,demo,Attendance sheet,"2026-Q2 report, p.12",2026-07-09,Y
-2026-Q2,O1.1-3,TSV,sex,Male,39,KWCA/TTWCA,demo,Attendance sheet,"2026-Q2 report, p.12",2026-07-09,Y
-2026-Q2,O1.1-3,TSV,youth,Youth,36,KWCA/TTWCA,demo,Attendance sheet,"2026-Q2 report, p.12",2026-07-09,Y
-2025-Q1,O1.2-1,SOK,total,All,0,WWF-Kenya,demo,Narrative report,"2025-Q1 report, p.18",2025-04-12,Y
-2025-Q2,O1.2-1,SOK,total,All,0,WWF-Kenya,demo,Narrative report,"2025-Q2 report, p.14",2025-08-06,Y
-2025-Q3,O1.2-1,SOK,total,All,0,WWF-Kenya,demo,Narrative report,"2025-Q3 report, p.8",2025-10-17,Y
-2025-Q4,O1.2-1,SOK,total,All,0,WWF-Kenya,demo,Narrative report,"2025-Q4 report, p.3",2026-01-31,Y
-2026-Q1,O1.2-1,SOK,total,All,0,WWF-Kenya,demo,Narrative report,"2026-Q1 report, p.15",2026-04-09,Y
-2026-Q2,O1.2-1,SOK,total,All,0,WWF-Kenya,demo,Narrative report,"2026-Q2 report, p.18",2026-08-07,Y
-2026-Q3,O1.2-1,SOK,total,All,0,WWF-Kenya,demo,Narrative report,"2026-Q3 report, p.8",2026-10-20,Y
-2025-Q1,O1.2-1,SOK,total,All,0,KWCA/TTWCA,demo,Narrative report,"2025-Q1 report, p.15",2025-04-11,Y
-2025-Q2,O1.2-1,SOK,total,All,0,KWCA/TTWCA,demo,Narrative report,"2025-Q2 report, p.12",2025-07-28,Y
-2025-Q4,O1.2-1,SOK,total,All,0,KWCA/TTWCA,demo,Narrative report,"2025-Q4 report, p.12",2026-01-30,Y
-2026-Q1,O1.2-1,SOK,total,All,0,KWCA/TTWCA,demo,Narrative report,"2026-Q1 report, p.5",2026-05-02,Y
-2026-Q2,O1.2-1,SOK,total,All,0,KWCA/TTWCA,demo,Narrative report,"2026-Q2 report, p.11",2026-07-25,Y
-2025-Q1,O1.2-2,SOK,total,All,1,WWF-Kenya,demo,Narrative report,"2025-Q1 report, p.11",2025-04-21,Y
-2025-Q2,O1.2-2,SOK,total,All,1,WWF-Kenya,demo,Narrative report,"2025-Q2 report, p.2",2025-07-18,Y
-2025-Q3,O1.2-2,SOK,total,All,1,WWF-Kenya,demo,Narrative report,"2025-Q3 report, p.11",2025-10-15,Y
-2025-Q4,O1.2-2,SOK,total,All,1,WWF-Kenya,demo,Narrative report,"2025-Q4 report, p.15",2026-02-03,Y
-2026-Q1,O1.2-2,SOK,total,All,0,WWF-Kenya,demo,Narrative report,"2026-Q1 report, p.12",2026-04-23,Y
-2026-Q2,O1.2-2,SOK,total,All,2,WWF-Kenya,demo,Narrative report,"2026-Q2 report, p.16",2026-07-23,Y
-2026-Q3,O1.2-2,SOK,total,All,0,WWF-Kenya,demo,Narrative report,"2026-Q3 report, p.8",2026-10-25,Y
-2025-Q1,O1.2-2,SOK,total,All,1,KWCA/TTWCA,demo,Narrative report,"2025-Q1 report, p.17",2025-05-04,Y
-2025-Q2,O1.2-2,SOK,total,All,0,KWCA/TTWCA,demo,Narrative report,"2025-Q2 report, p.7",2025-07-30,Y
-2025-Q4,O1.2-2,SOK,total,All,1,KWCA/TTWCA,demo,Narrative report,"2025-Q4 report, p.4",2026-01-18,Y
-2026-Q1,O1.2-2,SOK,total,All,1,KWCA/TTWCA,demo,Narrative report,"2026-Q1 report, p.18",2026-04-30,Y
-2026-Q2,O1.2-2,SOK,total,All,1,KWCA/TTWCA,demo,Narrative report,"2026-Q2 report, p.12",2026-07-11,Y
-2025-Q2,O1.2-3,SOK,total,All,33.3,WWF-Kenya,demo,Narrative report,"2025-Q2 report, p.11",2025-07-16,Y
-2025-Q2,O1.2-3,SOK,sex,Female,33.3,WWF-Kenya,demo,Narrative report,"2025-Q2 report, p.11",2025-07-16,Y
-2025-Q2,O1.2-3,SOK,youth,Youth,12.8,WWF-Kenya,demo,Narrative report,"2025-Q2 report, p.11",2025-07-16,Y
-2025-Q3,O1.2-3,SOK,total,All,34.2,WWF-Kenya,demo,Narrative report,"2025-Q3 report, p.3",2025-10-16,Y
-2025-Q3,O1.2-3,SOK,sex,Female,34.2,WWF-Kenya,demo,Narrative report,"2025-Q3 report, p.3",2025-10-16,Y
-2025-Q3,O1.2-3,SOK,youth,Youth,13.2,WWF-Kenya,demo,Narrative report,"2025-Q3 report, p.3",2025-10-16,Y
-2025-Q4,O1.2-3,SOK,total,All,35.3,WWF-Kenya,demo,Narrative report,"2025-Q4 report, p.4",2026-01-23,Y
-2025-Q4,O1.2-3,SOK,sex,Female,35.3,WWF-Kenya,demo,Narrative report,"2025-Q4 report, p.4",2026-01-23,Y
-2025-Q4,O1.2-3,SOK,youth,Youth,15.4,WWF-Kenya,demo,Narrative report,"2025-Q4 report, p.4",2026-01-23,Y
-2026-Q1,O1.2-3,SOK,total,All,35.5,WWF-Kenya,demo,Narrative report,"2026-Q1 report, p.8",2026-05-01,Y
-2026-Q1,O1.2-3,SOK,sex,Female,35.5,WWF-Kenya,demo,Narrative report,"2026-Q1 report, p.8",2026-05-01,Y
-2026-Q1,O1.2-3,SOK,youth,Youth,16.8,WWF-Kenya,demo,Narrative report,"2026-Q1 report, p.8",2026-05-01,Y
-2026-Q2,O1.2-3,SOK,total,All,36.7,WWF-Kenya,demo,Narrative report,"2026-Q2 report, p.9",2026-07-13,Y
-2026-Q2,O1.2-3,SOK,sex,Female,36.7,WWF-Kenya,demo,Narrative report,"2026-Q2 report, p.9",2026-07-13,Y
-2026-Q2,O1.2-3,SOK,youth,Youth,18.0,WWF-Kenya,demo,Narrative report,"2026-Q2 report, p.9",2026-07-13,Y
-2026-Q3,O1.2-3,SOK,total,All,37.6,WWF-Kenya,demo,Narrative report,"2026-Q3 report, p.5",2026-11-02,Y
-2026-Q3,O1.2-3,SOK,sex,Female,37.6,WWF-Kenya,demo,Narrative report,"2026-Q3 report, p.5",2026-11-02,Y
-2026-Q3,O1.2-3,SOK,youth,Youth,18.6,WWF-Kenya,demo,Narrative report,"2026-Q3 report, p.5",2026-11-02,Y
-2025-Q1,O1.3-1,MAU,total,All,25,KWCA/TTWCA,demo,Attendance sheet,"2025-Q1 report, p.16",2025-04-28,Y
-2025-Q1,O1.3-1,MAU,sex,Female,14,KWCA/TTWCA,demo,Attendance sheet,"2025-Q1 report, p.16",2025-04-28,Y
-2025-Q1,O1.3-1,MAU,sex,Male,11,KWCA/TTWCA,demo,Attendance sheet,"2025-Q1 report, p.16",2025-04-28,Y
-2025-Q1,O1.3-1,MAU,youth,Youth,10,KWCA/TTWCA,demo,Attendance sheet,"2025-Q1 report, p.16",2025-04-28,Y
-2025-Q2,O1.3-1,MAU,total,All,26,KWCA/TTWCA,demo,Attendance sheet,"2025-Q2 report, p.15",2025-08-04,Y
-2025-Q2,O1.3-1,MAU,sex,Female,15,KWCA/TTWCA,demo,Attendance sheet,"2025-Q2 report, p.15",2025-08-04,Y
-2025-Q2,O1.3-1,MAU,sex,Male,11,KWCA/TTWCA,demo,Attendance sheet,"2025-Q2 report, p.15",2025-08-04,Y
-2025-Q2,O1.3-1,MAU,youth,Youth,12,KWCA/TTWCA,demo,Attendance sheet,"2025-Q2 report, p.15",2025-08-04,Y
-2025-Q4,O1.3-1,MAU,total,All,46,KWCA/TTWCA,demo,Attendance sheet,"2025-Q4 report, p.7",2026-02-01,Y
-2025-Q4,O1.3-1,MAU,sex,Female,27,KWCA/TTWCA,demo,Attendance sheet,"2025-Q4 report, p.7",2026-02-01,Y
-2025-Q4,O1.3-1,MAU,sex,Male,19,KWCA/TTWCA,demo,Attendance sheet,"2025-Q4 report, p.7",2026-02-01,Y
-2025-Q4,O1.3-1,MAU,youth,Youth,20,KWCA/TTWCA,demo,Attendance sheet,"2025-Q4 report, p.7",2026-02-01,Y
-2026-Q1,O1.3-1,MAU,total,All,25,KWCA/TTWCA,demo,Attendance sheet,"2026-Q1 report, p.9",2026-05-05,Y
-2026-Q1,O1.3-1,MAU,sex,Female,14,KWCA/TTWCA,demo,Attendance sheet,"2026-Q1 report, p.9",2026-05-05,Y
-2026-Q1,O1.3-1,MAU,sex,Male,11,KWCA/TTWCA,demo,Attendance sheet,"2026-Q1 report, p.9",2026-05-05,Y
-2026-Q1,O1.3-1,MAU,youth,Youth,11,KWCA/TTWCA,demo,Attendance sheet,"2026-Q1 report, p.9",2026-05-05,Y
-2026-Q2,O1.3-1,MAU,total,All,30,KWCA/TTWCA,demo,Attendance sheet,"2026-Q2 report, p.18",2026-07-24,Y
-2026-Q2,O1.3-1,MAU,sex,Female,17,KWCA/TTWCA,demo,Attendance sheet,"2026-Q2 report, p.18",2026-07-24,Y
-2026-Q2,O1.3-1,MAU,sex,Male,13,KWCA/TTWCA,demo,Attendance sheet,"2026-Q2 report, p.18",2026-07-24,Y
-2026-Q2,O1.3-1,MAU,youth,Youth,14,KWCA/TTWCA,demo,Attendance sheet,"2026-Q2 report, p.18",2026-07-24,Y
-2025-Q1,O1.3-1,MAU,total,All,17,WWF-Kenya,demo,Attendance sheet,"2025-Q1 report, p.4",2025-05-01,Y
-2025-Q1,O1.3-1,MAU,sex,Female,9,WWF-Kenya,demo,Attendance sheet,"2025-Q1 report, p.4",2025-05-01,Y
-2025-Q1,O1.3-1,MAU,sex,Male,8,WWF-Kenya,demo,Attendance sheet,"2025-Q1 report, p.4",2025-05-01,Y
-2025-Q1,O1.3-1,MAU,youth,Youth,7,WWF-Kenya,demo,Attendance sheet,"2025-Q1 report, p.4",2025-05-01,Y
-2025-Q2,O1.3-1,MAU,total,All,17,WWF-Kenya,demo,Attendance sheet,"2025-Q2 report, p.12",2025-08-06,Y
-2025-Q2,O1.3-1,MAU,sex,Female,9,WWF-Kenya,demo,Attendance sheet,"2025-Q2 report, p.12",2025-08-06,Y
-2025-Q2,O1.3-1,MAU,sex,Male,8,WWF-Kenya,demo,Attendance sheet,"2025-Q2 report, p.12",2025-08-06,Y
-2025-Q2,O1.3-1,MAU,youth,Youth,7,WWF-Kenya,demo,Attendance sheet,"2025-Q2 report, p.12",2025-08-06,Y
-2025-Q3,O1.3-1,MAU,total,All,19,WWF-Kenya,demo,Attendance sheet,"2025-Q3 report, p.9",2025-10-21,Y
-2025-Q3,O1.3-1,MAU,sex,Female,10,WWF-Kenya,demo,Attendance sheet,"2025-Q3 report, p.9",2025-10-21,Y
-2025-Q3,O1.3-1,MAU,sex,Male,9,WWF-Kenya,demo,Attendance sheet,"2025-Q3 report, p.9",2025-10-21,Y
-2025-Q3,O1.3-1,MAU,youth,Youth,8,WWF-Kenya,demo,Attendance sheet,"2025-Q3 report, p.9",2025-10-21,Y
-2025-Q4,O1.3-1,MAU,total,All,12,WWF-Kenya,demo,Attendance sheet,"2025-Q4 report, p.4",2026-01-22,Y
-2025-Q4,O1.3-1,MAU,sex,Female,7,WWF-Kenya,demo,Attendance sheet,"2025-Q4 report, p.4",2026-01-22,Y
-2025-Q4,O1.3-1,MAU,sex,Male,5,WWF-Kenya,demo,Attendance sheet,"2025-Q4 report, p.4",2026-01-22,Y
-2025-Q4,O1.3-1,MAU,youth,Youth,5,WWF-Kenya,demo,Attendance sheet,"2025-Q4 report, p.4",2026-01-22,Y
-2026-Q1,O1.3-1,MAU,total,All,16,WWF-Kenya,demo,Attendance sheet,"2026-Q1 report, p.15",2026-04-10,Y
-2026-Q1,O1.3-1,MAU,sex,Female,9,WWF-Kenya,demo,Attendance sheet,"2026-Q1 report, p.15",2026-04-10,Y
-2026-Q1,O1.3-1,MAU,sex,Male,7,WWF-Kenya,demo,Attendance sheet,"2026-Q1 report, p.15",2026-04-10,Y
-2026-Q1,O1.3-1,MAU,youth,Youth,7,WWF-Kenya,demo,Attendance sheet,"2026-Q1 report, p.15",2026-04-10,Y
-2026-Q2,O1.3-1,MAU,total,All,21,WWF-Kenya,demo,Attendance sheet,"2026-Q2 report, p.2",2026-08-05,Y
-2026-Q2,O1.3-1,MAU,sex,Female,11,WWF-Kenya,demo,Attendance sheet,"2026-Q2 report, p.2",2026-08-05,Y
-2026-Q2,O1.3-1,MAU,sex,Male,10,WWF-Kenya,demo,Attendance sheet,"2026-Q2 report, p.2",2026-08-05,Y
-2026-Q2,O1.3-1,MAU,youth,Youth,9,WWF-Kenya,demo,Attendance sheet,"2026-Q2 report, p.2",2026-08-05,Y
-2026-Q3,O1.3-1,MAU,total,All,18,WWF-Kenya,demo,Attendance sheet,"2026-Q3 report, p.17",2026-10-09,Y
-2026-Q3,O1.3-1,MAU,sex,Female,10,WWF-Kenya,demo,Attendance sheet,"2026-Q3 report, p.17",2026-10-09,Y
-2026-Q3,O1.3-1,MAU,sex,Male,8,WWF-Kenya,demo,Attendance sheet,"2026-Q3 report, p.17",2026-10-09,Y
-2026-Q3,O1.3-1,MAU,youth,Youth,8,WWF-Kenya,demo,Attendance sheet,"2026-Q3 report, p.17",2026-10-09,Y
-2025-Q1,O1.3-1,TSV,total,All,26,KWCA/TTWCA,demo,Attendance sheet,"2025-Q1 report, p.14",2025-05-06,Y
-2025-Q1,O1.3-1,TSV,sex,Female,15,KWCA/TTWCA,demo,Attendance sheet,"2025-Q1 report, p.14",2025-05-06,Y
-2025-Q1,O1.3-1,TSV,sex,Male,11,KWCA/TTWCA,demo,Attendance sheet,"2025-Q1 report, p.14",2025-05-06,Y
-2025-Q1,O1.3-1,TSV,youth,Youth,11,KWCA/TTWCA,demo,Attendance sheet,"2025-Q1 report, p.14",2025-05-06,Y
-2025-Q2,O1.3-1,TSV,total,All,28,KWCA/TTWCA,demo,Attendance sheet,"2025-Q2 report, p.9",2025-07-24,Y
-2025-Q2,O1.3-1,TSV,sex,Female,16,KWCA/TTWCA,demo,Attendance sheet,"2025-Q2 report, p.9",2025-07-24,Y
-2025-Q2,O1.3-1,TSV,sex,Male,12,KWCA/TTWCA,demo,Attendance sheet,"2025-Q2 report, p.9",2025-07-24,Y
-2025-Q2,O1.3-1,TSV,youth,Youth,13,KWCA/TTWCA,demo,Attendance sheet,"2025-Q2 report, p.9",2025-07-24,Y
-2025-Q4,O1.3-1,TSV,total,All,49,KWCA/TTWCA,demo,Attendance sheet,"2025-Q4 report, p.2",2026-01-21,Y
-2025-Q4,O1.3-1,TSV,sex,Female,26,KWCA/TTWCA,demo,Attendance sheet,"2025-Q4 report, p.2",2026-01-21,Y
-2025-Q4,O1.3-1,TSV,sex,Male,23,KWCA/TTWCA,demo,Attendance sheet,"2025-Q4 report, p.2",2026-01-21,Y
-2025-Q4,O1.3-1,TSV,youth,Youth,21,KWCA/TTWCA,demo,Attendance sheet,"2025-Q4 report, p.2",2026-01-21,Y
-2026-Q1,O1.3-1,TSV,total,All,25,KWCA/TTWCA,demo,Attendance sheet,"2026-Q1 report, p.14",2026-05-02,Y
-2026-Q1,O1.3-1,TSV,sex,Female,13,KWCA/TTWCA,demo,Attendance sheet,"2026-Q1 report, p.14",2026-05-02,Y
-2026-Q1,O1.3-1,TSV,sex,Male,12,KWCA/TTWCA,demo,Attendance sheet,"2026-Q1 report, p.14",2026-05-02,Y
-2026-Q1,O1.3-1,TSV,youth,Youth,11,KWCA/TTWCA,demo,Attendance sheet,"2026-Q1 report, p.14",2026-05-02,Y
-2026-Q2,O1.3-1,TSV,total,All,32,KWCA/TTWCA,demo,Attendance sheet,"2026-Q2 report, p.6",2026-07-28,Y
-2026-Q2,O1.3-1,TSV,sex,Female,17,KWCA/TTWCA,demo,Attendance sheet,"2026-Q2 report, p.6",2026-07-28,Y
-2026-Q2,O1.3-1,TSV,sex,Male,15,KWCA/TTWCA,demo,Attendance sheet,"2026-Q2 report, p.6",2026-07-28,Y
-2026-Q2,O1.3-1,TSV,youth,Youth,14,KWCA/TTWCA,demo,Attendance sheet,"2026-Q2 report, p.6",2026-07-28,Y
-2025-Q1,O1.3-1,TSV,total,All,17,WWF-Kenya,demo,Attendance sheet,"2025-Q1 report, p.2",2025-04-11,Y
-2025-Q1,O1.3-1,TSV,sex,Female,9,WWF-Kenya,demo,Attendance sheet,"2025-Q1 report, p.2",2025-04-11,Y
-2025-Q1,O1.3-1,TSV,sex,Male,8,WWF-Kenya,demo,Attendance sheet,"2025-Q1 report, p.2",2025-04-11,Y
-2025-Q1,O1.3-1,TSV,youth,Youth,8,WWF-Kenya,demo,Attendance sheet,"2025-Q1 report, p.2",2025-04-11,Y
-2025-Q2,O1.3-1,TSV,total,All,19,WWF-Kenya,demo,Attendance sheet,"2025-Q2 report, p.16",2025-07-14,Y
-2025-Q2,O1.3-1,TSV,sex,Female,11,WWF-Kenya,demo,Attendance sheet,"2025-Q2 report, p.16",2025-07-14,Y
-2025-Q2,O1.3-1,TSV,sex,Male,8,WWF-Kenya,demo,Attendance sheet,"2025-Q2 report, p.16",2025-07-14,Y
-2025-Q2,O1.3-1,TSV,youth,Youth,8,WWF-Kenya,demo,Attendance sheet,"2025-Q2 report, p.16",2025-07-14,Y
-2025-Q3,O1.3-1,TSV,total,All,20,WWF-Kenya,demo,Attendance sheet,"2025-Q3 report, p.8",2025-10-23,Y
-2025-Q3,O1.3-1,TSV,sex,Female,10,WWF-Kenya,demo,Attendance sheet,"2025-Q3 report, p.8",2025-10-23,Y
-2025-Q3,O1.3-1,TSV,sex,Male,10,WWF-Kenya,demo,Attendance sheet,"2025-Q3 report, p.8",2025-10-23,Y
-2025-Q3,O1.3-1,TSV,youth,Youth,8,WWF-Kenya,demo,Attendance sheet,"2025-Q3 report, p.8",2025-10-23,Y
-2025-Q4,O1.3-1,TSV,total,All,12,WWF-Kenya,demo,Attendance sheet,"2025-Q4 report, p.14",2026-01-17,Y
-2025-Q4,O1.3-1,TSV,sex,Female,6,WWF-Kenya,demo,Attendance sheet,"2025-Q4 report, p.14",2026-01-17,Y
-2025-Q4,O1.3-1,TSV,sex,Male,6,WWF-Kenya,demo,Attendance sheet,"2025-Q4 report, p.14",2026-01-17,Y
-2025-Q4,O1.3-1,TSV,youth,Youth,6,WWF-Kenya,demo,Attendance sheet,"2025-Q4 report, p.14",2026-01-17,Y
-2026-Q1,O1.3-1,TSV,total,All,17,WWF-Kenya,demo,Attendance sheet,"2026-Q1 report, p.10",2026-05-05,Y
-2026-Q1,O1.3-1,TSV,sex,Female,10,WWF-Kenya,demo,Attendance sheet,"2026-Q1 report, p.10",2026-05-05,Y
-2026-Q1,O1.3-1,TSV,sex,Male,7,WWF-Kenya,demo,Attendance sheet,"2026-Q1 report, p.10",2026-05-05,Y
-2026-Q1,O1.3-1,TSV,youth,Youth,8,WWF-Kenya,demo,Attendance sheet,"2026-Q1 report, p.10",2026-05-05,Y
-2026-Q2,O1.3-1,TSV,total,All,22,WWF-Kenya,demo,Attendance sheet,"2026-Q2 report, p.3",2026-07-20,Y
-2026-Q2,O1.3-1,TSV,sex,Female,11,WWF-Kenya,demo,Attendance sheet,"2026-Q2 report, p.3",2026-07-20,Y
-2026-Q2,O1.3-1,TSV,sex,Male,11,WWF-Kenya,demo,Attendance sheet,"2026-Q2 report, p.3",2026-07-20,Y
-2026-Q2,O1.3-1,TSV,youth,Youth,8,WWF-Kenya,demo,Attendance sheet,"2026-Q2 report, p.3",2026-07-20,Y
-2026-Q3,O1.3-1,TSV,total,All,19,WWF-Kenya,demo,Attendance sheet,"2026-Q3 report, p.3",2026-11-02,Y
-2026-Q3,O1.3-1,TSV,sex,Female,10,WWF-Kenya,demo,Attendance sheet,"2026-Q3 report, p.3",2026-11-02,Y
-2026-Q3,O1.3-1,TSV,sex,Male,9,WWF-Kenya,demo,Attendance sheet,"2026-Q3 report, p.3",2026-11-02,Y
-2026-Q3,O1.3-1,TSV,youth,Youth,7,WWF-Kenya,demo,Attendance sheet,"2026-Q3 report, p.3",2026-11-02,Y
-2025-Q1,O1.3-2,MAU,total,All,0,WWF-Kenya,demo,Narrative report,"2025-Q1 report, p.7",2025-04-28,Y
-2025-Q2,O1.3-2,MAU,total,All,0,WWF-Kenya,demo,Narrative report,"2025-Q2 report, p.5",2025-08-02,Y
-2025-Q3,O1.3-2,MAU,total,All,0,WWF-Kenya,demo,Narrative report,"2025-Q3 report, p.7",2025-10-18,Y
-2025-Q4,O1.3-2,MAU,total,All,0,WWF-Kenya,demo,Narrative report,"2025-Q4 report, p.5",2026-01-27,Y
-2026-Q1,O1.3-2,MAU,total,All,0,WWF-Kenya,demo,Narrative report,"2026-Q1 report, p.2",2026-05-08,Y
-2026-Q2,O1.3-2,MAU,total,All,0,WWF-Kenya,demo,Narrative report,"2026-Q2 report, p.11",2026-07-27,Y
-2026-Q3,O1.3-2,MAU,total,All,0,WWF-Kenya,demo,Narrative report,"2026-Q3 report, p.14",2026-10-21,Y
-2025-Q1,O1.3-2,TSV,total,All,0,WWF-Kenya,demo,Narrative report,"2025-Q1 report, p.8",2025-04-11,Y
-2025-Q2,O1.3-2,TSV,total,All,0,WWF-Kenya,demo,Narrative report,"2025-Q2 report, p.9",2025-07-12,Y
-2025-Q3,O1.3-2,TSV,total,All,0,WWF-Kenya,demo,Narrative report,"2025-Q3 report, p.11",2025-11-05,Y
-2025-Q4,O1.3-2,TSV,total,All,0,WWF-Kenya,demo,Narrative report,"2025-Q4 report, p.5",2026-02-03,Y
-2026-Q1,O1.3-2,TSV,total,All,0,WWF-Kenya,demo,Narrative report,"2026-Q1 report, p.3",2026-04-20,Y
-2026-Q2,O1.3-2,TSV,total,All,0,WWF-Kenya,demo,Narrative report,"2026-Q2 report, p.15",2026-07-30,Y
-2026-Q3,O1.3-2,TSV,total,All,0,WWF-Kenya,demo,Narrative report,"2026-Q3 report, p.13",2026-10-11,Y
-2025-Q1,O1.3-3,MAU,total,All,0,KWCA/TTWCA,demo,Narrative report,"2025-Q1 report, p.10",2025-04-28,Y
-2025-Q2,O1.3-3,MAU,total,All,1,KWCA/TTWCA,demo,Narrative report,"2025-Q2 report, p.17",2025-07-23,Y
-2025-Q4,O1.3-3,MAU,total,All,0,KWCA/TTWCA,demo,Narrative report,"2025-Q4 report, p.15",2026-02-04,Y
-2026-Q1,O1.3-3,MAU,total,All,1,KWCA/TTWCA,demo,Narrative report,"2026-Q1 report, p.10",2026-04-19,Y
-2026-Q2,O1.3-3,MAU,total,All,0,KWCA/TTWCA,demo,Narrative report,"2026-Q2 report, p.9",2026-08-04,Y
-2025-Q1,O1.3-3,MAU,total,All,0,Rhino Ark,demo,Narrative report,"2025-Q1 report, p.4",2025-04-17,Y
-2025-Q2,O1.3-3,MAU,total,All,0,Rhino Ark,demo,Narrative report,"2025-Q2 report, p.16",2025-07-16,Y
-2025-Q3,O1.3-3,MAU,total,All,1,Rhino Ark,demo,Narrative report,"2025-Q3 report, p.16",2025-10-27,Y
-2026-Q1,O1.3-3,MAU,total,All,0,Rhino Ark,demo,Narrative report,"2026-Q1 report, p.14",2026-04-19,Y
-2026-Q2,O1.3-3,MAU,total,All,0,Rhino Ark,demo,Narrative report,"2026-Q2 report, p.2",2026-07-24,Y
-2025-Q1,O1.3-3,TSV,total,All,0,KWCA/TTWCA,demo,Narrative report,"2025-Q1 report, p.12",2025-04-14,Y
-2025-Q2,O1.3-3,TSV,total,All,1,KWCA/TTWCA,demo,Narrative report,"2025-Q2 report, p.17",2025-07-15,Y
-2025-Q4,O1.3-3,TSV,total,All,1,KWCA/TTWCA,demo,Narrative report,"2025-Q4 report, p.13",2026-02-03,Y
-2026-Q1,O1.3-3,TSV,total,All,0,KWCA/TTWCA,demo,Narrative report,"2026-Q1 report, p.10",2026-04-19,Y
-2026-Q2,O1.3-3,TSV,total,All,0,KWCA/TTWCA,demo,Narrative report,"2026-Q2 report, p.10",2026-08-06,Y
-2025-Q1,O1.3-3,TSV,total,All,0,Rhino Ark,demo,Narrative report,"2025-Q1 report, p.10",2025-04-26,Y
-2025-Q2,O1.3-3,TSV,total,All,1,Rhino Ark,demo,Narrative report,"2025-Q2 report, p.2",2025-07-25,Y
-2025-Q3,O1.3-3,TSV,total,All,0,Rhino Ark,demo,Narrative report,"2025-Q3 report, p.8",2025-10-11,Y
-2026-Q1,O1.3-3,TSV,total,All,0,Rhino Ark,demo,Narrative report,"2026-Q1 report, p.9",2026-05-02,Y
-2026-Q2,O1.3-3,TSV,total,All,1,Rhino Ark,demo,Narrative report,"2026-Q2 report, p.15",2026-07-24,Y
-2025-Q1,O2.1-1,MAU,total,All,0,WWF-Kenya,demo,Narrative report,"2025-Q1 report, p.18",2025-04-20,Y
-2025-Q2,O2.1-1,MAU,total,All,0,WWF-Kenya,demo,Narrative report,"2025-Q2 report, p.15",2025-08-01,Y
-2025-Q3,O2.1-1,MAU,total,All,0,WWF-Kenya,demo,Narrative report,"2025-Q3 report, p.12",2025-10-20,Y
-2025-Q4,O2.1-1,MAU,total,All,0,WWF-Kenya,demo,Narrative report,"2025-Q4 report, p.16",2026-01-17,Y
-2026-Q1,O2.1-1,MAU,total,All,0,WWF-Kenya,demo,Narrative report,"2026-Q1 report, p.11",2026-04-17,Y
-2026-Q2,O2.1-1,MAU,total,All,1,WWF-Kenya,demo,Narrative report,"2026-Q2 report, p.9",2026-07-12,Y
-2026-Q3,O2.1-1,MAU,total,All,0,WWF-Kenya,demo,Narrative report,"2026-Q3 report, p.8",2026-10-19,Y
-2025-Q1,O2.1-1,TSV,total,All,0,WWF-Kenya,demo,Narrative report,"2025-Q1 report, p.5",2025-05-02,Y
-2025-Q2,O2.1-1,TSV,total,All,0,WWF-Kenya,demo,Narrative report,"2025-Q2 report, p.7",2025-07-15,Y
-2025-Q3,O2.1-1,TSV,total,All,0,WWF-Kenya,demo,Narrative report,"2025-Q3 report, p.8",2025-11-01,Y
-2025-Q4,O2.1-1,TSV,total,All,0,WWF-Kenya,demo,Narrative report,"2025-Q4 report, p.17",2026-01-17,Y
-2026-Q1,O2.1-1,TSV,total,All,0,WWF-Kenya,demo,Narrative report,"2026-Q1 report, p.18",2026-04-28,Y
-2026-Q2,O2.1-1,TSV,total,All,0,WWF-Kenya,demo,Narrative report,"2026-Q2 report, p.11",2026-07-12,Y
-2026-Q3,O2.1-1,TSV,total,All,0,WWF-Kenya,demo,Narrative report,"2026-Q3 report, p.8",2026-10-18,Y
-2025-Q1,O2.1-2,MAU,total,All,0,KWCA/TTWCA,demo,Narrative report,"2025-Q1 report, p.5",2025-05-06,Y
-2025-Q2,O2.1-2,MAU,total,All,0,KWCA/TTWCA,demo,Narrative report,"2025-Q2 report, p.2",2025-07-27,Y
-2025-Q4,O2.1-2,MAU,total,All,1,KWCA/TTWCA,demo,Narrative report,"2025-Q4 report, p.11",2026-01-24,Y
-2026-Q1,O2.1-2,MAU,total,All,0,KWCA/TTWCA,demo,Narrative report,"2026-Q1 report, p.17",2026-04-23,Y
-2026-Q2,O2.1-2,MAU,total,All,0,KWCA/TTWCA,demo,Narrative report,"2026-Q2 report, p.12",2026-07-14,Y
-2025-Q1,O2.1-2,MAU,total,All,0,Rhino Ark,demo,Narrative report,"2025-Q1 report, p.3",2025-04-17,Y
-2025-Q2,O2.1-2,MAU,total,All,0,Rhino Ark,demo,Narrative report,"2025-Q2 report, p.17",2025-07-12,Y
-2025-Q3,O2.1-2,MAU,total,All,0,Rhino Ark,demo,Narrative report,"2025-Q3 report, p.4",2025-10-21,Y
-2026-Q1,O2.1-2,MAU,total,All,1,Rhino Ark,demo,Narrative report,"2026-Q1 report, p.17",2026-04-11,Y
-2026-Q2,O2.1-2,MAU,total,All,0,Rhino Ark,demo,Narrative report,"2026-Q2 report, p.3",2026-07-13,Y
-2025-Q1,O2.1-2,TSV,total,All,0,KWCA/TTWCA,demo,Narrative report,"2025-Q1 report, p.6",2025-05-04,Y
-2025-Q2,O2.1-2,TSV,total,All,0,KWCA/TTWCA,demo,Narrative report,"2025-Q2 report, p.11",2025-07-11,Y
-2025-Q4,O2.1-2,TSV,total,All,1,KWCA/TTWCA,demo,Narrative report,"2025-Q4 report, p.9",2026-01-12,Y
-2026-Q1,O2.1-2,TSV,total,All,0,KWCA/TTWCA,demo,Narrative report,"2026-Q1 report, p.15",2026-04-28,Y
-2026-Q2,O2.1-2,TSV,total,All,0,KWCA/TTWCA,demo,Narrative report,"2026-Q2 report, p.9",2026-08-02,Y
-2025-Q1,O2.1-2,TSV,total,All,0,Rhino Ark,demo,Narrative report,"2025-Q1 report, p.18",2025-04-21,Y
-2025-Q2,O2.1-2,TSV,total,All,0,Rhino Ark,demo,Narrative report,"2025-Q2 report, p.16",2025-08-07,Y
-2025-Q3,O2.1-2,TSV,total,All,0,Rhino Ark,demo,Narrative report,"2025-Q3 report, p.16",2025-10-18,Y
-2026-Q1,O2.1-2,TSV,total,All,1,Rhino Ark,demo,Narrative report,"2026-Q1 report, p.15",2026-04-18,Y
-2026-Q2,O2.1-2,TSV,total,All,0,Rhino Ark,demo,Narrative report,"2026-Q2 report, p.3",2026-07-28,Y
-2025-Q1,O2.1-3,MAU,total,All,0,KWCA/TTWCA,demo,Narrative report,"2025-Q1 report, p.11",2025-04-10,Y
-2025-Q2,O2.1-3,MAU,total,All,0,KWCA/TTWCA,demo,Narrative report,"2025-Q2 report, p.9",2025-07-18,Y
-2025-Q4,O2.1-3,MAU,total,All,1,KWCA/TTWCA,demo,Narrative report,"2025-Q4 report, p.11",2026-01-31,Y
-2026-Q1,O2.1-3,MAU,total,All,0,KWCA/TTWCA,demo,Narrative report,"2026-Q1 report, p.16",2026-04-11,Y
-2026-Q2,O2.1-3,MAU,total,All,0,KWCA/TTWCA,demo,Narrative report,"2026-Q2 report, p.9",2026-08-07,Y
-2025-Q1,O2.1-3,MAU,total,All,0,WWF-Kenya,demo,Narrative report,"2025-Q1 report, p.10",2025-05-04,Y
-2025-Q2,O2.1-3,MAU,total,All,0,WWF-Kenya,demo,Narrative report,"2025-Q2 report, p.8",2025-07-22,Y
-2025-Q3,O2.1-3,MAU,total,All,0,WWF-Kenya,demo,Narrative report,"2025-Q3 report, p.5",2025-10-26,Y
-2025-Q4,O2.1-3,MAU,total,All,0,WWF-Kenya,demo,Narrative report,"2025-Q4 report, p.9",2026-01-29,Y
-2026-Q1,O2.1-3,MAU,total,All,0,WWF-Kenya,demo,Narrative report,"2026-Q1 report, p.6",2026-05-08,Y
-2026-Q2,O2.1-3,MAU,total,All,1,WWF-Kenya,demo,Narrative report,"2026-Q2 report, p.10",2026-08-04,Y
-2026-Q3,O2.1-3,MAU,total,All,0,WWF-Kenya,demo,Narrative report,"2026-Q3 report, p.6",2026-10-11,Y
-2025-Q1,O2.1-3,TSV,total,All,0,KWCA/TTWCA,demo,Narrative report,"2025-Q1 report, p.3",2025-04-14,Y
-2025-Q2,O2.1-3,TSV,total,All,0,KWCA/TTWCA,demo,Narrative report,"2025-Q2 report, p.11",2025-07-28,Y
-2025-Q4,O2.1-3,TSV,total,All,0,KWCA/TTWCA,demo,Narrative report,"2025-Q4 report, p.11",2026-01-23,Y
-2026-Q1,O2.1-3,TSV,total,All,0,KWCA/TTWCA,demo,Narrative report,"2026-Q1 report, p.5",2026-04-23,Y
-2026-Q2,O2.1-3,TSV,total,All,1,KWCA/TTWCA,demo,Narrative report,"2026-Q2 report, p.11",2026-07-31,Y
-2025-Q1,O2.1-3,TSV,total,All,0,WWF-Kenya,demo,Narrative report,"2025-Q1 report, p.14",2025-04-17,Y
-2025-Q2,O2.1-3,TSV,total,All,0,WWF-Kenya,demo,Narrative report,"2025-Q2 report, p.18",2025-07-26,Y
-2025-Q3,O2.1-3,TSV,total,All,0,WWF-Kenya,demo,Narrative report,"2025-Q3 report, p.17",2025-10-23,Y
-2025-Q4,O2.1-3,TSV,total,All,0,WWF-Kenya,demo,Narrative report,"2025-Q4 report, p.4",2026-01-28,Y
-2026-Q1,O2.1-3,TSV,total,All,0,WWF-Kenya,demo,Narrative report,"2026-Q1 report, p.3",2026-05-07,Y
-2026-Q2,O2.1-3,TSV,total,All,0,WWF-Kenya,demo,Narrative report,"2026-Q2 report, p.15",2026-08-01,Y
-2026-Q3,O2.1-3,TSV,total,All,0,WWF-Kenya,demo,Narrative report,"2026-Q3 report, p.12",2026-10-28,Y
-2025-Q1,O2.2-1,MAU,total,All,0,KWCA/TTWCA,demo,Narrative report,"2025-Q1 report, p.7",2025-04-24,Y
-2025-Q2,O2.2-1,MAU,total,All,0,KWCA/TTWCA,demo,Narrative report,"2025-Q2 report, p.18",2025-07-29,Y
-2025-Q4,O2.2-1,MAU,total,All,0,KWCA/TTWCA,demo,Narrative report,"2025-Q4 report, p.16",2026-02-07,Y
-2026-Q1,O2.2-1,MAU,total,All,0,KWCA/TTWCA,demo,Narrative report,"2026-Q1 report, p.10",2026-04-14,Y
-2026-Q2,O2.2-1,MAU,total,All,0,KWCA/TTWCA,demo,Narrative report,"2026-Q2 report, p.15",2026-07-29,Y
-2025-Q1,O2.2-1,MAU,total,All,0,Rhino Ark,demo,Narrative report,"2025-Q1 report, p.17",2025-04-11,Y
-2025-Q2,O2.2-1,MAU,total,All,0,Rhino Ark,demo,Narrative report,"2025-Q2 report, p.17",2025-07-20,Y
-2025-Q3,O2.2-1,MAU,total,All,0,Rhino Ark,demo,Narrative report,"2025-Q3 report, p.15",2025-10-19,Y
-2026-Q1,O2.2-1,MAU,total,All,0,Rhino Ark,demo,Narrative report,"2026-Q1 report, p.12",2026-04-30,Y
-2026-Q2,O2.2-1,MAU,total,All,0,Rhino Ark,demo,Narrative report,"2026-Q2 report, p.5",2026-08-05,Y
-2025-Q1,O2.2-1,TSV,total,All,0,KWCA/TTWCA,demo,Narrative report,"2025-Q1 report, p.7",2025-04-19,Y
-2025-Q2,O2.2-1,TSV,total,All,0,KWCA/TTWCA,demo,Narrative report,"2025-Q2 report, p.15",2025-07-31,Y
-2025-Q4,O2.2-1,TSV,total,All,0,KWCA/TTWCA,demo,Narrative report,"2025-Q4 report, p.17",2026-01-18,Y
-2026-Q1,O2.2-1,TSV,total,All,0,KWCA/TTWCA,demo,Narrative report,"2026-Q1 report, p.14",2026-05-05,Y
-2026-Q2,O2.2-1,TSV,total,All,0,KWCA/TTWCA,demo,Narrative report,"2026-Q2 report, p.3",2026-07-23,Y
-2025-Q1,O2.2-1,TSV,total,All,0,Rhino Ark,demo,Narrative report,"2025-Q1 report, p.4",2025-04-19,Y
-2025-Q2,O2.2-1,TSV,total,All,0,Rhino Ark,demo,Narrative report,"2025-Q2 report, p.10",2025-07-19,Y
-2025-Q3,O2.2-1,TSV,total,All,0,Rhino Ark,demo,Narrative report,"2025-Q3 report, p.5",2025-11-02,Y
-2026-Q1,O2.2-1,TSV,total,All,0,Rhino Ark,demo,Narrative report,"2026-Q1 report, p.14",2026-05-06,Y
-2026-Q2,O2.2-1,TSV,total,All,0,Rhino Ark,demo,Narrative report,"2026-Q2 report, p.18",2026-08-04,Y
-2025-Q1,O2.2-2,MAU,total,All,1,KWCA/TTWCA,demo,Attendance sheet,"2025-Q1 report, p.17",2025-04-12,Y
-2025-Q1,O2.2-2,MAU,sex,Female,1,KWCA/TTWCA,demo,Attendance sheet,"2025-Q1 report, p.17",2025-04-12,Y
-2025-Q1,O2.2-2,MAU,sex,Male,0,KWCA/TTWCA,demo,Attendance sheet,"2025-Q1 report, p.17",2025-04-12,Y
-2025-Q1,O2.2-2,MAU,youth,Youth,0,KWCA/TTWCA,demo,Attendance sheet,"2025-Q1 report, p.17",2025-04-12,Y
-2025-Q2,O2.2-2,MAU,total,All,1,KWCA/TTWCA,demo,Attendance sheet,"2025-Q2 report, p.9",2025-07-31,Y
-2025-Q2,O2.2-2,MAU,sex,Female,0,KWCA/TTWCA,demo,Attendance sheet,"2025-Q2 report, p.9",2025-07-31,Y
-2025-Q2,O2.2-2,MAU,sex,Male,1,KWCA/TTWCA,demo,Attendance sheet,"2025-Q2 report, p.9",2025-07-31,Y
-2025-Q2,O2.2-2,MAU,youth,Youth,0,KWCA/TTWCA,demo,Attendance sheet,"2025-Q2 report, p.9",2025-07-31,Y
-2025-Q4,O2.2-2,MAU,total,All,3,KWCA/TTWCA,demo,Attendance sheet,"2025-Q4 report, p.15",2026-01-11,Y
-2025-Q4,O2.2-2,MAU,sex,Female,1,KWCA/TTWCA,demo,Attendance sheet,"2025-Q4 report, p.15",2026-01-11,Y
-2025-Q4,O2.2-2,MAU,sex,Male,2,KWCA/TTWCA,demo,Attendance sheet,"2025-Q4 report, p.15",2026-01-11,Y
-2025-Q4,O2.2-2,MAU,youth,Youth,1,KWCA/TTWCA,demo,Attendance sheet,"2025-Q4 report, p.15",2026-01-11,Y
-2026-Q1,O2.2-2,MAU,total,All,1,KWCA/TTWCA,demo,Attendance sheet,"2026-Q1 report, p.5",2026-04-23,Y
-2026-Q1,O2.2-2,MAU,sex,Female,0,KWCA/TTWCA,demo,Attendance sheet,"2026-Q1 report, p.5",2026-04-23,Y
-2026-Q1,O2.2-2,MAU,sex,Male,1,KWCA/TTWCA,demo,Attendance sheet,"2026-Q1 report, p.5",2026-04-23,Y
-2026-Q1,O2.2-2,MAU,youth,Youth,0,KWCA/TTWCA,demo,Attendance sheet,"2026-Q1 report, p.5",2026-04-23,Y
-2026-Q2,O2.2-2,MAU,total,All,1,KWCA/TTWCA,demo,Attendance sheet,"2026-Q2 report, p.6",2026-07-24,Y
-2026-Q2,O2.2-2,MAU,sex,Female,1,KWCA/TTWCA,demo,Attendance sheet,"2026-Q2 report, p.6",2026-07-24,Y
-2026-Q2,O2.2-2,MAU,sex,Male,0,KWCA/TTWCA,demo,Attendance sheet,"2026-Q2 report, p.6",2026-07-24,Y
-2026-Q2,O2.2-2,MAU,youth,Youth,0,KWCA/TTWCA,demo,Attendance sheet,"2026-Q2 report, p.6",2026-07-24,Y
-2025-Q1,O2.2-2,MAU,total,All,1,Rhino Ark,demo,Attendance sheet,"2025-Q1 report, p.10",2025-04-22,Y
-2025-Q1,O2.2-2,MAU,sex,Female,1,Rhino Ark,demo,Attendance sheet,"2025-Q1 report, p.10",2025-04-22,Y
-2025-Q1,O2.2-2,MAU,sex,Male,0,Rhino Ark,demo,Attendance sheet,"2025-Q1 report, p.10",2025-04-22,Y
-2025-Q1,O2.2-2,MAU,youth,Youth,0,Rhino Ark,demo,Attendance sheet,"2025-Q1 report, p.10",2025-04-22,Y
-2025-Q2,O2.2-2,MAU,total,All,0,Rhino Ark,demo,Attendance sheet,"2025-Q2 report, p.9",2025-07-23,Y
-2025-Q2,O2.2-2,MAU,sex,Female,0,Rhino Ark,demo,Attendance sheet,"2025-Q2 report, p.9",2025-07-23,Y
-2025-Q2,O2.2-2,MAU,sex,Male,0,Rhino Ark,demo,Attendance sheet,"2025-Q2 report, p.9",2025-07-23,Y
-2025-Q2,O2.2-2,MAU,youth,Youth,0,Rhino Ark,demo,Attendance sheet,"2025-Q2 report, p.9",2025-07-23,Y
-2025-Q3,O2.2-2,MAU,total,All,1,Rhino Ark,demo,Attendance sheet,"2025-Q3 report, p.18",2025-11-01,Y
-2025-Q3,O2.2-2,MAU,sex,Female,1,Rhino Ark,demo,Attendance sheet,"2025-Q3 report, p.18",2025-11-01,Y
-2025-Q3,O2.2-2,MAU,sex,Male,0,Rhino Ark,demo,Attendance sheet,"2025-Q3 report, p.18",2025-11-01,Y
-2025-Q3,O2.2-2,MAU,youth,Youth,0,Rhino Ark,demo,Attendance sheet,"2025-Q3 report, p.18",2025-11-01,Y
-2026-Q1,O2.2-2,MAU,total,All,2,Rhino Ark,demo,Attendance sheet,"2026-Q1 report, p.10",2026-05-03,Y
-2026-Q1,O2.2-2,MAU,sex,Female,1,Rhino Ark,demo,Attendance sheet,"2026-Q1 report, p.10",2026-05-03,Y
-2026-Q1,O2.2-2,MAU,sex,Male,1,Rhino Ark,demo,Attendance sheet,"2026-Q1 report, p.10",2026-05-03,Y
-2026-Q1,O2.2-2,MAU,youth,Youth,1,Rhino Ark,demo,Attendance sheet,"2026-Q1 report, p.10",2026-05-03,Y
-2026-Q2,O2.2-2,MAU,total,All,0,Rhino Ark,demo,Attendance sheet,"2026-Q2 report, p.18",2026-07-17,Y
-2026-Q2,O2.2-2,MAU,sex,Female,0,Rhino Ark,demo,Attendance sheet,"2026-Q2 report, p.18",2026-07-17,Y
-2026-Q2,O2.2-2,MAU,sex,Male,0,Rhino Ark,demo,Attendance sheet,"2026-Q2 report, p.18",2026-07-17,Y
-2026-Q2,O2.2-2,MAU,youth,Youth,0,Rhino Ark,demo,Attendance sheet,"2026-Q2 report, p.18",2026-07-17,Y
-2025-Q1,O2.2-2,TSV,total,All,1,KWCA/TTWCA,demo,Attendance sheet,"2025-Q1 report, p.11",2025-05-05,Y
-2025-Q1,O2.2-2,TSV,sex,Female,1,KWCA/TTWCA,demo,Attendance sheet,"2025-Q1 report, p.11",2025-05-05,Y
-2025-Q1,O2.2-2,TSV,sex,Male,0,KWCA/TTWCA,demo,Attendance sheet,"2025-Q1 report, p.11",2025-05-05,Y
-2025-Q1,O2.2-2,TSV,youth,Youth,0,KWCA/TTWCA,demo,Attendance sheet,"2025-Q1 report, p.11",2025-05-05,Y
-2025-Q2,O2.2-2,TSV,total,All,1,KWCA/TTWCA,demo,Attendance sheet,"2025-Q2 report, p.17",2025-08-05,Y
-2025-Q2,O2.2-2,TSV,sex,Female,1,KWCA/TTWCA,demo,Attendance sheet,"2025-Q2 report, p.17",2025-08-05,Y
-2025-Q2,O2.2-2,TSV,sex,Male,0,KWCA/TTWCA,demo,Attendance sheet,"2025-Q2 report, p.17",2025-08-05,Y
-2025-Q2,O2.2-2,TSV,youth,Youth,0,KWCA/TTWCA,demo,Attendance sheet,"2025-Q2 report, p.17",2025-08-05,Y
-2025-Q4,O2.2-2,TSV,total,All,2,KWCA/TTWCA,demo,Attendance sheet,"2025-Q4 report, p.13",2026-01-19,Y
-2025-Q4,O2.2-2,TSV,sex,Female,1,KWCA/TTWCA,demo,Attendance sheet,"2025-Q4 report, p.13",2026-01-19,Y
-2025-Q4,O2.2-2,TSV,sex,Male,1,KWCA/TTWCA,demo,Attendance sheet,"2025-Q4 report, p.13",2026-01-19,Y
-2025-Q4,O2.2-2,TSV,youth,Youth,1,KWCA/TTWCA,demo,Attendance sheet,"2025-Q4 report, p.13",2026-01-19,Y
-2026-Q1,O2.2-2,TSV,total,All,1,KWCA/TTWCA,demo,Attendance sheet,"2026-Q1 report, p.16",2026-05-08,Y
-2026-Q1,O2.2-2,TSV,sex,Female,1,KWCA/TTWCA,demo,Attendance sheet,"2026-Q1 report, p.16",2026-05-08,Y
-2026-Q1,O2.2-2,TSV,sex,Male,0,KWCA/TTWCA,demo,Attendance sheet,"2026-Q1 report, p.16",2026-05-08,Y
-2026-Q1,O2.2-2,TSV,youth,Youth,0,KWCA/TTWCA,demo,Attendance sheet,"2026-Q1 report, p.16",2026-05-08,Y
-2026-Q2,O2.2-2,TSV,total,All,0,KWCA/TTWCA,demo,Attendance sheet,"2026-Q2 report, p.9",2026-07-27,Y
-2026-Q2,O2.2-2,TSV,sex,Female,0,KWCA/TTWCA,demo,Attendance sheet,"2026-Q2 report, p.9",2026-07-27,Y
-2026-Q2,O2.2-2,TSV,sex,Male,0,KWCA/TTWCA,demo,Attendance sheet,"2026-Q2 report, p.9",2026-07-27,Y
-2026-Q2,O2.2-2,TSV,youth,Youth,0,KWCA/TTWCA,demo,Attendance sheet,"2026-Q2 report, p.9",2026-07-27,Y
-2025-Q1,O2.2-2,TSV,total,All,1,Rhino Ark,demo,Attendance sheet,"2025-Q1 report, p.15",2025-04-10,Y
-2025-Q1,O2.2-2,TSV,sex,Female,0,Rhino Ark,demo,Attendance sheet,"2025-Q1 report, p.15",2025-04-10,Y
-2025-Q1,O2.2-2,TSV,sex,Male,1,Rhino Ark,demo,Attendance sheet,"2025-Q1 report, p.15",2025-04-10,Y
-2025-Q1,O2.2-2,TSV,youth,Youth,0,Rhino Ark,demo,Attendance sheet,"2025-Q1 report, p.15",2025-04-10,Y
-2025-Q2,O2.2-2,TSV,total,All,0,Rhino Ark,demo,Attendance sheet,"2025-Q2 report, p.14",2025-07-21,Y
-2025-Q2,O2.2-2,TSV,sex,Female,0,Rhino Ark,demo,Attendance sheet,"2025-Q2 report, p.14",2025-07-21,Y
-2025-Q2,O2.2-2,TSV,sex,Male,0,Rhino Ark,demo,Attendance sheet,"2025-Q2 report, p.14",2025-07-21,Y
-2025-Q2,O2.2-2,TSV,youth,Youth,0,Rhino Ark,demo,Attendance sheet,"2025-Q2 report, p.14",2025-07-21,Y
-2025-Q3,O2.2-2,TSV,total,All,1,Rhino Ark,demo,Attendance sheet,"2025-Q3 report, p.6",2025-10-24,Y
-2025-Q3,O2.2-2,TSV,sex,Female,1,Rhino Ark,demo,Attendance sheet,"2025-Q3 report, p.6",2025-10-24,Y
-2025-Q3,O2.2-2,TSV,sex,Male,0,Rhino Ark,demo,Attendance sheet,"2025-Q3 report, p.6",2025-10-24,Y
-2025-Q3,O2.2-2,TSV,youth,Youth,0,Rhino Ark,demo,Attendance sheet,"2025-Q3 report, p.6",2025-10-24,Y
-2026-Q1,O2.2-2,TSV,total,All,1,Rhino Ark,demo,Attendance sheet,"2026-Q1 report, p.12",2026-05-06,Y
-2026-Q1,O2.2-2,TSV,sex,Female,1,Rhino Ark,demo,Attendance sheet,"2026-Q1 report, p.12",2026-05-06,Y
-2026-Q1,O2.2-2,TSV,sex,Male,0,Rhino Ark,demo,Attendance sheet,"2026-Q1 report, p.12",2026-05-06,Y
-2026-Q1,O2.2-2,TSV,youth,Youth,0,Rhino Ark,demo,Attendance sheet,"2026-Q1 report, p.12",2026-05-06,Y
-2026-Q2,O2.2-2,TSV,total,All,0,Rhino Ark,demo,Attendance sheet,"2026-Q2 report, p.5",2026-07-25,Y
-2026-Q2,O2.2-2,TSV,sex,Female,0,Rhino Ark,demo,Attendance sheet,"2026-Q2 report, p.5",2026-07-25,Y
-2026-Q2,O2.2-2,TSV,sex,Male,0,Rhino Ark,demo,Attendance sheet,"2026-Q2 report, p.5",2026-07-25,Y
-2026-Q2,O2.2-2,TSV,youth,Youth,0,Rhino Ark,demo,Attendance sheet,"2026-Q2 report, p.5",2026-07-25,Y
-2025-Q1,O2.2-3,MAU,total,All,0,Rhino Ark,demo,Narrative report,"2025-Q1 report, p.12",2025-05-06,Y
-2025-Q2,O2.2-3,MAU,total,All,0,Rhino Ark,demo,Narrative report,"2025-Q2 report, p.14",2025-07-19,Y
-2025-Q3,O2.2-3,MAU,total,All,0,Rhino Ark,demo,Narrative report,"2025-Q3 report, p.17",2025-11-05,Y
-2026-Q1,O2.2-3,MAU,total,All,0,Rhino Ark,demo,Narrative report,"2026-Q1 report, p.3",2026-04-28,Y
-2026-Q2,O2.2-3,MAU,total,All,0,Rhino Ark,demo,Narrative report,"2026-Q2 report, p.4",2026-07-16,Y
-2025-Q1,O2.2-3,MAU,total,All,0,KWCA/TTWCA,demo,Narrative report,"2025-Q1 report, p.11",2025-04-16,Y
-2025-Q2,O2.2-3,MAU,total,All,0,KWCA/TTWCA,demo,Narrative report,"2025-Q2 report, p.4",2025-07-22,Y
-2025-Q4,O2.2-3,MAU,total,All,0,KWCA/TTWCA,demo,Narrative report,"2025-Q4 report, p.5",2026-02-02,Y
-2026-Q1,O2.2-3,MAU,total,All,0,KWCA/TTWCA,demo,Narrative report,"2026-Q1 report, p.5",2026-04-23,Y
-2026-Q2,O2.2-3,MAU,total,All,0,KWCA/TTWCA,demo,Narrative report,"2026-Q2 report, p.7",2026-07-31,Y
-2025-Q1,O2.2-3,TSV,total,All,0,Rhino Ark,demo,Narrative report,"2025-Q1 report, p.11",2025-05-07,Y
-2025-Q2,O2.2-3,TSV,total,All,0,Rhino Ark,demo,Narrative report,"2025-Q2 report, p.2",2025-07-10,Y
-2025-Q3,O2.2-3,TSV,total,All,0,Rhino Ark,demo,Narrative report,"2025-Q3 report, p.12",2025-11-03,Y
-2026-Q1,O2.2-3,TSV,total,All,0,Rhino Ark,demo,Narrative report,"2026-Q1 report, p.3",2026-04-18,Y
-2026-Q2,O2.2-3,TSV,total,All,0,Rhino Ark,demo,Narrative report,"2026-Q2 report, p.13",2026-07-20,Y
-2025-Q1,O2.2-3,TSV,total,All,0,KWCA/TTWCA,demo,Narrative report,"2025-Q1 report, p.15",2025-04-13,Y
-2025-Q2,O2.2-3,TSV,total,All,0,KWCA/TTWCA,demo,Narrative report,"2025-Q2 report, p.9",2025-07-25,Y
-2025-Q4,O2.2-3,TSV,total,All,0,KWCA/TTWCA,demo,Narrative report,"2025-Q4 report, p.15",2026-01-27,Y
-2026-Q1,O2.2-3,TSV,total,All,0,KWCA/TTWCA,demo,Narrative report,"2026-Q1 report, p.7",2026-04-14,Y
-2026-Q2,O2.2-3,TSV,total,All,0,KWCA/TTWCA,demo,Narrative report,"2026-Q2 report, p.7",2026-07-11,Y
-2025-Q4,O2.2-4,MAU,total,All,55.6,WWF-Kenya,demo,Survey or assessment report,"2025-Q4 report, p.9",2026-01-24,Y
-2025-Q4,O2.2-4,TSV,total,All,55.6,WWF-Kenya,demo,Survey or assessment report,"2025-Q4 report, p.6",2026-01-16,Y
-2025-Q1,O2.3-1,MAU,total,All,1.0,Rhino Ark,demo,Narrative report,"2025-Q1 report, p.11",2025-04-29,Y
-2025-Q2,O2.3-1,MAU,total,All,1.0,Rhino Ark,demo,Narrative report,"2025-Q2 report, p.15",2025-07-31,Y
-2025-Q3,O2.3-1,MAU,total,All,0.7999999999999998,Rhino Ark,demo,Narrative report,"2025-Q3 report, p.10",2025-10-23,Y
-2026-Q1,O2.3-1,MAU,total,All,2.0,Rhino Ark,demo,Narrative report,"2026-Q1 report, p.11",2026-04-15,Y
-2026-Q2,O2.3-1,MAU,total,All,0.6000000000000005,Rhino Ark,demo,Narrative report,"2026-Q2 report, p.14",2026-08-05,Y
-2025-Q2,O2.3-2,TSV,total,All,387.6,CIFOR-ICRAF,demo,Narrative report,"2025-Q2 report, p.3",2025-08-07,Y
-2025-Q3,O2.3-2,TSV,total,All,227.19999999999993,CIFOR-ICRAF,demo,Narrative report,"2025-Q3 report, p.17",2025-11-04,Y
-2025-Q4,O2.3-2,TSV,total,All,142.60000000000002,CIFOR-ICRAF,demo,Narrative report,"2025-Q4 report, p.11",2026-02-02,Y
-2026-Q1,O2.3-2,TSV,total,All,284.5000000000001,CIFOR-ICRAF,demo,Narrative report,"2026-Q1 report, p.9",2026-04-28,Y
-2026-Q2,O2.3-2,TSV,total,All,146.0999999999999,CIFOR-ICRAF,demo,Narrative report,"2026-Q2 report, p.13",2026-07-16,Y
-2025-Q1,O2.3-2,TSV,total,All,128.8,KWCA/TTWCA,demo,Narrative report,"2025-Q1 report, p.8",2025-04-28,Y
-2025-Q2,O2.3-2,TSV,total,All,129.59999999999997,KWCA/TTWCA,demo,Narrative report,"2025-Q2 report, p.10",2025-07-30,Y
-2025-Q4,O2.3-2,TSV,total,All,246.60000000000002,KWCA/TTWCA,demo,Narrative report,"2025-Q4 report, p.6",2026-01-29,Y
-2026-Q1,O2.3-2,TSV,total,All,189.60000000000002,KWCA/TTWCA,demo,Narrative report,"2026-Q1 report, p.5",2026-05-07,Y
-2026-Q2,O2.3-2,TSV,total,All,97.39999999999998,KWCA/TTWCA,demo,Narrative report,"2026-Q2 report, p.3",2026-07-18,Y
-2025-Q1,O2.3-3,MAU,total,All,31.3,Rhino Ark,demo,Narrative report,"2025-Q1 report, p.13",2025-04-25,Y
-2025-Q2,O2.3-3,MAU,total,All,38.2,Rhino Ark,demo,Narrative report,"2025-Q2 report, p.18",2025-08-07,Y
-2025-Q3,O2.3-3,MAU,total,All,28.5,Rhino Ark,demo,Narrative report,"2025-Q3 report, p.10",2025-11-04,Y
-2026-Q1,O2.3-3,MAU,total,All,63.0,Rhino Ark,demo,Narrative report,"2026-Q1 report, p.7",2026-04-17,Y
-2026-Q2,O2.3-3,MAU,total,All,46.400000000000006,Rhino Ark,demo,Narrative report,"2026-Q2 report, p.17",2026-08-03,Y
-2025-Q2,O3.1-1,MAU,total,All,0,CIFOR-ICRAF,demo,Narrative report,"2025-Q2 report, p.13",2025-07-11,Y
-2025-Q3,O3.1-1,MAU,total,All,1,CIFOR-ICRAF,demo,Narrative report,"2025-Q3 report, p.14",2025-10-09,Y
-2025-Q4,O3.1-1,MAU,total,All,0,CIFOR-ICRAF,demo,Narrative report,"2025-Q4 report, p.10",2026-01-26,Y
-2026-Q1,O3.1-1,MAU,total,All,0,CIFOR-ICRAF,demo,Narrative report,"2026-Q1 report, p.5",2026-04-23,Y
-2026-Q2,O3.1-1,MAU,total,All,0,CIFOR-ICRAF,demo,Narrative report,"2026-Q2 report, p.13",2026-07-30,Y
-2025-Q2,O3.1-1,TSV,total,All,0,CIFOR-ICRAF,demo,Narrative report,"2025-Q2 report, p.10",2025-07-27,Y
-2025-Q3,O3.1-1,TSV,total,All,0,CIFOR-ICRAF,demo,Narrative report,"2025-Q3 report, p.14",2025-11-04,Y
-2025-Q4,O3.1-1,TSV,total,All,1,CIFOR-ICRAF,demo,Narrative report,"2025-Q4 report, p.13",2026-01-12,Y
-2026-Q1,O3.1-1,TSV,total,All,0,CIFOR-ICRAF,demo,Narrative report,"2026-Q1 report, p.9",2026-04-24,Y
-2026-Q2,O3.1-1,TSV,total,All,0,CIFOR-ICRAF,demo,Narrative report,"2026-Q2 report, p.2",2026-07-28,Y
-2025-Q2,O3.1-2,MAU,total,All,1254,CIFOR-ICRAF,demo,Attendance sheet,"2025-Q2 report, p.6",2025-07-21,Y
-2025-Q2,O3.1-2,MAU,sex,Female,570,CIFOR-ICRAF,demo,Attendance sheet,"2025-Q2 report, p.6",2025-07-21,Y
-2025-Q2,O3.1-2,MAU,sex,Male,684,CIFOR-ICRAF,demo,Attendance sheet,"2025-Q2 report, p.6",2025-07-21,Y
-2025-Q2,O3.1-2,MAU,youth,Youth,318,CIFOR-ICRAF,demo,Attendance sheet,"2025-Q2 report, p.6",2025-07-21,Y
-2025-Q3,O3.1-2,MAU,total,All,510,CIFOR-ICRAF,demo,Attendance sheet,"2025-Q3 report, p.15",2025-10-27,Y
-2025-Q3,O3.1-2,MAU,sex,Female,230,CIFOR-ICRAF,demo,Attendance sheet,"2025-Q3 report, p.15",2025-10-27,Y
-2025-Q3,O3.1-2,MAU,sex,Male,280,CIFOR-ICRAF,demo,Attendance sheet,"2025-Q3 report, p.15",2025-10-27,Y
-2025-Q3,O3.1-2,MAU,youth,Youth,159,CIFOR-ICRAF,demo,Attendance sheet,"2025-Q3 report, p.15",2025-10-27,Y
-2025-Q4,O3.1-2,MAU,total,All,627,CIFOR-ICRAF,demo,Attendance sheet,"2025-Q4 report, p.15",2026-01-29,Y
-2025-Q4,O3.1-2,MAU,sex,Female,298,CIFOR-ICRAF,demo,Attendance sheet,"2025-Q4 report, p.15",2026-01-29,Y
-2025-Q4,O3.1-2,MAU,sex,Male,329,CIFOR-ICRAF,demo,Attendance sheet,"2025-Q4 report, p.15",2026-01-29,Y
-2025-Q4,O3.1-2,MAU,youth,Youth,163,CIFOR-ICRAF,demo,Attendance sheet,"2025-Q4 report, p.15",2026-01-29,Y
-2026-Q1,O3.1-2,MAU,total,All,494,CIFOR-ICRAF,demo,Attendance sheet,"2026-Q1 report, p.15",2026-04-17,Y
-2026-Q1,O3.1-2,MAU,sex,Female,209,CIFOR-ICRAF,demo,Attendance sheet,"2026-Q1 report, p.15",2026-04-17,Y
-2026-Q1,O3.1-2,MAU,sex,Male,285,CIFOR-ICRAF,demo,Attendance sheet,"2026-Q1 report, p.15",2026-04-17,Y
-2026-Q1,O3.1-2,MAU,youth,Youth,145,CIFOR-ICRAF,demo,Attendance sheet,"2026-Q1 report, p.15",2026-04-17,Y
-2026-Q2,O3.1-2,MAU,total,All,929,CIFOR-ICRAF,demo,Attendance sheet,"2026-Q2 report, p.16",2026-07-23,Y
-2026-Q2,O3.1-2,MAU,sex,Female,388,CIFOR-ICRAF,demo,Attendance sheet,"2026-Q2 report, p.16",2026-07-23,Y
-2026-Q2,O3.1-2,MAU,sex,Male,541,CIFOR-ICRAF,demo,Attendance sheet,"2026-Q2 report, p.16",2026-07-23,Y
-2026-Q2,O3.1-2,MAU,youth,Youth,261,CIFOR-ICRAF,demo,Attendance sheet,"2026-Q2 report, p.16",2026-07-23,Y
-2025-Q2,O3.1-2,TSV,total,All,817,CIFOR-ICRAF,demo,Attendance sheet,"2025-Q2 report, p.5",2025-07-30,Y
-2025-Q2,O3.1-2,TSV,sex,Female,402,CIFOR-ICRAF,demo,Attendance sheet,"2025-Q2 report, p.5",2025-07-30,Y
-2025-Q2,O3.1-2,TSV,sex,Male,415,CIFOR-ICRAF,demo,Attendance sheet,"2025-Q2 report, p.5",2025-07-30,Y
-2025-Q2,O3.1-2,TSV,youth,Youth,269,CIFOR-ICRAF,demo,Attendance sheet,"2025-Q2 report, p.5",2025-07-30,Y
-2025-Q3,O3.1-2,TSV,total,All,332,CIFOR-ICRAF,demo,Attendance sheet,"2025-Q3 report, p.13",2025-10-10,Y
-2025-Q3,O3.1-2,TSV,sex,Female,148,CIFOR-ICRAF,demo,Attendance sheet,"2025-Q3 report, p.13",2025-10-10,Y
-2025-Q3,O3.1-2,TSV,sex,Male,184,CIFOR-ICRAF,demo,Attendance sheet,"2025-Q3 report, p.13",2025-10-10,Y
-2025-Q3,O3.1-2,TSV,youth,Youth,111,CIFOR-ICRAF,demo,Attendance sheet,"2025-Q3 report, p.13",2025-10-10,Y
-2025-Q4,O3.1-2,TSV,total,All,408,CIFOR-ICRAF,demo,Attendance sheet,"2025-Q4 report, p.5",2026-02-05,Y
-2025-Q4,O3.1-2,TSV,sex,Female,182,CIFOR-ICRAF,demo,Attendance sheet,"2025-Q4 report, p.5",2026-02-05,Y
-2025-Q4,O3.1-2,TSV,sex,Male,226,CIFOR-ICRAF,demo,Attendance sheet,"2025-Q4 report, p.5",2026-02-05,Y
-2025-Q4,O3.1-2,TSV,youth,Youth,107,CIFOR-ICRAF,demo,Attendance sheet,"2025-Q4 report, p.5",2026-02-05,Y
-2026-Q1,O3.1-2,TSV,total,All,322,CIFOR-ICRAF,demo,Attendance sheet,"2026-Q1 report, p.8",2026-04-29,Y
-2026-Q1,O3.1-2,TSV,sex,Female,155,CIFOR-ICRAF,demo,Attendance sheet,"2026-Q1 report, p.8",2026-04-29,Y
-2026-Q1,O3.1-2,TSV,sex,Male,167,CIFOR-ICRAF,demo,Attendance sheet,"2026-Q1 report, p.8",2026-04-29,Y
-2026-Q1,O3.1-2,TSV,youth,Youth,81,CIFOR-ICRAF,demo,Attendance sheet,"2026-Q1 report, p.8",2026-04-29,Y
-2026-Q2,O3.1-2,TSV,total,All,605,CIFOR-ICRAF,demo,Attendance sheet,"2026-Q2 report, p.3",2026-08-03,Y
-2026-Q2,O3.1-2,TSV,sex,Female,282,CIFOR-ICRAF,demo,Attendance sheet,"2026-Q2 report, p.3",2026-08-03,Y
-2026-Q2,O3.1-2,TSV,sex,Male,323,CIFOR-ICRAF,demo,Attendance sheet,"2026-Q2 report, p.3",2026-08-03,Y
-2026-Q2,O3.1-2,TSV,youth,Youth,206,CIFOR-ICRAF,demo,Attendance sheet,"2026-Q2 report, p.3",2026-08-03,Y
-2025-Q2,O3.1-3,MAU,total,All,25,CIFOR-ICRAF,demo,Attendance sheet,"2025-Q2 report, p.6",2025-07-13,Y
-2025-Q2,O3.1-3,MAU,sex,Female,12,CIFOR-ICRAF,demo,Attendance sheet,"2025-Q2 report, p.6",2025-07-13,Y
-2025-Q2,O3.1-3,MAU,sex,Male,13,CIFOR-ICRAF,demo,Attendance sheet,"2025-Q2 report, p.6",2025-07-13,Y
-2025-Q2,O3.1-3,MAU,youth,Youth,9,CIFOR-ICRAF,demo,Attendance sheet,"2025-Q2 report, p.6",2025-07-13,Y
-2025-Q3,O3.1-3,MAU,total,All,10,CIFOR-ICRAF,demo,Attendance sheet,"2025-Q3 report, p.5",2025-10-30,Y
-2025-Q3,O3.1-3,MAU,sex,Female,4,CIFOR-ICRAF,demo,Attendance sheet,"2025-Q3 report, p.5",2025-10-30,Y
-2025-Q3,O3.1-3,MAU,sex,Male,6,CIFOR-ICRAF,demo,Attendance sheet,"2025-Q3 report, p.5",2025-10-30,Y
-2025-Q3,O3.1-3,MAU,youth,Youth,4,CIFOR-ICRAF,demo,Attendance sheet,"2025-Q3 report, p.5",2025-10-30,Y
-2025-Q4,O3.1-3,MAU,total,All,12,CIFOR-ICRAF,demo,Attendance sheet,"2025-Q4 report, p.13",2026-02-03,Y
-2025-Q4,O3.1-3,MAU,sex,Female,6,CIFOR-ICRAF,demo,Attendance sheet,"2025-Q4 report, p.13",2026-02-03,Y
-2025-Q4,O3.1-3,MAU,sex,Male,6,CIFOR-ICRAF,demo,Attendance sheet,"2025-Q4 report, p.13",2026-02-03,Y
-2025-Q4,O3.1-3,MAU,youth,Youth,4,CIFOR-ICRAF,demo,Attendance sheet,"2025-Q4 report, p.13",2026-02-03,Y
-2026-Q1,O3.1-3,MAU,total,All,17,CIFOR-ICRAF,demo,Attendance sheet,"2026-Q1 report, p.2",2026-04-14,Y
-2026-Q1,O3.1-3,MAU,sex,Female,8,CIFOR-ICRAF,demo,Attendance sheet,"2026-Q1 report, p.2",2026-04-14,Y
-2026-Q1,O3.1-3,MAU,sex,Male,9,CIFOR-ICRAF,demo,Attendance sheet,"2026-Q1 report, p.2",2026-04-14,Y
-2026-Q1,O3.1-3,MAU,youth,Youth,7,CIFOR-ICRAF,demo,Attendance sheet,"2026-Q1 report, p.2",2026-04-14,Y
-2026-Q2,O3.1-3,MAU,total,All,8,CIFOR-ICRAF,demo,Attendance sheet,"2026-Q2 report, p.15",2026-07-25,Y
-2026-Q2,O3.1-3,MAU,sex,Female,3,CIFOR-ICRAF,demo,Attendance sheet,"2026-Q2 report, p.15",2026-07-25,Y
-2026-Q2,O3.1-3,MAU,sex,Male,5,CIFOR-ICRAF,demo,Attendance sheet,"2026-Q2 report, p.15",2026-07-25,Y
-2026-Q2,O3.1-3,MAU,youth,Youth,3,CIFOR-ICRAF,demo,Attendance sheet,"2026-Q2 report, p.15",2026-07-25,Y
-2025-Q2,O3.1-3,TSV,total,All,26,CIFOR-ICRAF,demo,Attendance sheet,"2025-Q2 report, p.16",2025-08-02,Y
-2025-Q2,O3.1-3,TSV,sex,Female,11,CIFOR-ICRAF,demo,Attendance sheet,"2025-Q2 report, p.16",2025-08-02,Y
-2025-Q2,O3.1-3,TSV,sex,Male,15,CIFOR-ICRAF,demo,Attendance sheet,"2025-Q2 report, p.16",2025-08-02,Y
-2025-Q2,O3.1-3,TSV,youth,Youth,9,CIFOR-ICRAF,demo,Attendance sheet,"2025-Q2 report, p.16",2025-08-02,Y
-2025-Q3,O3.1-3,TSV,total,All,11,CIFOR-ICRAF,demo,Attendance sheet,"2025-Q3 report, p.16",2025-10-25,Y
-2025-Q3,O3.1-3,TSV,sex,Female,5,CIFOR-ICRAF,demo,Attendance sheet,"2025-Q3 report, p.16",2025-10-25,Y
-2025-Q3,O3.1-3,TSV,sex,Male,6,CIFOR-ICRAF,demo,Attendance sheet,"2025-Q3 report, p.16",2025-10-25,Y
-2025-Q3,O3.1-3,TSV,youth,Youth,5,CIFOR-ICRAF,demo,Attendance sheet,"2025-Q3 report, p.16",2025-10-25,Y
-2025-Q4,O3.1-3,TSV,total,All,12,CIFOR-ICRAF,demo,Attendance sheet,"2025-Q4 report, p.18",2026-01-18,Y
-2025-Q4,O3.1-3,TSV,sex,Female,5,CIFOR-ICRAF,demo,Attendance sheet,"2025-Q4 report, p.18",2026-01-18,Y
-2025-Q4,O3.1-3,TSV,sex,Male,7,CIFOR-ICRAF,demo,Attendance sheet,"2025-Q4 report, p.18",2026-01-18,Y
-2025-Q4,O3.1-3,TSV,youth,Youth,5,CIFOR-ICRAF,demo,Attendance sheet,"2025-Q4 report, p.18",2026-01-18,Y
-2026-Q1,O3.1-3,TSV,total,All,17,CIFOR-ICRAF,demo,Attendance sheet,"2026-Q1 report, p.3",2026-04-24,Y
-2026-Q1,O3.1-3,TSV,sex,Female,7,CIFOR-ICRAF,demo,Attendance sheet,"2026-Q1 report, p.3",2026-04-24,Y
-2026-Q1,O3.1-3,TSV,sex,Male,10,CIFOR-ICRAF,demo,Attendance sheet,"2026-Q1 report, p.3",2026-04-24,Y
-2026-Q1,O3.1-3,TSV,youth,Youth,8,CIFOR-ICRAF,demo,Attendance sheet,"2026-Q1 report, p.3",2026-04-24,Y
-2026-Q2,O3.1-3,TSV,total,All,8,CIFOR-ICRAF,demo,Attendance sheet,"2026-Q2 report, p.5",2026-07-24,Y
-2026-Q2,O3.1-3,TSV,sex,Female,4,CIFOR-ICRAF,demo,Attendance sheet,"2026-Q2 report, p.5",2026-07-24,Y
-2026-Q2,O3.1-3,TSV,sex,Male,4,CIFOR-ICRAF,demo,Attendance sheet,"2026-Q2 report, p.5",2026-07-24,Y
-2026-Q2,O3.1-3,TSV,youth,Youth,3,CIFOR-ICRAF,demo,Attendance sheet,"2026-Q2 report, p.5",2026-07-24,Y
-2025-Q2,O3.1-4,MAU,total,All,1,CIFOR-ICRAF,demo,Narrative report,"2025-Q2 report, p.16",2025-07-25,Y
-2025-Q3,O3.1-4,MAU,total,All,1,CIFOR-ICRAF,demo,Narrative report,"2025-Q3 report, p.15",2025-10-12,Y
-2025-Q4,O3.1-4,MAU,total,All,1,CIFOR-ICRAF,demo,Narrative report,"2025-Q4 report, p.5",2026-02-05,Y
-2026-Q1,O3.1-4,MAU,total,All,0,CIFOR-ICRAF,demo,Narrative report,"2026-Q1 report, p.8",2026-04-22,Y
-2026-Q2,O3.1-4,MAU,total,All,1,CIFOR-ICRAF,demo,Narrative report,"2026-Q2 report, p.16",2026-08-06,Y
-2025-Q2,O3.1-4,TSV,total,All,1,CIFOR-ICRAF,demo,Narrative report,"2025-Q2 report, p.9",2025-07-22,Y
-2025-Q3,O3.1-4,TSV,total,All,1,CIFOR-ICRAF,demo,Narrative report,"2025-Q3 report, p.12",2025-11-04,Y
-2025-Q4,O3.1-4,TSV,total,All,1,CIFOR-ICRAF,demo,Narrative report,"2025-Q4 report, p.16",2026-01-21,Y
-2026-Q1,O3.1-4,TSV,total,All,1,CIFOR-ICRAF,demo,Narrative report,"2026-Q1 report, p.15",2026-05-02,Y
-2026-Q2,O3.1-4,TSV,total,All,1,CIFOR-ICRAF,demo,Narrative report,"2026-Q2 report, p.5",2026-07-19,Y
-2025-Q2,O3.2-1,MAU,total,All,13,CIFOR-ICRAF,demo,Attendance sheet,"2025-Q2 report, p.12",2025-07-30,Y
-2025-Q2,O3.2-1,MAU,sex,Female,6,CIFOR-ICRAF,demo,Attendance sheet,"2025-Q2 report, p.12",2025-07-30,Y
-2025-Q2,O3.2-1,MAU,sex,Male,7,CIFOR-ICRAF,demo,Attendance sheet,"2025-Q2 report, p.12",2025-07-30,Y
-2025-Q2,O3.2-1,MAU,youth,Youth,6,CIFOR-ICRAF,demo,Attendance sheet,"2025-Q2 report, p.12",2025-07-30,Y
-2025-Q3,O3.2-1,MAU,total,All,6,CIFOR-ICRAF,demo,Attendance sheet,"2025-Q3 report, p.15",2025-11-05,Y
-2025-Q3,O3.2-1,MAU,sex,Female,3,CIFOR-ICRAF,demo,Attendance sheet,"2025-Q3 report, p.15",2025-11-05,Y
-2025-Q3,O3.2-1,MAU,sex,Male,3,CIFOR-ICRAF,demo,Attendance sheet,"2025-Q3 report, p.15",2025-11-05,Y
-2025-Q3,O3.2-1,MAU,youth,Youth,3,CIFOR-ICRAF,demo,Attendance sheet,"2025-Q3 report, p.15",2025-11-05,Y
-2025-Q4,O3.2-1,MAU,total,All,6,CIFOR-ICRAF,demo,Attendance sheet,"2025-Q4 report, p.11",2026-01-28,Y
-2025-Q4,O3.2-1,MAU,sex,Female,3,CIFOR-ICRAF,demo,Attendance sheet,"2025-Q4 report, p.11",2026-01-28,Y
-2025-Q4,O3.2-1,MAU,sex,Male,3,CIFOR-ICRAF,demo,Attendance sheet,"2025-Q4 report, p.11",2026-01-28,Y
-2025-Q4,O3.2-1,MAU,youth,Youth,3,CIFOR-ICRAF,demo,Attendance sheet,"2025-Q4 report, p.11",2026-01-28,Y
-2026-Q1,O3.2-1,MAU,total,All,8,CIFOR-ICRAF,demo,Attendance sheet,"2026-Q1 report, p.18",2026-04-15,Y
-2026-Q1,O3.2-1,MAU,sex,Female,4,CIFOR-ICRAF,demo,Attendance sheet,"2026-Q1 report, p.18",2026-04-15,Y
-2026-Q1,O3.2-1,MAU,sex,Male,4,CIFOR-ICRAF,demo,Attendance sheet,"2026-Q1 report, p.18",2026-04-15,Y
-2026-Q1,O3.2-1,MAU,youth,Youth,4,CIFOR-ICRAF,demo,Attendance sheet,"2026-Q1 report, p.18",2026-04-15,Y
-2026-Q2,O3.2-1,MAU,total,All,8,CIFOR-ICRAF,demo,Attendance sheet,"2026-Q2 report, p.5",2026-07-20,Y
-2026-Q2,O3.2-1,MAU,sex,Female,3,CIFOR-ICRAF,demo,Attendance sheet,"2026-Q2 report, p.5",2026-07-20,Y
-2026-Q2,O3.2-1,MAU,sex,Male,5,CIFOR-ICRAF,demo,Attendance sheet,"2026-Q2 report, p.5",2026-07-20,Y
-2026-Q2,O3.2-1,MAU,youth,Youth,4,CIFOR-ICRAF,demo,Attendance sheet,"2026-Q2 report, p.5",2026-07-20,Y
-2025-Q1,O3.2-1,MAU,total,All,4,KWCA/TTWCA,demo,Attendance sheet,"2025-Q1 report, p.10",2025-04-27,Y
-2025-Q1,O3.2-1,MAU,sex,Female,2,KWCA/TTWCA,demo,Attendance sheet,"2025-Q1 report, p.10",2025-04-27,Y
-2025-Q1,O3.2-1,MAU,sex,Male,2,KWCA/TTWCA,demo,Attendance sheet,"2025-Q1 report, p.10",2025-04-27,Y
-2025-Q1,O3.2-1,MAU,youth,Youth,2,KWCA/TTWCA,demo,Attendance sheet,"2025-Q1 report, p.10",2025-04-27,Y
-2025-Q2,O3.2-1,MAU,total,All,5,KWCA/TTWCA,demo,Attendance sheet,"2025-Q2 report, p.2",2025-07-28,Y
-2025-Q2,O3.2-1,MAU,sex,Female,2,KWCA/TTWCA,demo,Attendance sheet,"2025-Q2 report, p.2",2025-07-28,Y
-2025-Q2,O3.2-1,MAU,sex,Male,3,KWCA/TTWCA,demo,Attendance sheet,"2025-Q2 report, p.2",2025-07-28,Y
-2025-Q2,O3.2-1,MAU,youth,Youth,2,KWCA/TTWCA,demo,Attendance sheet,"2025-Q2 report, p.2",2025-07-28,Y
-2025-Q4,O3.2-1,MAU,total,All,8,KWCA/TTWCA,demo,Attendance sheet,"2025-Q4 report, p.10",2026-01-09,Y
-2025-Q4,O3.2-1,MAU,sex,Female,4,KWCA/TTWCA,demo,Attendance sheet,"2025-Q4 report, p.10",2026-01-09,Y
-2025-Q4,O3.2-1,MAU,sex,Male,4,KWCA/TTWCA,demo,Attendance sheet,"2025-Q4 report, p.10",2026-01-09,Y
-2025-Q4,O3.2-1,MAU,youth,Youth,4,KWCA/TTWCA,demo,Attendance sheet,"2025-Q4 report, p.10",2026-01-09,Y
-2026-Q1,O3.2-1,MAU,total,All,5,KWCA/TTWCA,demo,Attendance sheet,"2026-Q1 report, p.11",2026-05-08,Y
-2026-Q1,O3.2-1,MAU,sex,Female,2,KWCA/TTWCA,demo,Attendance sheet,"2026-Q1 report, p.11",2026-05-08,Y
-2026-Q1,O3.2-1,MAU,sex,Male,3,KWCA/TTWCA,demo,Attendance sheet,"2026-Q1 report, p.11",2026-05-08,Y
-2026-Q1,O3.2-1,MAU,youth,Youth,3,KWCA/TTWCA,demo,Attendance sheet,"2026-Q1 report, p.11",2026-05-08,Y
-2026-Q2,O3.2-1,MAU,total,All,5,KWCA/TTWCA,demo,Attendance sheet,"2026-Q2 report, p.6",2026-07-27,Y
-2026-Q2,O3.2-1,MAU,sex,Female,2,KWCA/TTWCA,demo,Attendance sheet,"2026-Q2 report, p.6",2026-07-27,Y
-2026-Q2,O3.2-1,MAU,sex,Male,3,KWCA/TTWCA,demo,Attendance sheet,"2026-Q2 report, p.6",2026-07-27,Y
-2026-Q2,O3.2-1,MAU,youth,Youth,2,KWCA/TTWCA,demo,Attendance sheet,"2026-Q2 report, p.6",2026-07-27,Y
-2025-Q2,O3.2-1,TSV,total,All,13,CIFOR-ICRAF,demo,Attendance sheet,"2025-Q2 report, p.2",2025-07-11,Y
-2025-Q2,O3.2-1,TSV,sex,Female,6,CIFOR-ICRAF,demo,Attendance sheet,"2025-Q2 report, p.2",2025-07-11,Y
-2025-Q2,O3.2-1,TSV,sex,Male,7,CIFOR-ICRAF,demo,Attendance sheet,"2025-Q2 report, p.2",2025-07-11,Y
-2025-Q2,O3.2-1,TSV,youth,Youth,6,CIFOR-ICRAF,demo,Attendance sheet,"2025-Q2 report, p.2",2025-07-11,Y
-2025-Q3,O3.2-1,TSV,total,All,6,CIFOR-ICRAF,demo,Attendance sheet,"2025-Q3 report, p.15",2025-10-23,Y
-2025-Q3,O3.2-1,TSV,sex,Female,3,CIFOR-ICRAF,demo,Attendance sheet,"2025-Q3 report, p.15",2025-10-23,Y
-2025-Q3,O3.2-1,TSV,sex,Male,3,CIFOR-ICRAF,demo,Attendance sheet,"2025-Q3 report, p.15",2025-10-23,Y
-2025-Q3,O3.2-1,TSV,youth,Youth,3,CIFOR-ICRAF,demo,Attendance sheet,"2025-Q3 report, p.15",2025-10-23,Y
-2025-Q4,O3.2-1,TSV,total,All,6,CIFOR-ICRAF,demo,Attendance sheet,"2025-Q4 report, p.12",2026-02-02,Y
-2025-Q4,O3.2-1,TSV,sex,Female,3,CIFOR-ICRAF,demo,Attendance sheet,"2025-Q4 report, p.12",2026-02-02,Y
-2025-Q4,O3.2-1,TSV,sex,Male,3,CIFOR-ICRAF,demo,Attendance sheet,"2025-Q4 report, p.12",2026-02-02,Y
-2025-Q4,O3.2-1,TSV,youth,Youth,3,CIFOR-ICRAF,demo,Attendance sheet,"2025-Q4 report, p.12",2026-02-02,Y
-2026-Q1,O3.2-1,TSV,total,All,7,CIFOR-ICRAF,demo,Attendance sheet,"2026-Q1 report, p.3",2026-04-13,Y
-2026-Q1,O3.2-1,TSV,sex,Female,3,CIFOR-ICRAF,demo,Attendance sheet,"2026-Q1 report, p.3",2026-04-13,Y
-2026-Q1,O3.2-1,TSV,sex,Male,4,CIFOR-ICRAF,demo,Attendance sheet,"2026-Q1 report, p.3",2026-04-13,Y
-2026-Q1,O3.2-1,TSV,youth,Youth,3,CIFOR-ICRAF,demo,Attendance sheet,"2026-Q1 report, p.3",2026-04-13,Y
-2026-Q2,O3.2-1,TSV,total,All,8,CIFOR-ICRAF,demo,Attendance sheet,"2026-Q2 report, p.4",2026-07-17,Y
-2026-Q2,O3.2-1,TSV,sex,Female,3,CIFOR-ICRAF,demo,Attendance sheet,"2026-Q2 report, p.4",2026-07-17,Y
-2026-Q2,O3.2-1,TSV,sex,Male,5,CIFOR-ICRAF,demo,Attendance sheet,"2026-Q2 report, p.4",2026-07-17,Y
-2026-Q2,O3.2-1,TSV,youth,Youth,4,CIFOR-ICRAF,demo,Attendance sheet,"2026-Q2 report, p.4",2026-07-17,Y
-2025-Q1,O3.2-1,TSV,total,All,4,KWCA/TTWCA,demo,Attendance sheet,"2025-Q1 report, p.16",2025-04-22,Y
-2025-Q1,O3.2-1,TSV,sex,Female,2,KWCA/TTWCA,demo,Attendance sheet,"2025-Q1 report, p.16",2025-04-22,Y
-2025-Q1,O3.2-1,TSV,sex,Male,2,KWCA/TTWCA,demo,Attendance sheet,"2025-Q1 report, p.16",2025-04-22,Y
-2025-Q1,O3.2-1,TSV,youth,Youth,2,KWCA/TTWCA,demo,Attendance sheet,"2025-Q1 report, p.16",2025-04-22,Y
-2025-Q2,O3.2-1,TSV,total,All,5,KWCA/TTWCA,demo,Attendance sheet,"2025-Q2 report, p.5",2025-07-20,Y
-2025-Q2,O3.2-1,TSV,sex,Female,2,KWCA/TTWCA,demo,Attendance sheet,"2025-Q2 report, p.5",2025-07-20,Y
-2025-Q2,O3.2-1,TSV,sex,Male,3,KWCA/TTWCA,demo,Attendance sheet,"2025-Q2 report, p.5",2025-07-20,Y
-2025-Q2,O3.2-1,TSV,youth,Youth,3,KWCA/TTWCA,demo,Attendance sheet,"2025-Q2 report, p.5",2025-07-20,Y
-2025-Q4,O3.2-1,TSV,total,All,7,KWCA/TTWCA,demo,Attendance sheet,"2025-Q4 report, p.17",2026-01-25,Y
-2025-Q4,O3.2-1,TSV,sex,Female,3,KWCA/TTWCA,demo,Attendance sheet,"2025-Q4 report, p.17",2026-01-25,Y
-2025-Q4,O3.2-1,TSV,sex,Male,4,KWCA/TTWCA,demo,Attendance sheet,"2025-Q4 report, p.17",2026-01-25,Y
-2025-Q4,O3.2-1,TSV,youth,Youth,3,KWCA/TTWCA,demo,Attendance sheet,"2025-Q4 report, p.17",2026-01-25,Y
-2026-Q1,O3.2-1,TSV,total,All,5,KWCA/TTWCA,demo,Attendance sheet,"2026-Q1 report, p.14",2026-04-28,Y
-2026-Q1,O3.2-1,TSV,sex,Female,2,KWCA/TTWCA,demo,Attendance sheet,"2026-Q1 report, p.14",2026-04-28,Y
-2026-Q1,O3.2-1,TSV,sex,Male,3,KWCA/TTWCA,demo,Attendance sheet,"2026-Q1 report, p.14",2026-04-28,Y
-2026-Q1,O3.2-1,TSV,youth,Youth,2,KWCA/TTWCA,demo,Attendance sheet,"2026-Q1 report, p.14",2026-04-28,Y
-2026-Q2,O3.2-1,TSV,total,All,6,KWCA/TTWCA,demo,Attendance sheet,"2026-Q2 report, p.8",2026-08-02,Y
-2026-Q2,O3.2-1,TSV,sex,Female,3,KWCA/TTWCA,demo,Attendance sheet,"2026-Q2 report, p.8",2026-08-02,Y
-2026-Q2,O3.2-1,TSV,sex,Male,3,KWCA/TTWCA,demo,Attendance sheet,"2026-Q2 report, p.8",2026-08-02,Y
-2026-Q2,O3.2-1,TSV,youth,Youth,3,KWCA/TTWCA,demo,Attendance sheet,"2026-Q2 report, p.8",2026-08-02,Y
-2025-Q2,O3.2-2,MAU,total,All,0,CIFOR-ICRAF,demo,Narrative report,"2025-Q2 report, p.13",2025-07-11,Y
-2025-Q3,O3.2-2,MAU,total,All,0,CIFOR-ICRAF,demo,Narrative report,"2025-Q3 report, p.14",2025-11-05,Y
-2025-Q4,O3.2-2,MAU,total,All,0,CIFOR-ICRAF,demo,Narrative report,"2025-Q4 report, p.3",2026-01-22,Y
-2026-Q1,O3.2-2,MAU,total,All,1,CIFOR-ICRAF,demo,Narrative report,"2026-Q1 report, p.2",2026-04-23,Y
-2026-Q2,O3.2-2,MAU,total,All,0,CIFOR-ICRAF,demo,Narrative report,"2026-Q2 report, p.4",2026-08-05,Y
-2025-Q2,O3.2-2,TSV,total,All,0,CIFOR-ICRAF,demo,Narrative report,"2025-Q2 report, p.12",2025-07-27,Y
-2025-Q3,O3.2-2,TSV,total,All,0,CIFOR-ICRAF,demo,Narrative report,"2025-Q3 report, p.15",2025-10-27,Y
-2025-Q4,O3.2-2,TSV,total,All,0,CIFOR-ICRAF,demo,Narrative report,"2025-Q4 report, p.14",2026-01-31,Y
-2026-Q1,O3.2-2,TSV,total,All,0,CIFOR-ICRAF,demo,Narrative report,"2026-Q1 report, p.15",2026-04-18,Y
-2026-Q2,O3.2-2,TSV,total,All,1,CIFOR-ICRAF,demo,Narrative report,"2026-Q2 report, p.5",2026-07-21,Y
-2025-Q2,O3.3-1,MAU,total,All,0,CIFOR-ICRAF,demo,Narrative report,"2025-Q2 report, p.4",2025-07-21,Y
-2025-Q3,O3.3-1,MAU,total,All,0,CIFOR-ICRAF,demo,Narrative report,"2025-Q3 report, p.11",2025-11-01,Y
-2025-Q4,O3.3-1,MAU,total,All,0,CIFOR-ICRAF,demo,Narrative report,"2025-Q4 report, p.12",2026-01-16,Y
-2026-Q1,O3.3-1,MAU,total,All,0,CIFOR-ICRAF,demo,Narrative report,"2026-Q1 report, p.12",2026-05-03,Y
-2026-Q2,O3.3-1,MAU,total,All,0,CIFOR-ICRAF,demo,Narrative report,"2026-Q2 report, p.7",2026-07-11,Y
-2025-Q1,O3.3-1,MAU,total,All,0,KWCA/TTWCA,demo,Narrative report,"2025-Q1 report, p.18",2025-04-29,Y
-2025-Q2,O3.3-1,MAU,total,All,0,KWCA/TTWCA,demo,Narrative report,"2025-Q2 report, p.5",2025-07-25,Y
-2025-Q4,O3.3-1,MAU,total,All,0,KWCA/TTWCA,demo,Narrative report,"2025-Q4 report, p.18",2026-01-15,Y
-2026-Q1,O3.3-1,MAU,total,All,0,KWCA/TTWCA,demo,Narrative report,"2026-Q1 report, p.13",2026-04-20,Y
-2026-Q2,O3.3-1,MAU,total,All,0,KWCA/TTWCA,demo,Narrative report,"2026-Q2 report, p.6",2026-07-16,Y
-2025-Q2,O3.3-1,TSV,total,All,0,CIFOR-ICRAF,demo,Narrative report,"2025-Q2 report, p.5",2025-07-13,Y
-2025-Q3,O3.3-1,TSV,total,All,0,CIFOR-ICRAF,demo,Narrative report,"2025-Q3 report, p.10",2025-10-15,Y
-2025-Q4,O3.3-1,TSV,total,All,0,CIFOR-ICRAF,demo,Narrative report,"2025-Q4 report, p.7",2026-01-28,Y
-2026-Q1,O3.3-1,TSV,total,All,0,CIFOR-ICRAF,demo,Narrative report,"2026-Q1 report, p.6",2026-05-03,Y
-2026-Q2,O3.3-1,TSV,total,All,0,CIFOR-ICRAF,demo,Narrative report,"2026-Q2 report, p.4",2026-07-14,Y
-2025-Q1,O3.3-1,TSV,total,All,0,KWCA/TTWCA,demo,Narrative report,"2025-Q1 report, p.17",2025-04-23,Y
-2025-Q2,O3.3-1,TSV,total,All,0,KWCA/TTWCA,demo,Narrative report,"2025-Q2 report, p.16",2025-07-30,Y
-2025-Q4,O3.3-1,TSV,total,All,0,KWCA/TTWCA,demo,Narrative report,"2025-Q4 report, p.12",2026-02-05,Y
-2026-Q1,O3.3-1,TSV,total,All,0,KWCA/TTWCA,demo,Narrative report,"2026-Q1 report, p.12",2026-04-13,Y
-2026-Q2,O3.3-1,TSV,total,All,0,KWCA/TTWCA,demo,Narrative report,"2026-Q2 report, p.16",2026-07-11,Y
-2025-Q2,O3.3-2,MAU,total,All,3,CIFOR-ICRAF,demo,Attendance sheet,"2025-Q2 report, p.18",2025-07-21,Y
-2025-Q2,O3.3-2,MAU,sex,Female,1,CIFOR-ICRAF,demo,Attendance sheet,"2025-Q2 report, p.18",2025-07-21,Y
-2025-Q2,O3.3-2,MAU,sex,Male,2,CIFOR-ICRAF,demo,Attendance sheet,"2025-Q2 report, p.18",2025-07-21,Y
-2025-Q2,O3.3-2,MAU,youth,Youth,1,CIFOR-ICRAF,demo,Attendance sheet,"2025-Q2 report, p.18",2025-07-21,Y
-2025-Q3,O3.3-2,MAU,total,All,1,CIFOR-ICRAF,demo,Attendance sheet,"2025-Q3 report, p.3",2025-10-23,Y
-2025-Q3,O3.3-2,MAU,sex,Female,0,CIFOR-ICRAF,demo,Attendance sheet,"2025-Q3 report, p.3",2025-10-23,Y
-2025-Q3,O3.3-2,MAU,sex,Male,1,CIFOR-ICRAF,demo,Attendance sheet,"2025-Q3 report, p.3",2025-10-23,Y
-2025-Q3,O3.3-2,MAU,youth,Youth,0,CIFOR-ICRAF,demo,Attendance sheet,"2025-Q3 report, p.3",2025-10-23,Y
-2025-Q4,O3.3-2,MAU,total,All,2,CIFOR-ICRAF,demo,Attendance sheet,"2025-Q4 report, p.8",2026-01-19,Y
-2025-Q4,O3.3-2,MAU,sex,Female,1,CIFOR-ICRAF,demo,Attendance sheet,"2025-Q4 report, p.8",2026-01-19,Y
-2025-Q4,O3.3-2,MAU,sex,Male,1,CIFOR-ICRAF,demo,Attendance sheet,"2025-Q4 report, p.8",2026-01-19,Y
-2025-Q4,O3.3-2,MAU,youth,Youth,1,CIFOR-ICRAF,demo,Attendance sheet,"2025-Q4 report, p.8",2026-01-19,Y
-2026-Q1,O3.3-2,MAU,total,All,1,CIFOR-ICRAF,demo,Attendance sheet,"2026-Q1 report, p.3",2026-04-23,Y
-2026-Q1,O3.3-2,MAU,sex,Female,0,CIFOR-ICRAF,demo,Attendance sheet,"2026-Q1 report, p.3",2026-04-23,Y
-2026-Q1,O3.3-2,MAU,sex,Male,1,CIFOR-ICRAF,demo,Attendance sheet,"2026-Q1 report, p.3",2026-04-23,Y
-2026-Q1,O3.3-2,MAU,youth,Youth,0,CIFOR-ICRAF,demo,Attendance sheet,"2026-Q1 report, p.3",2026-04-23,Y
-2026-Q2,O3.3-2,MAU,total,All,2,CIFOR-ICRAF,demo,Attendance sheet,"2026-Q2 report, p.12",2026-07-31,Y
-2026-Q2,O3.3-2,MAU,sex,Female,1,CIFOR-ICRAF,demo,Attendance sheet,"2026-Q2 report, p.12",2026-07-31,Y
-2026-Q2,O3.3-2,MAU,sex,Male,1,CIFOR-ICRAF,demo,Attendance sheet,"2026-Q2 report, p.12",2026-07-31,Y
-2026-Q2,O3.3-2,MAU,youth,Youth,1,CIFOR-ICRAF,demo,Attendance sheet,"2026-Q2 report, p.12",2026-07-31,Y
-2025-Q1,O3.3-2,MAU,total,All,1,KWCA/TTWCA,demo,Attendance sheet,"2025-Q1 report, p.3",2025-04-16,Y
-2025-Q1,O3.3-2,MAU,sex,Female,0,KWCA/TTWCA,demo,Attendance sheet,"2025-Q1 report, p.3",2025-04-16,Y
-2025-Q1,O3.3-2,MAU,sex,Male,1,KWCA/TTWCA,demo,Attendance sheet,"2025-Q1 report, p.3",2025-04-16,Y
-2025-Q1,O3.3-2,MAU,youth,Youth,0,KWCA/TTWCA,demo,Attendance sheet,"2025-Q1 report, p.3",2025-04-16,Y
-2025-Q2,O3.3-2,MAU,total,All,1,KWCA/TTWCA,demo,Attendance sheet,"2025-Q2 report, p.18",2025-07-25,Y
-2025-Q2,O3.3-2,MAU,sex,Female,0,KWCA/TTWCA,demo,Attendance sheet,"2025-Q2 report, p.18",2025-07-25,Y
-2025-Q2,O3.3-2,MAU,sex,Male,1,KWCA/TTWCA,demo,Attendance sheet,"2025-Q2 report, p.18",2025-07-25,Y
-2025-Q2,O3.3-2,MAU,youth,Youth,0,KWCA/TTWCA,demo,Attendance sheet,"2025-Q2 report, p.18",2025-07-25,Y
-2025-Q4,O3.3-2,MAU,total,All,2,KWCA/TTWCA,demo,Attendance sheet,"2025-Q4 report, p.11",2026-01-21,Y
-2025-Q4,O3.3-2,MAU,sex,Female,1,KWCA/TTWCA,demo,Attendance sheet,"2025-Q4 report, p.11",2026-01-21,Y
-2025-Q4,O3.3-2,MAU,sex,Male,1,KWCA/TTWCA,demo,Attendance sheet,"2025-Q4 report, p.11",2026-01-21,Y
-2025-Q4,O3.3-2,MAU,youth,Youth,1,KWCA/TTWCA,demo,Attendance sheet,"2025-Q4 report, p.11",2026-01-21,Y
-2026-Q1,O3.3-2,MAU,total,All,1,KWCA/TTWCA,demo,Attendance sheet,"2026-Q1 report, p.3",2026-05-04,Y
-2026-Q1,O3.3-2,MAU,sex,Female,0,KWCA/TTWCA,demo,Attendance sheet,"2026-Q1 report, p.3",2026-05-04,Y
-2026-Q1,O3.3-2,MAU,sex,Male,1,KWCA/TTWCA,demo,Attendance sheet,"2026-Q1 report, p.3",2026-05-04,Y
-2026-Q1,O3.3-2,MAU,youth,Youth,0,KWCA/TTWCA,demo,Attendance sheet,"2026-Q1 report, p.3",2026-05-04,Y
-2026-Q2,O3.3-2,MAU,total,All,1,KWCA/TTWCA,demo,Attendance sheet,"2026-Q2 report, p.12",2026-07-12,Y
-2026-Q2,O3.3-2,MAU,sex,Female,0,KWCA/TTWCA,demo,Attendance sheet,"2026-Q2 report, p.12",2026-07-12,Y
-2026-Q2,O3.3-2,MAU,sex,Male,1,KWCA/TTWCA,demo,Attendance sheet,"2026-Q2 report, p.12",2026-07-12,Y
-2026-Q2,O3.3-2,MAU,youth,Youth,0,KWCA/TTWCA,demo,Attendance sheet,"2026-Q2 report, p.12",2026-07-12,Y
-2025-Q2,O3.3-2,TSV,total,All,3,CIFOR-ICRAF,demo,Attendance sheet,"2025-Q2 report, p.10",2025-08-01,Y
-2025-Q2,O3.3-2,TSV,sex,Female,1,CIFOR-ICRAF,demo,Attendance sheet,"2025-Q2 report, p.10",2025-08-01,Y
-2025-Q2,O3.3-2,TSV,sex,Male,2,CIFOR-ICRAF,demo,Attendance sheet,"2025-Q2 report, p.10",2025-08-01,Y
-2025-Q2,O3.3-2,TSV,youth,Youth,1,CIFOR-ICRAF,demo,Attendance sheet,"2025-Q2 report, p.10",2025-08-01,Y
-2025-Q3,O3.3-2,TSV,total,All,1,CIFOR-ICRAF,demo,Attendance sheet,"2025-Q3 report, p.6",2025-10-19,Y
-2025-Q3,O3.3-2,TSV,sex,Female,0,CIFOR-ICRAF,demo,Attendance sheet,"2025-Q3 report, p.6",2025-10-19,Y
-2025-Q3,O3.3-2,TSV,sex,Male,1,CIFOR-ICRAF,demo,Attendance sheet,"2025-Q3 report, p.6",2025-10-19,Y
-2025-Q3,O3.3-2,TSV,youth,Youth,0,CIFOR-ICRAF,demo,Attendance sheet,"2025-Q3 report, p.6",2025-10-19,Y
-2025-Q4,O3.3-2,TSV,total,All,1,CIFOR-ICRAF,demo,Attendance sheet,"2025-Q4 report, p.13",2026-01-18,Y
-2025-Q4,O3.3-2,TSV,sex,Female,0,CIFOR-ICRAF,demo,Attendance sheet,"2025-Q4 report, p.13",2026-01-18,Y
-2025-Q4,O3.3-2,TSV,sex,Male,1,CIFOR-ICRAF,demo,Attendance sheet,"2025-Q4 report, p.13",2026-01-18,Y
-2025-Q4,O3.3-2,TSV,youth,Youth,0,CIFOR-ICRAF,demo,Attendance sheet,"2025-Q4 report, p.13",2026-01-18,Y
-2026-Q1,O3.3-2,TSV,total,All,1,CIFOR-ICRAF,demo,Attendance sheet,"2026-Q1 report, p.14",2026-04-13,Y
-2026-Q1,O3.3-2,TSV,sex,Female,1,CIFOR-ICRAF,demo,Attendance sheet,"2026-Q1 report, p.14",2026-04-13,Y
-2026-Q1,O3.3-2,TSV,sex,Male,0,CIFOR-ICRAF,demo,Attendance sheet,"2026-Q1 report, p.14",2026-04-13,Y
-2026-Q1,O3.3-2,TSV,youth,Youth,0,CIFOR-ICRAF,demo,Attendance sheet,"2026-Q1 report, p.14",2026-04-13,Y
-2026-Q2,O3.3-2,TSV,total,All,2,CIFOR-ICRAF,demo,Attendance sheet,"2026-Q2 report, p.11",2026-07-26,Y
-2026-Q2,O3.3-2,TSV,sex,Female,1,CIFOR-ICRAF,demo,Attendance sheet,"2026-Q2 report, p.11",2026-07-26,Y
-2026-Q2,O3.3-2,TSV,sex,Male,1,CIFOR-ICRAF,demo,Attendance sheet,"2026-Q2 report, p.11",2026-07-26,Y
-2026-Q2,O3.3-2,TSV,youth,Youth,1,CIFOR-ICRAF,demo,Attendance sheet,"2026-Q2 report, p.11",2026-07-26,Y
-2025-Q1,O3.3-2,TSV,total,All,1,KWCA/TTWCA,demo,Attendance sheet,"2025-Q1 report, p.6",2025-04-30,Y
-2025-Q1,O3.3-2,TSV,sex,Female,0,KWCA/TTWCA,demo,Attendance sheet,"2025-Q1 report, p.6",2025-04-30,Y
-2025-Q1,O3.3-2,TSV,sex,Male,1,KWCA/TTWCA,demo,Attendance sheet,"2025-Q1 report, p.6",2025-04-30,Y
-2025-Q1,O3.3-2,TSV,youth,Youth,0,KWCA/TTWCA,demo,Attendance sheet,"2025-Q1 report, p.6",2025-04-30,Y
-2025-Q2,O3.3-2,TSV,total,All,1,KWCA/TTWCA,demo,Attendance sheet,"2025-Q2 report, p.18",2025-07-11,Y
-2025-Q2,O3.3-2,TSV,sex,Female,0,KWCA/TTWCA,demo,Attendance sheet,"2025-Q2 report, p.18",2025-07-11,Y
-2025-Q2,O3.3-2,TSV,sex,Male,1,KWCA/TTWCA,demo,Attendance sheet,"2025-Q2 report, p.18",2025-07-11,Y
-2025-Q2,O3.3-2,TSV,youth,Youth,0,KWCA/TTWCA,demo,Attendance sheet,"2025-Q2 report, p.18",2025-07-11,Y
-2025-Q4,O3.3-2,TSV,total,All,2,KWCA/TTWCA,demo,Attendance sheet,"2025-Q4 report, p.13",2026-01-09,Y
-2025-Q4,O3.3-2,TSV,sex,Female,1,KWCA/TTWCA,demo,Attendance sheet,"2025-Q4 report, p.13",2026-01-09,Y
-2025-Q4,O3.3-2,TSV,sex,Male,1,KWCA/TTWCA,demo,Attendance sheet,"2025-Q4 report, p.13",2026-01-09,Y
-2025-Q4,O3.3-2,TSV,youth,Youth,1,KWCA/TTWCA,demo,Attendance sheet,"2025-Q4 report, p.13",2026-01-09,Y
-2026-Q1,O3.3-2,TSV,total,All,0,KWCA/TTWCA,demo,Attendance sheet,"2026-Q1 report, p.8",2026-04-19,Y
-2026-Q1,O3.3-2,TSV,sex,Female,0,KWCA/TTWCA,demo,Attendance sheet,"2026-Q1 report, p.8",2026-04-19,Y
-2026-Q1,O3.3-2,TSV,sex,Male,0,KWCA/TTWCA,demo,Attendance sheet,"2026-Q1 report, p.8",2026-04-19,Y
-2026-Q1,O3.3-2,TSV,youth,Youth,0,KWCA/TTWCA,demo,Attendance sheet,"2026-Q1 report, p.8",2026-04-19,Y
-2026-Q2,O3.3-2,TSV,total,All,2,KWCA/TTWCA,demo,Attendance sheet,"2026-Q2 report, p.9",2026-07-13,Y
-2026-Q2,O3.3-2,TSV,sex,Female,1,KWCA/TTWCA,demo,Attendance sheet,"2026-Q2 report, p.9",2026-07-13,Y
-2026-Q2,O3.3-2,TSV,sex,Male,1,KWCA/TTWCA,demo,Attendance sheet,"2026-Q2 report, p.9",2026-07-13,Y
-2026-Q2,O3.3-2,TSV,youth,Youth,1,KWCA/TTWCA,demo,Attendance sheet,"2026-Q2 report, p.9",2026-07-13,Y
+2025-Q4,IMP-1,MAU,total,All,43.0,WWF-Kenya,demo,GIS / remote sensing,"2025-Q4 report, p.2",2026-02-01,Y
+2025-Q4,IMP-1,TSV,total,All,20.8,WWF-Kenya,demo,GIS / remote sensing,"2025-Q4 report, p.10",2026-01-16,Y
+2025-Q4,IMP-2,MAU,total,All,13.4,WWF-Kenya,demo,GIS / remote sensing,"2025-Q4 report, p.6",2026-02-01,Y
+2025-Q2,IMP-4,MAU,total,All,2,WWF-Kenya,demo,Narrative report,"2025-Q2 report, p.5",2025-07-30,Y
+2025-Q3,IMP-4,MAU,total,All,3,WWF-Kenya,demo,Narrative report,"2025-Q3 report, p.4",2025-10-27,Y
+2025-Q4,IMP-4,MAU,total,All,1,WWF-Kenya,demo,Narrative report,"2025-Q4 report, p.15",2026-01-10,Y
+2026-Q1,IMP-4,MAU,total,All,2,WWF-Kenya,demo,Narrative report,"2026-Q1 report, p.2",2026-04-11,Y
+2026-Q2,IMP-4,MAU,total,All,2,WWF-Kenya,demo,Narrative report,"2026-Q2 report, p.8",2026-07-16,Y
+2026-Q3,IMP-4,MAU,total,All,1,WWF-Kenya,demo,Narrative report,"2026-Q3 report, p.18",2026-10-28,Y
+2025-Q2,IMP-4,TSV,total,All,1,KWCA/TTWCA,demo,Narrative report,"2025-Q2 report, p.2",2025-07-26,Y
+2025-Q4,IMP-4,TSV,total,All,1,KWCA/TTWCA,demo,Narrative report,"2025-Q4 report, p.8",2026-01-31,Y
+2026-Q1,IMP-4,TSV,total,All,1,KWCA/TTWCA,demo,Narrative report,"2026-Q1 report, p.15",2026-04-16,Y
+2026-Q2,IMP-4,TSV,total,All,0,KWCA/TTWCA,demo,Narrative report,"2026-Q2 report, p.16",2026-07-27,Y
+2025-Q4,SO1-1,MAU,total,All,54.0,WWF-Kenya,demo,Survey or assessment report,"2025-Q4 report, p.2",2026-02-02,Y
+2025-Q4,SO1-1,TSV,total,All,47.0,WWF-Kenya,demo,Survey or assessment report,"2025-Q4 report, p.7",2026-01-31,Y
+2025-Q4,SO1-1.3,MAU,total,All,39.7,KWCA/TTWCA,demo,Narrative report,"2025-Q4 report, p.8",2026-02-02,Y
+2025-Q4,SO1-1.3,MAU,sex,Female,39.7,KWCA/TTWCA,demo,Narrative report,"2025-Q4 report, p.8",2026-02-02,Y
+2025-Q4,SO1-1.3,MAU,youth,Youth,16.4,KWCA/TTWCA,demo,Narrative report,"2025-Q4 report, p.8",2026-02-02,Y
+2026-Q1,SO1-1.3,MAU,total,All,40.5,KWCA/TTWCA,demo,Narrative report,"2026-Q1 report, p.5",2026-04-20,Y
+2026-Q1,SO1-1.3,MAU,sex,Female,40.5,KWCA/TTWCA,demo,Narrative report,"2026-Q1 report, p.5",2026-04-20,Y
+2026-Q1,SO1-1.3,MAU,youth,Youth,17.5,KWCA/TTWCA,demo,Narrative report,"2026-Q1 report, p.5",2026-04-20,Y
+2026-Q2,SO1-1.3,MAU,total,All,42.0,KWCA/TTWCA,demo,Narrative report,"2026-Q2 report, p.3",2026-08-01,Y
+2026-Q2,SO1-1.3,MAU,sex,Female,42.0,KWCA/TTWCA,demo,Narrative report,"2026-Q2 report, p.3",2026-08-01,Y
+2026-Q2,SO1-1.3,MAU,youth,Youth,19.8,KWCA/TTWCA,demo,Narrative report,"2026-Q2 report, p.3",2026-08-01,Y
+2025-Q4,SO1-1.3,TSV,total,All,33.8,KWCA/TTWCA,demo,Narrative report,"2025-Q4 report, p.14",2026-01-11,Y
+2025-Q4,SO1-1.3,TSV,sex,Female,33.8,KWCA/TTWCA,demo,Narrative report,"2025-Q4 report, p.14",2026-01-11,Y
+2025-Q4,SO1-1.3,TSV,youth,Youth,11.2,KWCA/TTWCA,demo,Narrative report,"2025-Q4 report, p.14",2026-01-11,Y
+2026-Q1,SO1-1.3,TSV,total,All,34.8,KWCA/TTWCA,demo,Narrative report,"2026-Q1 report, p.13",2026-04-27,Y
+2026-Q1,SO1-1.3,TSV,sex,Female,34.8,KWCA/TTWCA,demo,Narrative report,"2026-Q1 report, p.13",2026-04-27,Y
+2026-Q1,SO1-1.3,TSV,youth,Youth,13.7,KWCA/TTWCA,demo,Narrative report,"2026-Q1 report, p.13",2026-04-27,Y
+2026-Q2,SO1-1.3,TSV,total,All,35.2,KWCA/TTWCA,demo,Narrative report,"2026-Q2 report, p.9",2026-08-02,Y
+2026-Q2,SO1-1.3,TSV,sex,Female,35.2,KWCA/TTWCA,demo,Narrative report,"2026-Q2 report, p.9",2026-08-02,Y
+2026-Q2,SO1-1.3,TSV,youth,Youth,13.9,KWCA/TTWCA,demo,Narrative report,"2026-Q2 report, p.9",2026-08-02,Y
+2025-Q2,SO1-1.4,SOK,total,All,1342000,WWF-Kenya,demo,Financial report,"2025-Q2 report, p.10",2025-07-31,Y
+2025-Q3,SO1-1.4,SOK,total,All,1221000,WWF-Kenya,demo,Financial report,"2025-Q3 report, p.4",2025-10-28,Y
+2025-Q4,SO1-1.4,SOK,total,All,1329000,WWF-Kenya,demo,Financial report,"2025-Q4 report, p.7",2026-01-26,Y
+2026-Q1,SO1-1.4,SOK,total,All,1516000,WWF-Kenya,demo,Financial report,"2026-Q1 report, p.9",2026-04-14,Y
+2026-Q2,SO1-1.4,SOK,total,All,829000,WWF-Kenya,demo,Financial report,"2026-Q2 report, p.16",2026-07-21,Y
+2026-Q3,SO1-1.4,SOK,total,All,1442000,WWF-Kenya,demo,Financial report,"2026-Q3 report, p.10",2026-11-07,Y
+2025-Q4,SO2-1,MAU,total,All,28.6,WWF-Kenya,demo,GIS / remote sensing,"2025-Q4 report, p.12",2026-02-04,Y
+2025-Q4,SO2-1,TSV,total,All,23.6,WWF-Kenya,demo,GIS / remote sensing,"2025-Q4 report, p.3",2026-01-16,Y
+2025-Q2,SO2-2,MAU,total,All,199,Rhino Ark,demo,Narrative report,"2025-Q2 report, p.12",2025-07-15,Y
+2025-Q3,SO2-2,MAU,total,All,192,Rhino Ark,demo,Narrative report,"2025-Q3 report, p.17",2025-10-21,Y
+2026-Q1,SO2-2,MAU,total,All,328,Rhino Ark,demo,Narrative report,"2026-Q1 report, p.16",2026-04-13,Y
+2026-Q2,SO2-2,MAU,total,All,175,Rhino Ark,demo,Narrative report,"2026-Q2 report, p.10",2026-07-13,Y
+2025-Q2,SO2-2,TSV,total,All,3,KWCA/TTWCA,demo,Narrative report,"2025-Q2 report, p.9",2025-08-01,Y
+2025-Q4,SO2-2,TSV,total,All,4,KWCA/TTWCA,demo,Narrative report,"2025-Q4 report, p.10",2026-02-01,Y
+2026-Q1,SO2-2,TSV,total,All,2,KWCA/TTWCA,demo,Narrative report,"2026-Q1 report, p.15",2026-05-07,Y
+2026-Q2,SO2-2,TSV,total,All,1,KWCA/TTWCA,demo,Narrative report,"2026-Q2 report, p.14",2026-07-20,Y
+2025-Q4,SO2-3,MAU,total,All,58.0,WWF-Kenya,demo,Survey or assessment report,"2025-Q4 report, p.6",2026-01-25,Y
+2025-Q4,SO2-3,TSV,total,All,61.0,WWF-Kenya,demo,Survey or assessment report,"2025-Q4 report, p.17",2026-01-11,Y
+2025-Q4,SO2-4,MAU,total,All,-2.0,CIFOR-ICRAF,demo,GIS / remote sensing,"2025-Q4 report, p.5",2026-01-13,Y
+2025-Q4,SO2-4,TSV,total,All,-2.0,CIFOR-ICRAF,demo,GIS / remote sensing,"2025-Q4 report, p.7",2026-02-03,Y
+2025-Q4,SO3-1,MAU,total,All,49.2,WWF-Kenya,demo,Survey or assessment report,"2025-Q4 report, p.4",2026-01-21,Y
+2025-Q4,SO3-1,TSV,total,All,41.7,WWF-Kenya,demo,Survey or assessment report,"2025-Q4 report, p.14",2026-01-28,Y
+2025-Q3,SO3-2,MAU,total,All,7,CIFOR-ICRAF,demo,Attendance sheet,"2025-Q3 report, p.16",2025-10-09,Y
+2025-Q3,SO3-2,MAU,sex,Female,4,CIFOR-ICRAF,demo,Attendance sheet,"2025-Q3 report, p.16",2025-10-09,Y
+2025-Q3,SO3-2,MAU,sex,Male,3,CIFOR-ICRAF,demo,Attendance sheet,"2025-Q3 report, p.16",2025-10-09,Y
+2025-Q3,SO3-2,MAU,youth,Youth,3,CIFOR-ICRAF,demo,Attendance sheet,"2025-Q3 report, p.16",2025-10-09,Y
+2025-Q4,SO3-2,MAU,total,All,3,CIFOR-ICRAF,demo,Attendance sheet,"2025-Q4 report, p.10",2026-01-25,Y
+2025-Q4,SO3-2,MAU,sex,Female,2,CIFOR-ICRAF,demo,Attendance sheet,"2025-Q4 report, p.10",2026-01-25,Y
+2025-Q4,SO3-2,MAU,sex,Male,1,CIFOR-ICRAF,demo,Attendance sheet,"2025-Q4 report, p.10",2026-01-25,Y
+2025-Q4,SO3-2,MAU,youth,Youth,2,CIFOR-ICRAF,demo,Attendance sheet,"2025-Q4 report, p.10",2026-01-25,Y
+2026-Q1,SO3-2,MAU,total,All,4,CIFOR-ICRAF,demo,Attendance sheet,"2026-Q1 report, p.5",2026-05-06,Y
+2026-Q1,SO3-2,MAU,sex,Female,2,CIFOR-ICRAF,demo,Attendance sheet,"2026-Q1 report, p.5",2026-05-06,Y
+2026-Q1,SO3-2,MAU,sex,Male,2,CIFOR-ICRAF,demo,Attendance sheet,"2026-Q1 report, p.5",2026-05-06,Y
+2026-Q1,SO3-2,MAU,youth,Youth,2,CIFOR-ICRAF,demo,Attendance sheet,"2026-Q1 report, p.5",2026-05-06,Y
+2026-Q2,SO3-2,MAU,total,All,2,CIFOR-ICRAF,demo,Attendance sheet,"2026-Q2 report, p.18",2026-07-28,Y
+2026-Q2,SO3-2,MAU,sex,Female,1,CIFOR-ICRAF,demo,Attendance sheet,"2026-Q2 report, p.18",2026-07-28,Y
+2026-Q2,SO3-2,MAU,sex,Male,1,CIFOR-ICRAF,demo,Attendance sheet,"2026-Q2 report, p.18",2026-07-28,Y
+2026-Q2,SO3-2,MAU,youth,Youth,1,CIFOR-ICRAF,demo,Attendance sheet,"2026-Q2 report, p.18",2026-07-28,Y
+2025-Q2,SO3-2,MAU,total,All,2,KWCA/TTWCA,demo,Attendance sheet,"2025-Q2 report, p.7",2025-07-26,Y
+2025-Q2,SO3-2,MAU,sex,Female,1,KWCA/TTWCA,demo,Attendance sheet,"2025-Q2 report, p.7",2025-07-26,Y
+2025-Q2,SO3-2,MAU,sex,Male,1,KWCA/TTWCA,demo,Attendance sheet,"2025-Q2 report, p.7",2025-07-26,Y
+2025-Q2,SO3-2,MAU,youth,Youth,1,KWCA/TTWCA,demo,Attendance sheet,"2025-Q2 report, p.7",2025-07-26,Y
+2025-Q4,SO3-2,MAU,total,All,5,KWCA/TTWCA,demo,Attendance sheet,"2025-Q4 report, p.2",2026-01-28,Y
+2025-Q4,SO3-2,MAU,sex,Female,3,KWCA/TTWCA,demo,Attendance sheet,"2025-Q4 report, p.2",2026-01-28,Y
+2025-Q4,SO3-2,MAU,sex,Male,2,KWCA/TTWCA,demo,Attendance sheet,"2025-Q4 report, p.2",2026-01-28,Y
+2025-Q4,SO3-2,MAU,youth,Youth,3,KWCA/TTWCA,demo,Attendance sheet,"2025-Q4 report, p.2",2026-01-28,Y
+2026-Q1,SO3-2,MAU,total,All,2,KWCA/TTWCA,demo,Attendance sheet,"2026-Q1 report, p.13",2026-05-07,Y
+2026-Q1,SO3-2,MAU,sex,Female,1,KWCA/TTWCA,demo,Attendance sheet,"2026-Q1 report, p.13",2026-05-07,Y
+2026-Q1,SO3-2,MAU,sex,Male,1,KWCA/TTWCA,demo,Attendance sheet,"2026-Q1 report, p.13",2026-05-07,Y
+2026-Q1,SO3-2,MAU,youth,Youth,1,KWCA/TTWCA,demo,Attendance sheet,"2026-Q1 report, p.13",2026-05-07,Y
+2026-Q2,SO3-2,MAU,total,All,2,KWCA/TTWCA,demo,Attendance sheet,"2026-Q2 report, p.9",2026-07-10,Y
+2026-Q2,SO3-2,MAU,sex,Female,1,KWCA/TTWCA,demo,Attendance sheet,"2026-Q2 report, p.9",2026-07-10,Y
+2026-Q2,SO3-2,MAU,sex,Male,1,KWCA/TTWCA,demo,Attendance sheet,"2026-Q2 report, p.9",2026-07-10,Y
+2026-Q2,SO3-2,MAU,youth,Youth,1,KWCA/TTWCA,demo,Attendance sheet,"2026-Q2 report, p.9",2026-07-10,Y
+2025-Q3,SO3-2,TSV,total,All,6,CIFOR-ICRAF,demo,Attendance sheet,"2025-Q3 report, p.4",2025-10-11,Y
+2025-Q3,SO3-2,TSV,sex,Female,3,CIFOR-ICRAF,demo,Attendance sheet,"2025-Q3 report, p.4",2025-10-11,Y
+2025-Q3,SO3-2,TSV,sex,Male,3,CIFOR-ICRAF,demo,Attendance sheet,"2025-Q3 report, p.4",2025-10-11,Y
+2025-Q3,SO3-2,TSV,youth,Youth,3,CIFOR-ICRAF,demo,Attendance sheet,"2025-Q3 report, p.4",2025-10-11,Y
+2025-Q4,SO3-2,TSV,total,All,3,CIFOR-ICRAF,demo,Attendance sheet,"2025-Q4 report, p.6",2026-01-13,Y
+2025-Q4,SO3-2,TSV,sex,Female,2,CIFOR-ICRAF,demo,Attendance sheet,"2025-Q4 report, p.6",2026-01-13,Y
+2025-Q4,SO3-2,TSV,sex,Male,1,CIFOR-ICRAF,demo,Attendance sheet,"2025-Q4 report, p.6",2026-01-13,Y
+2025-Q4,SO3-2,TSV,youth,Youth,2,CIFOR-ICRAF,demo,Attendance sheet,"2025-Q4 report, p.6",2026-01-13,Y
+2026-Q1,SO3-2,TSV,total,All,3,CIFOR-ICRAF,demo,Attendance sheet,"2026-Q1 report, p.7",2026-04-17,Y
+2026-Q1,SO3-2,TSV,sex,Female,2,CIFOR-ICRAF,demo,Attendance sheet,"2026-Q1 report, p.7",2026-04-17,Y
+2026-Q1,SO3-2,TSV,sex,Male,1,CIFOR-ICRAF,demo,Attendance sheet,"2026-Q1 report, p.7",2026-04-17,Y
+2026-Q1,SO3-2,TSV,youth,Youth,2,CIFOR-ICRAF,demo,Attendance sheet,"2026-Q1 report, p.7",2026-04-17,Y
+2026-Q2,SO3-2,TSV,total,All,2,CIFOR-ICRAF,demo,Attendance sheet,"2026-Q2 report, p.8",2026-08-07,Y
+2026-Q2,SO3-2,TSV,sex,Female,1,CIFOR-ICRAF,demo,Attendance sheet,"2026-Q2 report, p.8",2026-08-07,Y
+2026-Q2,SO3-2,TSV,sex,Male,1,CIFOR-ICRAF,demo,Attendance sheet,"2026-Q2 report, p.8",2026-08-07,Y
+2026-Q2,SO3-2,TSV,youth,Youth,1,CIFOR-ICRAF,demo,Attendance sheet,"2026-Q2 report, p.8",2026-08-07,Y
+2025-Q2,SO3-2,TSV,total,All,2,KWCA/TTWCA,demo,Attendance sheet,"2025-Q2 report, p.8",2025-07-31,Y
+2025-Q2,SO3-2,TSV,sex,Female,1,KWCA/TTWCA,demo,Attendance sheet,"2025-Q2 report, p.8",2025-07-31,Y
+2025-Q2,SO3-2,TSV,sex,Male,1,KWCA/TTWCA,demo,Attendance sheet,"2025-Q2 report, p.8",2025-07-31,Y
+2025-Q2,SO3-2,TSV,youth,Youth,1,KWCA/TTWCA,demo,Attendance sheet,"2025-Q2 report, p.8",2025-07-31,Y
+2025-Q4,SO3-2,TSV,total,All,4,KWCA/TTWCA,demo,Attendance sheet,"2025-Q4 report, p.13",2026-01-23,Y
+2025-Q4,SO3-2,TSV,sex,Female,2,KWCA/TTWCA,demo,Attendance sheet,"2025-Q4 report, p.13",2026-01-23,Y
+2025-Q4,SO3-2,TSV,sex,Male,2,KWCA/TTWCA,demo,Attendance sheet,"2025-Q4 report, p.13",2026-01-23,Y
+2025-Q4,SO3-2,TSV,youth,Youth,2,KWCA/TTWCA,demo,Attendance sheet,"2025-Q4 report, p.13",2026-01-23,Y
+2026-Q1,SO3-2,TSV,total,All,2,KWCA/TTWCA,demo,Attendance sheet,"2026-Q1 report, p.9",2026-04-16,Y
+2026-Q1,SO3-2,TSV,sex,Female,1,KWCA/TTWCA,demo,Attendance sheet,"2026-Q1 report, p.9",2026-04-16,Y
+2026-Q1,SO3-2,TSV,sex,Male,1,KWCA/TTWCA,demo,Attendance sheet,"2026-Q1 report, p.9",2026-04-16,Y
+2026-Q1,SO3-2,TSV,youth,Youth,1,KWCA/TTWCA,demo,Attendance sheet,"2026-Q1 report, p.9",2026-04-16,Y
+2026-Q2,SO3-2,TSV,total,All,1,KWCA/TTWCA,demo,Attendance sheet,"2026-Q2 report, p.9",2026-07-27,Y
+2026-Q2,SO3-2,TSV,sex,Female,1,KWCA/TTWCA,demo,Attendance sheet,"2026-Q2 report, p.9",2026-07-27,Y
+2026-Q2,SO3-2,TSV,sex,Male,0,KWCA/TTWCA,demo,Attendance sheet,"2026-Q2 report, p.9",2026-07-27,Y
+2026-Q2,SO3-2,TSV,youth,Youth,0,KWCA/TTWCA,demo,Attendance sheet,"2026-Q2 report, p.9",2026-07-27,Y
+2025-Q3,SO3-3,MAU,total,All,210000,CIFOR-ICRAF,demo,Financial report,"2025-Q3 report, p.6",2025-11-01,Y
+2025-Q4,SO3-3,MAU,total,All,119000,CIFOR-ICRAF,demo,Financial report,"2025-Q4 report, p.17",2026-01-16,Y
+2026-Q1,SO3-3,MAU,total,All,118000,CIFOR-ICRAF,demo,Financial report,"2026-Q1 report, p.17",2026-05-04,Y
+2026-Q2,SO3-3,MAU,total,All,95000,CIFOR-ICRAF,demo,Financial report,"2026-Q2 report, p.15",2026-07-15,Y
+2025-Q2,SO3-3,MAU,total,All,70000,WWF-Kenya,demo,Financial report,"2025-Q2 report, p.5",2025-07-12,Y
+2025-Q3,SO3-3,MAU,total,All,70000,WWF-Kenya,demo,Financial report,"2025-Q3 report, p.15",2025-10-20,Y
+2025-Q4,SO3-3,MAU,total,All,79000,WWF-Kenya,demo,Financial report,"2025-Q4 report, p.15",2026-01-22,Y
+2026-Q1,SO3-3,MAU,total,All,79000,WWF-Kenya,demo,Financial report,"2026-Q1 report, p.16",2026-05-06,Y
+2026-Q2,SO3-3,MAU,total,All,64000,WWF-Kenya,demo,Financial report,"2026-Q2 report, p.3",2026-07-30,Y
+2026-Q3,SO3-3,MAU,total,All,84000,WWF-Kenya,demo,Financial report,"2026-Q3 report, p.5",2026-10-10,Y
+2025-Q3,SO3-3,TSV,total,All,256000,CIFOR-ICRAF,demo,Financial report,"2025-Q3 report, p.14",2025-11-01,Y
+2025-Q4,SO3-3,TSV,total,All,144000,CIFOR-ICRAF,demo,Financial report,"2025-Q4 report, p.12",2026-02-03,Y
+2026-Q1,SO3-3,TSV,total,All,143000,CIFOR-ICRAF,demo,Financial report,"2026-Q1 report, p.5",2026-04-16,Y
+2026-Q2,SO3-3,TSV,total,All,117000,CIFOR-ICRAF,demo,Financial report,"2026-Q2 report, p.8",2026-07-15,Y
+2025-Q2,SO3-3,TSV,total,All,85000,WWF-Kenya,demo,Financial report,"2025-Q2 report, p.16",2025-07-13,Y
+2025-Q3,SO3-3,TSV,total,All,86000,WWF-Kenya,demo,Financial report,"2025-Q3 report, p.15",2025-10-14,Y
+2025-Q4,SO3-3,TSV,total,All,96000,WWF-Kenya,demo,Financial report,"2025-Q4 report, p.10",2026-01-23,Y
+2026-Q1,SO3-3,TSV,total,All,95000,WWF-Kenya,demo,Financial report,"2026-Q1 report, p.9",2026-05-06,Y
+2026-Q2,SO3-3,TSV,total,All,78000,WWF-Kenya,demo,Financial report,"2026-Q2 report, p.4",2026-07-23,Y
+2026-Q3,SO3-3,TSV,total,All,102000,WWF-Kenya,demo,Financial report,"2026-Q3 report, p.5",2026-10-10,Y
+2025-Q2,O1.1-1,MAU,total,All,0,KWCA/TTWCA,demo,Narrative report,"2025-Q2 report, p.14",2025-07-17,Y
+2025-Q4,O1.1-1,MAU,total,All,1,KWCA/TTWCA,demo,Narrative report,"2025-Q4 report, p.16",2026-01-18,Y
+2026-Q1,O1.1-1,MAU,total,All,0,KWCA/TTWCA,demo,Narrative report,"2026-Q1 report, p.15",2026-05-01,Y
+2026-Q2,O1.1-1,MAU,total,All,1,KWCA/TTWCA,demo,Narrative report,"2026-Q2 report, p.17",2026-07-13,Y
+2025-Q2,O1.1-1,TSV,total,All,0,KWCA/TTWCA,demo,Narrative report,"2025-Q2 report, p.8",2025-07-18,Y
+2025-Q4,O1.1-1,TSV,total,All,1,KWCA/TTWCA,demo,Narrative report,"2025-Q4 report, p.8",2026-01-10,Y
+2026-Q1,O1.1-1,TSV,total,All,0,KWCA/TTWCA,demo,Narrative report,"2026-Q1 report, p.3",2026-05-02,Y
+2026-Q2,O1.1-1,TSV,total,All,0,KWCA/TTWCA,demo,Narrative report,"2026-Q2 report, p.12",2026-07-10,Y
+2025-Q2,O1.1-2,MAU,total,All,3,KWCA/TTWCA,demo,Attendance sheet,"2025-Q2 report, p.9",2025-07-27,Y
+2025-Q2,O1.1-2,MAU,sex,Female,1,KWCA/TTWCA,demo,Attendance sheet,"2025-Q2 report, p.9",2025-07-27,Y
+2025-Q2,O1.1-2,MAU,sex,Male,2,KWCA/TTWCA,demo,Attendance sheet,"2025-Q2 report, p.9",2025-07-27,Y
+2025-Q2,O1.1-2,MAU,youth,Youth,1,KWCA/TTWCA,demo,Attendance sheet,"2025-Q2 report, p.9",2025-07-27,Y
+2025-Q4,O1.1-2,MAU,total,All,7,KWCA/TTWCA,demo,Attendance sheet,"2025-Q4 report, p.15",2026-01-30,Y
+2025-Q4,O1.1-2,MAU,sex,Female,4,KWCA/TTWCA,demo,Attendance sheet,"2025-Q4 report, p.15",2026-01-30,Y
+2025-Q4,O1.1-2,MAU,sex,Male,3,KWCA/TTWCA,demo,Attendance sheet,"2025-Q4 report, p.15",2026-01-30,Y
+2025-Q4,O1.1-2,MAU,youth,Youth,3,KWCA/TTWCA,demo,Attendance sheet,"2025-Q4 report, p.15",2026-01-30,Y
+2026-Q1,O1.1-2,MAU,total,All,3,KWCA/TTWCA,demo,Attendance sheet,"2026-Q1 report, p.10",2026-04-15,Y
+2026-Q1,O1.1-2,MAU,sex,Female,2,KWCA/TTWCA,demo,Attendance sheet,"2026-Q1 report, p.10",2026-04-15,Y
+2026-Q1,O1.1-2,MAU,sex,Male,1,KWCA/TTWCA,demo,Attendance sheet,"2026-Q1 report, p.10",2026-04-15,Y
+2026-Q1,O1.1-2,MAU,youth,Youth,1,KWCA/TTWCA,demo,Attendance sheet,"2026-Q1 report, p.10",2026-04-15,Y
+2026-Q2,O1.1-2,MAU,total,All,4,KWCA/TTWCA,demo,Attendance sheet,"2026-Q2 report, p.10",2026-07-21,Y
+2026-Q2,O1.1-2,MAU,sex,Female,2,KWCA/TTWCA,demo,Attendance sheet,"2026-Q2 report, p.10",2026-07-21,Y
+2026-Q2,O1.1-2,MAU,sex,Male,2,KWCA/TTWCA,demo,Attendance sheet,"2026-Q2 report, p.10",2026-07-21,Y
+2026-Q2,O1.1-2,MAU,youth,Youth,2,KWCA/TTWCA,demo,Attendance sheet,"2026-Q2 report, p.10",2026-07-21,Y
+2025-Q2,O1.1-2,TSV,total,All,3,KWCA/TTWCA,demo,Attendance sheet,"2025-Q2 report, p.16",2025-07-19,Y
+2025-Q2,O1.1-2,TSV,sex,Female,1,KWCA/TTWCA,demo,Attendance sheet,"2025-Q2 report, p.16",2025-07-19,Y
+2025-Q2,O1.1-2,TSV,sex,Male,2,KWCA/TTWCA,demo,Attendance sheet,"2025-Q2 report, p.16",2025-07-19,Y
+2025-Q2,O1.1-2,TSV,youth,Youth,1,KWCA/TTWCA,demo,Attendance sheet,"2025-Q2 report, p.16",2025-07-19,Y
+2025-Q4,O1.1-2,TSV,total,All,5,KWCA/TTWCA,demo,Attendance sheet,"2025-Q4 report, p.2",2026-01-23,Y
+2025-Q4,O1.1-2,TSV,sex,Female,3,KWCA/TTWCA,demo,Attendance sheet,"2025-Q4 report, p.2",2026-01-23,Y
+2025-Q4,O1.1-2,TSV,sex,Male,2,KWCA/TTWCA,demo,Attendance sheet,"2025-Q4 report, p.2",2026-01-23,Y
+2025-Q4,O1.1-2,TSV,youth,Youth,3,KWCA/TTWCA,demo,Attendance sheet,"2025-Q4 report, p.2",2026-01-23,Y
+2026-Q1,O1.1-2,TSV,total,All,3,KWCA/TTWCA,demo,Attendance sheet,"2026-Q1 report, p.5",2026-04-11,Y
+2026-Q1,O1.1-2,TSV,sex,Female,2,KWCA/TTWCA,demo,Attendance sheet,"2026-Q1 report, p.5",2026-04-11,Y
+2026-Q1,O1.1-2,TSV,sex,Male,1,KWCA/TTWCA,demo,Attendance sheet,"2026-Q1 report, p.5",2026-04-11,Y
+2026-Q1,O1.1-2,TSV,youth,Youth,1,KWCA/TTWCA,demo,Attendance sheet,"2026-Q1 report, p.5",2026-04-11,Y
+2026-Q2,O1.1-2,TSV,total,All,3,KWCA/TTWCA,demo,Attendance sheet,"2026-Q2 report, p.6",2026-08-07,Y
+2026-Q2,O1.1-2,TSV,sex,Female,2,KWCA/TTWCA,demo,Attendance sheet,"2026-Q2 report, p.6",2026-08-07,Y
+2026-Q2,O1.1-2,TSV,sex,Male,1,KWCA/TTWCA,demo,Attendance sheet,"2026-Q2 report, p.6",2026-08-07,Y
+2026-Q2,O1.1-2,TSV,youth,Youth,1,KWCA/TTWCA,demo,Attendance sheet,"2026-Q2 report, p.6",2026-08-07,Y
+2025-Q2,O1.1-3,MAU,total,All,123,KWCA/TTWCA,demo,Attendance sheet,"2025-Q2 report, p.11",2025-08-07,Y
+2025-Q2,O1.1-3,MAU,sex,Female,64,KWCA/TTWCA,demo,Attendance sheet,"2025-Q2 report, p.11",2025-08-07,Y
+2025-Q2,O1.1-3,MAU,sex,Male,59,KWCA/TTWCA,demo,Attendance sheet,"2025-Q2 report, p.11",2025-08-07,Y
+2025-Q2,O1.1-3,MAU,youth,Youth,48,KWCA/TTWCA,demo,Attendance sheet,"2025-Q2 report, p.11",2025-08-07,Y
+2025-Q4,O1.1-3,MAU,total,All,278,KWCA/TTWCA,demo,Attendance sheet,"2025-Q4 report, p.6",2026-01-17,Y
+2025-Q4,O1.1-3,MAU,sex,Female,160,KWCA/TTWCA,demo,Attendance sheet,"2025-Q4 report, p.6",2026-01-17,Y
+2025-Q4,O1.1-3,MAU,sex,Male,118,KWCA/TTWCA,demo,Attendance sheet,"2025-Q4 report, p.6",2026-01-17,Y
+2025-Q4,O1.1-3,MAU,youth,Youth,113,KWCA/TTWCA,demo,Attendance sheet,"2025-Q4 report, p.6",2026-01-17,Y
+2026-Q1,O1.1-3,MAU,total,All,126,KWCA/TTWCA,demo,Attendance sheet,"2026-Q1 report, p.6",2026-04-17,Y
+2026-Q1,O1.1-3,MAU,sex,Female,67,KWCA/TTWCA,demo,Attendance sheet,"2026-Q1 report, p.6",2026-04-17,Y
+2026-Q1,O1.1-3,MAU,sex,Male,59,KWCA/TTWCA,demo,Attendance sheet,"2026-Q1 report, p.6",2026-04-17,Y
+2026-Q1,O1.1-3,MAU,youth,Youth,41,KWCA/TTWCA,demo,Attendance sheet,"2026-Q1 report, p.6",2026-04-17,Y
+2026-Q2,O1.1-3,MAU,total,All,161,KWCA/TTWCA,demo,Attendance sheet,"2026-Q2 report, p.12",2026-07-15,Y
+2026-Q2,O1.1-3,MAU,sex,Female,87,KWCA/TTWCA,demo,Attendance sheet,"2026-Q2 report, p.12",2026-07-15,Y
+2026-Q2,O1.1-3,MAU,sex,Male,74,KWCA/TTWCA,demo,Attendance sheet,"2026-Q2 report, p.12",2026-07-15,Y
+2026-Q2,O1.1-3,MAU,youth,Youth,54,KWCA/TTWCA,demo,Attendance sheet,"2026-Q2 report, p.12",2026-07-15,Y
+2025-Q2,O1.1-3,TSV,total,All,82,KWCA/TTWCA,demo,Attendance sheet,"2025-Q2 report, p.18",2025-07-24,Y
+2025-Q2,O1.1-3,TSV,sex,Female,47,KWCA/TTWCA,demo,Attendance sheet,"2025-Q2 report, p.18",2025-07-24,Y
+2025-Q2,O1.1-3,TSV,sex,Male,35,KWCA/TTWCA,demo,Attendance sheet,"2025-Q2 report, p.18",2025-07-24,Y
+2025-Q2,O1.1-3,TSV,youth,Youth,33,KWCA/TTWCA,demo,Attendance sheet,"2025-Q2 report, p.18",2025-07-24,Y
+2025-Q4,O1.1-3,TSV,total,All,185,KWCA/TTWCA,demo,Attendance sheet,"2025-Q4 report, p.3",2026-01-11,Y
+2025-Q4,O1.1-3,TSV,sex,Female,100,KWCA/TTWCA,demo,Attendance sheet,"2025-Q4 report, p.3",2026-01-11,Y
+2025-Q4,O1.1-3,TSV,sex,Male,85,KWCA/TTWCA,demo,Attendance sheet,"2025-Q4 report, p.3",2026-01-11,Y
+2025-Q4,O1.1-3,TSV,youth,Youth,74,KWCA/TTWCA,demo,Attendance sheet,"2025-Q4 report, p.3",2026-01-11,Y
+2026-Q1,O1.1-3,TSV,total,All,85,KWCA/TTWCA,demo,Attendance sheet,"2026-Q1 report, p.3",2026-04-09,Y
+2026-Q1,O1.1-3,TSV,sex,Female,49,KWCA/TTWCA,demo,Attendance sheet,"2026-Q1 report, p.3",2026-04-09,Y
+2026-Q1,O1.1-3,TSV,sex,Male,36,KWCA/TTWCA,demo,Attendance sheet,"2026-Q1 report, p.3",2026-04-09,Y
+2026-Q1,O1.1-3,TSV,youth,Youth,34,KWCA/TTWCA,demo,Attendance sheet,"2026-Q1 report, p.3",2026-04-09,Y
+2026-Q2,O1.1-3,TSV,total,All,107,KWCA/TTWCA,demo,Attendance sheet,"2026-Q2 report, p.10",2026-07-14,Y
+2026-Q2,O1.1-3,TSV,sex,Female,59,KWCA/TTWCA,demo,Attendance sheet,"2026-Q2 report, p.10",2026-07-14,Y
+2026-Q2,O1.1-3,TSV,sex,Male,48,KWCA/TTWCA,demo,Attendance sheet,"2026-Q2 report, p.10",2026-07-14,Y
+2026-Q2,O1.1-3,TSV,youth,Youth,35,KWCA/TTWCA,demo,Attendance sheet,"2026-Q2 report, p.10",2026-07-14,Y
+2025-Q2,O1.2-1,SOK,total,All,0,WWF-Kenya,demo,Narrative report,"2025-Q2 report, p.6",2025-07-22,Y
+2025-Q3,O1.2-1,SOK,total,All,0,WWF-Kenya,demo,Narrative report,"2025-Q3 report, p.6",2025-10-10,Y
+2025-Q4,O1.2-1,SOK,total,All,0,WWF-Kenya,demo,Narrative report,"2025-Q4 report, p.11",2026-01-20,Y
+2026-Q1,O1.2-1,SOK,total,All,1,WWF-Kenya,demo,Narrative report,"2026-Q1 report, p.3",2026-05-07,Y
+2026-Q2,O1.2-1,SOK,total,All,0,WWF-Kenya,demo,Narrative report,"2026-Q2 report, p.13",2026-07-15,Y
+2026-Q3,O1.2-1,SOK,total,All,0,WWF-Kenya,demo,Narrative report,"2026-Q3 report, p.9",2026-10-30,Y
+2025-Q2,O1.2-1,SOK,total,All,0,KWCA/TTWCA,demo,Narrative report,"2025-Q2 report, p.5",2025-07-20,Y
+2025-Q4,O1.2-1,SOK,total,All,0,KWCA/TTWCA,demo,Narrative report,"2025-Q4 report, p.15",2026-01-28,Y
+2026-Q1,O1.2-1,SOK,total,All,0,KWCA/TTWCA,demo,Narrative report,"2026-Q1 report, p.6",2026-05-08,Y
+2026-Q2,O1.2-1,SOK,total,All,0,KWCA/TTWCA,demo,Narrative report,"2026-Q2 report, p.9",2026-08-05,Y
+2025-Q2,O1.2-2,SOK,total,All,1,WWF-Kenya,demo,Narrative report,"2025-Q2 report, p.9",2025-07-17,Y
+2025-Q3,O1.2-2,SOK,total,All,1,WWF-Kenya,demo,Narrative report,"2025-Q3 report, p.7",2025-11-03,Y
+2025-Q4,O1.2-2,SOK,total,All,1,WWF-Kenya,demo,Narrative report,"2025-Q4 report, p.5",2026-01-21,Y
+2026-Q1,O1.2-2,SOK,total,All,0,WWF-Kenya,demo,Narrative report,"2026-Q1 report, p.3",2026-05-06,Y
+2026-Q2,O1.2-2,SOK,total,All,1,WWF-Kenya,demo,Narrative report,"2026-Q2 report, p.17",2026-07-16,Y
+2026-Q3,O1.2-2,SOK,total,All,1,WWF-Kenya,demo,Narrative report,"2026-Q3 report, p.8",2026-11-04,Y
+2025-Q2,O1.2-2,SOK,total,All,1,KWCA/TTWCA,demo,Narrative report,"2025-Q2 report, p.16",2025-07-20,Y
+2025-Q4,O1.2-2,SOK,total,All,1,KWCA/TTWCA,demo,Narrative report,"2025-Q4 report, p.11",2026-02-04,Y
+2026-Q1,O1.2-2,SOK,total,All,0,KWCA/TTWCA,demo,Narrative report,"2026-Q1 report, p.9",2026-04-16,Y
+2026-Q2,O1.2-2,SOK,total,All,1,KWCA/TTWCA,demo,Narrative report,"2026-Q2 report, p.2",2026-07-30,Y
+2025-Q3,O1.2-3,SOK,total,All,32.5,WWF-Kenya,demo,Narrative report,"2025-Q3 report, p.4",2025-11-02,Y
+2025-Q3,O1.2-3,SOK,sex,Female,32.5,WWF-Kenya,demo,Narrative report,"2025-Q3 report, p.4",2025-11-02,Y
+2025-Q3,O1.2-3,SOK,youth,Youth,12.1,WWF-Kenya,demo,Narrative report,"2025-Q3 report, p.4",2025-11-02,Y
+2025-Q4,O1.2-3,SOK,total,All,33.5,WWF-Kenya,demo,Narrative report,"2025-Q4 report, p.14",2026-01-30,Y
+2025-Q4,O1.2-3,SOK,sex,Female,33.5,WWF-Kenya,demo,Narrative report,"2025-Q4 report, p.14",2026-01-30,Y
+2025-Q4,O1.2-3,SOK,youth,Youth,14.0,WWF-Kenya,demo,Narrative report,"2025-Q4 report, p.14",2026-01-30,Y
+2026-Q1,O1.2-3,SOK,total,All,35.3,WWF-Kenya,demo,Narrative report,"2026-Q1 report, p.2",2026-04-12,Y
+2026-Q1,O1.2-3,SOK,sex,Female,35.3,WWF-Kenya,demo,Narrative report,"2026-Q1 report, p.2",2026-04-12,Y
+2026-Q1,O1.2-3,SOK,youth,Youth,15.3,WWF-Kenya,demo,Narrative report,"2026-Q1 report, p.2",2026-04-12,Y
+2026-Q2,O1.2-3,SOK,total,All,36.1,WWF-Kenya,demo,Narrative report,"2026-Q2 report, p.10",2026-07-10,Y
+2026-Q2,O1.2-3,SOK,sex,Female,36.1,WWF-Kenya,demo,Narrative report,"2026-Q2 report, p.10",2026-07-10,Y
+2026-Q2,O1.2-3,SOK,youth,Youth,16.2,WWF-Kenya,demo,Narrative report,"2026-Q2 report, p.10",2026-07-10,Y
+2026-Q3,O1.2-3,SOK,total,All,36.0,WWF-Kenya,demo,Narrative report,"2026-Q3 report, p.12",2026-10-22,Y
+2026-Q3,O1.2-3,SOK,sex,Female,36.0,WWF-Kenya,demo,Narrative report,"2026-Q3 report, p.12",2026-10-22,Y
+2026-Q3,O1.2-3,SOK,youth,Youth,17.9,WWF-Kenya,demo,Narrative report,"2026-Q3 report, p.12",2026-10-22,Y
+2025-Q2,O1.3-1,MAU,total,All,20,KWCA/TTWCA,demo,Attendance sheet,"2025-Q2 report, p.4",2025-07-30,Y
+2025-Q2,O1.3-1,MAU,sex,Female,11,KWCA/TTWCA,demo,Attendance sheet,"2025-Q2 report, p.4",2025-07-30,Y
+2025-Q2,O1.3-1,MAU,sex,Male,9,KWCA/TTWCA,demo,Attendance sheet,"2025-Q2 report, p.4",2025-07-30,Y
+2025-Q2,O1.3-1,MAU,youth,Youth,6,KWCA/TTWCA,demo,Attendance sheet,"2025-Q2 report, p.4",2025-07-30,Y
+2025-Q4,O1.3-1,MAU,total,All,42,KWCA/TTWCA,demo,Attendance sheet,"2025-Q4 report, p.5",2026-02-01,Y
+2025-Q4,O1.3-1,MAU,sex,Female,23,KWCA/TTWCA,demo,Attendance sheet,"2025-Q4 report, p.5",2026-02-01,Y
+2025-Q4,O1.3-1,MAU,sex,Male,19,KWCA/TTWCA,demo,Attendance sheet,"2025-Q4 report, p.5",2026-02-01,Y
+2025-Q4,O1.3-1,MAU,youth,Youth,15,KWCA/TTWCA,demo,Attendance sheet,"2025-Q4 report, p.5",2026-02-01,Y
+2026-Q1,O1.3-1,MAU,total,All,17,KWCA/TTWCA,demo,Attendance sheet,"2026-Q1 report, p.15",2026-04-19,Y
+2026-Q1,O1.3-1,MAU,sex,Female,9,KWCA/TTWCA,demo,Attendance sheet,"2026-Q1 report, p.15",2026-04-19,Y
+2026-Q1,O1.3-1,MAU,sex,Male,8,KWCA/TTWCA,demo,Attendance sheet,"2026-Q1 report, p.15",2026-04-19,Y
+2026-Q1,O1.3-1,MAU,youth,Youth,6,KWCA/TTWCA,demo,Attendance sheet,"2026-Q1 report, p.15",2026-04-19,Y
+2026-Q2,O1.3-1,MAU,total,All,22,KWCA/TTWCA,demo,Attendance sheet,"2026-Q2 report, p.6",2026-07-15,Y
+2026-Q2,O1.3-1,MAU,sex,Female,11,KWCA/TTWCA,demo,Attendance sheet,"2026-Q2 report, p.6",2026-07-15,Y
+2026-Q2,O1.3-1,MAU,sex,Male,11,KWCA/TTWCA,demo,Attendance sheet,"2026-Q2 report, p.6",2026-07-15,Y
+2026-Q2,O1.3-1,MAU,youth,Youth,7,KWCA/TTWCA,demo,Attendance sheet,"2026-Q2 report, p.6",2026-07-15,Y
+2025-Q2,O1.3-1,MAU,total,All,13,WWF-Kenya,demo,Attendance sheet,"2025-Q2 report, p.7",2025-07-28,Y
+2025-Q2,O1.3-1,MAU,sex,Female,7,WWF-Kenya,demo,Attendance sheet,"2025-Q2 report, p.7",2025-07-28,Y
+2025-Q2,O1.3-1,MAU,sex,Male,6,WWF-Kenya,demo,Attendance sheet,"2025-Q2 report, p.7",2025-07-28,Y
+2025-Q2,O1.3-1,MAU,youth,Youth,5,WWF-Kenya,demo,Attendance sheet,"2025-Q2 report, p.7",2025-07-28,Y
+2025-Q3,O1.3-1,MAU,total,All,12,WWF-Kenya,demo,Attendance sheet,"2025-Q3 report, p.2",2025-10-18,Y
+2025-Q3,O1.3-1,MAU,sex,Female,6,WWF-Kenya,demo,Attendance sheet,"2025-Q3 report, p.2",2025-10-18,Y
+2025-Q3,O1.3-1,MAU,sex,Male,6,WWF-Kenya,demo,Attendance sheet,"2025-Q3 report, p.2",2025-10-18,Y
+2025-Q3,O1.3-1,MAU,youth,Youth,4,WWF-Kenya,demo,Attendance sheet,"2025-Q3 report, p.2",2025-10-18,Y
+2025-Q4,O1.3-1,MAU,total,All,16,WWF-Kenya,demo,Attendance sheet,"2025-Q4 report, p.12",2026-01-23,Y
+2025-Q4,O1.3-1,MAU,sex,Female,8,WWF-Kenya,demo,Attendance sheet,"2025-Q4 report, p.12",2026-01-23,Y
+2025-Q4,O1.3-1,MAU,sex,Male,8,WWF-Kenya,demo,Attendance sheet,"2025-Q4 report, p.12",2026-01-23,Y
+2025-Q4,O1.3-1,MAU,youth,Youth,5,WWF-Kenya,demo,Attendance sheet,"2025-Q4 report, p.12",2026-01-23,Y
+2026-Q1,O1.3-1,MAU,total,All,12,WWF-Kenya,demo,Attendance sheet,"2026-Q1 report, p.18",2026-04-24,Y
+2026-Q1,O1.3-1,MAU,sex,Female,6,WWF-Kenya,demo,Attendance sheet,"2026-Q1 report, p.18",2026-04-24,Y
+2026-Q1,O1.3-1,MAU,sex,Male,6,WWF-Kenya,demo,Attendance sheet,"2026-Q1 report, p.18",2026-04-24,Y
+2026-Q1,O1.3-1,MAU,youth,Youth,4,WWF-Kenya,demo,Attendance sheet,"2026-Q1 report, p.18",2026-04-24,Y
+2026-Q2,O1.3-1,MAU,total,All,14,WWF-Kenya,demo,Attendance sheet,"2026-Q2 report, p.7",2026-07-30,Y
+2026-Q2,O1.3-1,MAU,sex,Female,8,WWF-Kenya,demo,Attendance sheet,"2026-Q2 report, p.7",2026-07-30,Y
+2026-Q2,O1.3-1,MAU,sex,Male,6,WWF-Kenya,demo,Attendance sheet,"2026-Q2 report, p.7",2026-07-30,Y
+2026-Q2,O1.3-1,MAU,youth,Youth,5,WWF-Kenya,demo,Attendance sheet,"2026-Q2 report, p.7",2026-07-30,Y
+2026-Q3,O1.3-1,MAU,total,All,14,WWF-Kenya,demo,Attendance sheet,"2026-Q3 report, p.12",2026-10-11,Y
+2026-Q3,O1.3-1,MAU,sex,Female,7,WWF-Kenya,demo,Attendance sheet,"2026-Q3 report, p.12",2026-10-11,Y
+2026-Q3,O1.3-1,MAU,sex,Male,7,WWF-Kenya,demo,Attendance sheet,"2026-Q3 report, p.12",2026-10-11,Y
+2026-Q3,O1.3-1,MAU,youth,Youth,5,WWF-Kenya,demo,Attendance sheet,"2026-Q3 report, p.12",2026-10-11,Y
+2025-Q2,O1.3-1,TSV,total,All,19,KWCA/TTWCA,demo,Attendance sheet,"2025-Q2 report, p.11",2025-07-16,Y
+2025-Q2,O1.3-1,TSV,sex,Female,10,KWCA/TTWCA,demo,Attendance sheet,"2025-Q2 report, p.11",2025-07-16,Y
+2025-Q2,O1.3-1,TSV,sex,Male,9,KWCA/TTWCA,demo,Attendance sheet,"2025-Q2 report, p.11",2025-07-16,Y
+2025-Q2,O1.3-1,TSV,youth,Youth,7,KWCA/TTWCA,demo,Attendance sheet,"2025-Q2 report, p.11",2025-07-16,Y
+2025-Q4,O1.3-1,TSV,total,All,39,KWCA/TTWCA,demo,Attendance sheet,"2025-Q4 report, p.3",2026-01-16,Y
+2025-Q4,O1.3-1,TSV,sex,Female,21,KWCA/TTWCA,demo,Attendance sheet,"2025-Q4 report, p.3",2026-01-16,Y
+2025-Q4,O1.3-1,TSV,sex,Male,18,KWCA/TTWCA,demo,Attendance sheet,"2025-Q4 report, p.3",2026-01-16,Y
+2025-Q4,O1.3-1,TSV,youth,Youth,12,KWCA/TTWCA,demo,Attendance sheet,"2025-Q4 report, p.3",2026-01-16,Y
+2026-Q1,O1.3-1,TSV,total,All,16,KWCA/TTWCA,demo,Attendance sheet,"2026-Q1 report, p.4",2026-04-23,Y
+2026-Q1,O1.3-1,TSV,sex,Female,9,KWCA/TTWCA,demo,Attendance sheet,"2026-Q1 report, p.4",2026-04-23,Y
+2026-Q1,O1.3-1,TSV,sex,Male,7,KWCA/TTWCA,demo,Attendance sheet,"2026-Q1 report, p.4",2026-04-23,Y
+2026-Q1,O1.3-1,TSV,youth,Youth,6,KWCA/TTWCA,demo,Attendance sheet,"2026-Q1 report, p.4",2026-04-23,Y
+2026-Q2,O1.3-1,TSV,total,All,21,KWCA/TTWCA,demo,Attendance sheet,"2026-Q2 report, p.8",2026-07-31,Y
+2026-Q2,O1.3-1,TSV,sex,Female,11,KWCA/TTWCA,demo,Attendance sheet,"2026-Q2 report, p.8",2026-07-31,Y
+2026-Q2,O1.3-1,TSV,sex,Male,10,KWCA/TTWCA,demo,Attendance sheet,"2026-Q2 report, p.8",2026-07-31,Y
+2026-Q2,O1.3-1,TSV,youth,Youth,7,KWCA/TTWCA,demo,Attendance sheet,"2026-Q2 report, p.8",2026-07-31,Y
+2025-Q2,O1.3-1,TSV,total,All,12,WWF-Kenya,demo,Attendance sheet,"2025-Q2 report, p.9",2025-07-13,Y
+2025-Q2,O1.3-1,TSV,sex,Female,6,WWF-Kenya,demo,Attendance sheet,"2025-Q2 report, p.9",2025-07-13,Y
+2025-Q2,O1.3-1,TSV,sex,Male,6,WWF-Kenya,demo,Attendance sheet,"2025-Q2 report, p.9",2025-07-13,Y
+2025-Q2,O1.3-1,TSV,youth,Youth,4,WWF-Kenya,demo,Attendance sheet,"2025-Q2 report, p.9",2025-07-13,Y
+2025-Q3,O1.3-1,TSV,total,All,11,WWF-Kenya,demo,Attendance sheet,"2025-Q3 report, p.5",2025-11-02,Y
+2025-Q3,O1.3-1,TSV,sex,Female,6,WWF-Kenya,demo,Attendance sheet,"2025-Q3 report, p.5",2025-11-02,Y
+2025-Q3,O1.3-1,TSV,sex,Male,5,WWF-Kenya,demo,Attendance sheet,"2025-Q3 report, p.5",2025-11-02,Y
+2025-Q3,O1.3-1,TSV,youth,Youth,3,WWF-Kenya,demo,Attendance sheet,"2025-Q3 report, p.5",2025-11-02,Y
+2025-Q4,O1.3-1,TSV,total,All,16,WWF-Kenya,demo,Attendance sheet,"2025-Q4 report, p.18",2026-01-23,Y
+2025-Q4,O1.3-1,TSV,sex,Female,8,WWF-Kenya,demo,Attendance sheet,"2025-Q4 report, p.18",2026-01-23,Y
+2025-Q4,O1.3-1,TSV,sex,Male,8,WWF-Kenya,demo,Attendance sheet,"2025-Q4 report, p.18",2026-01-23,Y
+2025-Q4,O1.3-1,TSV,youth,Youth,5,WWF-Kenya,demo,Attendance sheet,"2025-Q4 report, p.18",2026-01-23,Y
+2026-Q1,O1.3-1,TSV,total,All,10,WWF-Kenya,demo,Attendance sheet,"2026-Q1 report, p.5",2026-04-23,Y
+2026-Q1,O1.3-1,TSV,sex,Female,5,WWF-Kenya,demo,Attendance sheet,"2026-Q1 report, p.5",2026-04-23,Y
+2026-Q1,O1.3-1,TSV,sex,Male,5,WWF-Kenya,demo,Attendance sheet,"2026-Q1 report, p.5",2026-04-23,Y
+2026-Q1,O1.3-1,TSV,youth,Youth,3,WWF-Kenya,demo,Attendance sheet,"2026-Q1 report, p.5",2026-04-23,Y
+2026-Q2,O1.3-1,TSV,total,All,14,WWF-Kenya,demo,Attendance sheet,"2026-Q2 report, p.18",2026-07-26,Y
+2026-Q2,O1.3-1,TSV,sex,Female,7,WWF-Kenya,demo,Attendance sheet,"2026-Q2 report, p.18",2026-07-26,Y
+2026-Q2,O1.3-1,TSV,sex,Male,7,WWF-Kenya,demo,Attendance sheet,"2026-Q2 report, p.18",2026-07-26,Y
+2026-Q2,O1.3-1,TSV,youth,Youth,5,WWF-Kenya,demo,Attendance sheet,"2026-Q2 report, p.18",2026-07-26,Y
+2026-Q3,O1.3-1,TSV,total,All,13,WWF-Kenya,demo,Attendance sheet,"2026-Q3 report, p.16",2026-10-28,Y
+2026-Q3,O1.3-1,TSV,sex,Female,7,WWF-Kenya,demo,Attendance sheet,"2026-Q3 report, p.16",2026-10-28,Y
+2026-Q3,O1.3-1,TSV,sex,Male,6,WWF-Kenya,demo,Attendance sheet,"2026-Q3 report, p.16",2026-10-28,Y
+2026-Q3,O1.3-1,TSV,youth,Youth,5,WWF-Kenya,demo,Attendance sheet,"2026-Q3 report, p.16",2026-10-28,Y
+2025-Q2,O1.3-2,MAU,total,All,0,WWF-Kenya,demo,Narrative report,"2025-Q2 report, p.18",2025-07-24,Y
+2025-Q3,O1.3-2,MAU,total,All,0,WWF-Kenya,demo,Narrative report,"2025-Q3 report, p.9",2025-10-17,Y
+2025-Q4,O1.3-2,MAU,total,All,0,WWF-Kenya,demo,Narrative report,"2025-Q4 report, p.16",2026-01-11,Y
+2026-Q1,O1.3-2,MAU,total,All,0,WWF-Kenya,demo,Narrative report,"2026-Q1 report, p.11",2026-04-16,Y
+2026-Q2,O1.3-2,MAU,total,All,1,WWF-Kenya,demo,Narrative report,"2026-Q2 report, p.10",2026-07-19,Y
+2026-Q3,O1.3-2,MAU,total,All,0,WWF-Kenya,demo,Narrative report,"2026-Q3 report, p.12",2026-11-06,Y
+2025-Q2,O1.3-2,TSV,total,All,0,WWF-Kenya,demo,Narrative report,"2025-Q2 report, p.4",2025-07-13,Y
+2025-Q3,O1.3-2,TSV,total,All,0,WWF-Kenya,demo,Narrative report,"2025-Q3 report, p.6",2025-10-16,Y
+2025-Q4,O1.3-2,TSV,total,All,0,WWF-Kenya,demo,Narrative report,"2025-Q4 report, p.14",2026-01-31,Y
+2026-Q1,O1.3-2,TSV,total,All,0,WWF-Kenya,demo,Narrative report,"2026-Q1 report, p.6",2026-05-01,Y
+2026-Q2,O1.3-2,TSV,total,All,0,WWF-Kenya,demo,Narrative report,"2026-Q2 report, p.8",2026-07-11,Y
+2026-Q3,O1.3-2,TSV,total,All,0,WWF-Kenya,demo,Narrative report,"2026-Q3 report, p.15",2026-10-22,Y
+2025-Q2,O1.3-3,MAU,total,All,0,KWCA/TTWCA,demo,Narrative report,"2025-Q2 report, p.14",2025-07-24,Y
+2025-Q4,O1.3-3,MAU,total,All,1,KWCA/TTWCA,demo,Narrative report,"2025-Q4 report, p.2",2026-01-20,Y
+2026-Q1,O1.3-3,MAU,total,All,1,KWCA/TTWCA,demo,Narrative report,"2026-Q1 report, p.11",2026-05-03,Y
+2026-Q2,O1.3-3,MAU,total,All,0,KWCA/TTWCA,demo,Narrative report,"2026-Q2 report, p.14",2026-08-05,Y
+2025-Q2,O1.3-3,MAU,total,All,0,Rhino Ark,demo,Narrative report,"2025-Q2 report, p.15",2025-07-26,Y
+2025-Q3,O1.3-3,MAU,total,All,1,Rhino Ark,demo,Narrative report,"2025-Q3 report, p.9",2025-10-24,Y
+2026-Q1,O1.3-3,MAU,total,All,0,Rhino Ark,demo,Narrative report,"2026-Q1 report, p.9",2026-04-17,Y
+2026-Q2,O1.3-3,MAU,total,All,1,Rhino Ark,demo,Narrative report,"2026-Q2 report, p.15",2026-07-24,Y
+2025-Q2,O1.3-3,TSV,total,All,0,KWCA/TTWCA,demo,Narrative report,"2025-Q2 report, p.2",2025-07-21,Y
+2025-Q4,O1.3-3,TSV,total,All,1,KWCA/TTWCA,demo,Narrative report,"2025-Q4 report, p.12",2026-01-30,Y
+2026-Q1,O1.3-3,TSV,total,All,1,KWCA/TTWCA,demo,Narrative report,"2026-Q1 report, p.14",2026-05-02,Y
+2026-Q2,O1.3-3,TSV,total,All,0,KWCA/TTWCA,demo,Narrative report,"2026-Q2 report, p.7",2026-08-04,Y
+2025-Q2,O1.3-3,TSV,total,All,0,Rhino Ark,demo,Narrative report,"2025-Q2 report, p.16",2025-08-07,Y
+2025-Q3,O1.3-3,TSV,total,All,1,Rhino Ark,demo,Narrative report,"2025-Q3 report, p.6",2025-10-28,Y
+2026-Q1,O1.3-3,TSV,total,All,0,Rhino Ark,demo,Narrative report,"2026-Q1 report, p.2",2026-05-08,Y
+2026-Q2,O1.3-3,TSV,total,All,0,Rhino Ark,demo,Narrative report,"2026-Q2 report, p.14",2026-07-27,Y
+2025-Q2,O2.1-1,MAU,total,All,0,WWF-Kenya,demo,Narrative report,"2025-Q2 report, p.10",2025-08-02,Y
+2025-Q3,O2.1-1,MAU,total,All,0,WWF-Kenya,demo,Narrative report,"2025-Q3 report, p.15",2025-10-17,Y
+2025-Q4,O2.1-1,MAU,total,All,0,WWF-Kenya,demo,Narrative report,"2025-Q4 report, p.4",2026-01-24,Y
+2026-Q1,O2.1-1,MAU,total,All,0,WWF-Kenya,demo,Narrative report,"2026-Q1 report, p.2",2026-05-02,Y
+2026-Q2,O2.1-1,MAU,total,All,0,WWF-Kenya,demo,Narrative report,"2026-Q2 report, p.3",2026-07-20,Y
+2026-Q3,O2.1-1,MAU,total,All,0,WWF-Kenya,demo,Narrative report,"2026-Q3 report, p.9",2026-10-29,Y
+2025-Q2,O2.1-1,TSV,total,All,0,WWF-Kenya,demo,Narrative report,"2025-Q2 report, p.4",2025-08-02,Y
+2025-Q3,O2.1-1,TSV,total,All,0,WWF-Kenya,demo,Narrative report,"2025-Q3 report, p.3",2025-11-02,Y
+2025-Q4,O2.1-1,TSV,total,All,0,WWF-Kenya,demo,Narrative report,"2025-Q4 report, p.2",2026-01-16,Y
+2026-Q1,O2.1-1,TSV,total,All,0,WWF-Kenya,demo,Narrative report,"2026-Q1 report, p.8",2026-05-05,Y
+2026-Q2,O2.1-1,TSV,total,All,0,WWF-Kenya,demo,Narrative report,"2026-Q2 report, p.2",2026-07-28,Y
+2026-Q3,O2.1-1,TSV,total,All,0,WWF-Kenya,demo,Narrative report,"2026-Q3 report, p.6",2026-10-16,Y
+2025-Q2,O2.1-2,MAU,total,All,0,KWCA/TTWCA,demo,Narrative report,"2025-Q2 report, p.7",2025-07-18,Y
+2025-Q4,O2.1-2,MAU,total,All,1,KWCA/TTWCA,demo,Narrative report,"2025-Q4 report, p.5",2026-01-27,Y
+2026-Q1,O2.1-2,MAU,total,All,0,KWCA/TTWCA,demo,Narrative report,"2026-Q1 report, p.2",2026-05-08,Y
+2026-Q2,O2.1-2,MAU,total,All,0,KWCA/TTWCA,demo,Narrative report,"2026-Q2 report, p.11",2026-07-27,Y
+2025-Q2,O2.1-2,MAU,total,All,0,Rhino Ark,demo,Narrative report,"2025-Q2 report, p.14",2025-07-21,Y
+2025-Q3,O2.1-2,MAU,total,All,0,Rhino Ark,demo,Narrative report,"2025-Q3 report, p.8",2025-10-11,Y
+2026-Q1,O2.1-2,MAU,total,All,0,Rhino Ark,demo,Narrative report,"2026-Q1 report, p.9",2026-04-12,Y
+2026-Q2,O2.1-2,MAU,total,All,1,Rhino Ark,demo,Narrative report,"2026-Q2 report, p.11",2026-08-05,Y
+2025-Q2,O2.1-2,TSV,total,All,0,KWCA/TTWCA,demo,Narrative report,"2025-Q2 report, p.5",2025-08-03,Y
+2025-Q4,O2.1-2,TSV,total,All,0,KWCA/TTWCA,demo,Narrative report,"2025-Q4 report, p.3",2026-01-20,Y
+2026-Q1,O2.1-2,TSV,total,All,1,KWCA/TTWCA,demo,Narrative report,"2026-Q1 report, p.15",2026-04-30,Y
+2026-Q2,O2.1-2,TSV,total,All,0,KWCA/TTWCA,demo,Narrative report,"2026-Q2 report, p.13",2026-07-11,Y
+2025-Q2,O2.1-2,TSV,total,All,0,Rhino Ark,demo,Narrative report,"2025-Q2 report, p.18",2025-07-29,Y
+2025-Q3,O2.1-2,TSV,total,All,0,Rhino Ark,demo,Narrative report,"2025-Q3 report, p.12",2025-10-09,Y
+2026-Q1,O2.1-2,TSV,total,All,0,Rhino Ark,demo,Narrative report,"2026-Q1 report, p.15",2026-05-05,Y
+2026-Q2,O2.1-2,TSV,total,All,1,Rhino Ark,demo,Narrative report,"2026-Q2 report, p.17",2026-07-12,Y
+2025-Q2,O2.1-3,MAU,total,All,0,KWCA/TTWCA,demo,Narrative report,"2025-Q2 report, p.17",2025-07-23,Y
+2025-Q4,O2.1-3,MAU,total,All,1,KWCA/TTWCA,demo,Narrative report,"2025-Q4 report, p.15",2026-02-04,Y
+2026-Q1,O2.1-3,MAU,total,All,0,KWCA/TTWCA,demo,Narrative report,"2026-Q1 report, p.10",2026-04-19,Y
+2026-Q2,O2.1-3,MAU,total,All,0,KWCA/TTWCA,demo,Narrative report,"2026-Q2 report, p.9",2026-08-04,Y
+2025-Q2,O2.1-3,MAU,total,All,0,WWF-Kenya,demo,Narrative report,"2025-Q2 report, p.4",2025-07-17,Y
+2025-Q3,O2.1-3,MAU,total,All,0,WWF-Kenya,demo,Narrative report,"2025-Q3 report, p.16",2025-10-16,Y
+2025-Q4,O2.1-3,MAU,total,All,1,WWF-Kenya,demo,Narrative report,"2025-Q4 report, p.16",2026-01-27,Y
+2026-Q1,O2.1-3,MAU,total,All,0,WWF-Kenya,demo,Narrative report,"2026-Q1 report, p.14",2026-04-19,Y
+2026-Q2,O2.1-3,MAU,total,All,0,WWF-Kenya,demo,Narrative report,"2026-Q2 report, p.2",2026-07-24,Y
+2026-Q3,O2.1-3,MAU,total,All,0,WWF-Kenya,demo,Narrative report,"2026-Q3 report, p.12",2026-10-14,Y
+2025-Q2,O2.1-3,TSV,total,All,0,KWCA/TTWCA,demo,Narrative report,"2025-Q2 report, p.17",2025-07-15,Y
+2025-Q4,O2.1-3,TSV,total,All,0,KWCA/TTWCA,demo,Narrative report,"2025-Q4 report, p.13",2026-02-03,Y
+2026-Q1,O2.1-3,TSV,total,All,1,KWCA/TTWCA,demo,Narrative report,"2026-Q1 report, p.10",2026-04-19,Y
+2026-Q2,O2.1-3,TSV,total,All,0,KWCA/TTWCA,demo,Narrative report,"2026-Q2 report, p.10",2026-08-06,Y
+2025-Q2,O2.1-3,TSV,total,All,0,WWF-Kenya,demo,Narrative report,"2025-Q2 report, p.10",2025-07-26,Y
+2025-Q3,O2.1-3,TSV,total,All,0,WWF-Kenya,demo,Narrative report,"2025-Q3 report, p.2",2025-10-25,Y
+2025-Q4,O2.1-3,TSV,total,All,0,WWF-Kenya,demo,Narrative report,"2025-Q4 report, p.8",2026-01-11,Y
+2026-Q1,O2.1-3,TSV,total,All,0,WWF-Kenya,demo,Narrative report,"2026-Q1 report, p.9",2026-05-02,Y
+2026-Q2,O2.1-3,TSV,total,All,1,WWF-Kenya,demo,Narrative report,"2026-Q2 report, p.15",2026-07-24,Y
+2026-Q3,O2.1-3,TSV,total,All,0,WWF-Kenya,demo,Narrative report,"2026-Q3 report, p.9",2026-10-31,Y
+2025-Q2,O2.2-1,MAU,total,All,0,KWCA/TTWCA,demo,Narrative report,"2025-Q2 report, p.18",2025-07-20,Y
+2025-Q4,O2.2-1,MAU,total,All,0,KWCA/TTWCA,demo,Narrative report,"2025-Q4 report, p.15",2026-02-01,Y
+2026-Q1,O2.2-1,MAU,total,All,0,KWCA/TTWCA,demo,Narrative report,"2026-Q1 report, p.12",2026-04-20,Y
+2026-Q2,O2.2-1,MAU,total,All,0,KWCA/TTWCA,demo,Narrative report,"2026-Q2 report, p.16",2026-07-17,Y
+2025-Q2,O2.2-1,MAU,total,All,0,Rhino Ark,demo,Narrative report,"2025-Q2 report, p.11",2025-07-17,Y
+2025-Q3,O2.2-1,MAU,total,All,0,Rhino Ark,demo,Narrative report,"2025-Q3 report, p.9",2025-10-12,Y
+2026-Q1,O2.2-1,MAU,total,All,0,Rhino Ark,demo,Narrative report,"2026-Q1 report, p.8",2026-04-19,Y
+2026-Q2,O2.2-1,MAU,total,All,0,Rhino Ark,demo,Narrative report,"2026-Q2 report, p.5",2026-08-01,Y
+2025-Q2,O2.2-1,TSV,total,All,0,KWCA/TTWCA,demo,Narrative report,"2025-Q2 report, p.7",2025-07-15,Y
+2025-Q4,O2.2-1,TSV,total,All,0,KWCA/TTWCA,demo,Narrative report,"2025-Q4 report, p.8",2026-02-01,Y
+2026-Q1,O2.2-1,TSV,total,All,0,KWCA/TTWCA,demo,Narrative report,"2026-Q1 report, p.17",2026-04-17,Y
+2026-Q2,O2.2-1,TSV,total,All,0,KWCA/TTWCA,demo,Narrative report,"2026-Q2 report, p.18",2026-07-28,Y
+2025-Q2,O2.2-1,TSV,total,All,0,Rhino Ark,demo,Narrative report,"2025-Q2 report, p.11",2025-07-12,Y
+2025-Q3,O2.2-1,TSV,total,All,0,Rhino Ark,demo,Narrative report,"2025-Q3 report, p.8",2025-10-18,Y
+2026-Q1,O2.2-1,TSV,total,All,0,Rhino Ark,demo,Narrative report,"2026-Q1 report, p.9",2026-04-20,Y
+2026-Q2,O2.2-1,TSV,total,All,0,Rhino Ark,demo,Narrative report,"2026-Q2 report, p.7",2026-07-18,Y
+2025-Q2,O2.2-2,MAU,total,All,1,KWCA/TTWCA,demo,Attendance sheet,"2025-Q2 report, p.17",2025-07-23,Y
+2025-Q2,O2.2-2,MAU,sex,Female,0,KWCA/TTWCA,demo,Attendance sheet,"2025-Q2 report, p.17",2025-07-23,Y
+2025-Q2,O2.2-2,MAU,sex,Male,1,KWCA/TTWCA,demo,Attendance sheet,"2025-Q2 report, p.17",2025-07-23,Y
+2025-Q2,O2.2-2,MAU,youth,Youth,0,KWCA/TTWCA,demo,Attendance sheet,"2025-Q2 report, p.17",2025-07-23,Y
+2025-Q4,O2.2-2,MAU,total,All,3,KWCA/TTWCA,demo,Attendance sheet,"2025-Q4 report, p.10",2026-02-05,Y
+2025-Q4,O2.2-2,MAU,sex,Female,1,KWCA/TTWCA,demo,Attendance sheet,"2025-Q4 report, p.10",2026-02-05,Y
+2025-Q4,O2.2-2,MAU,sex,Male,2,KWCA/TTWCA,demo,Attendance sheet,"2025-Q4 report, p.10",2026-02-05,Y
+2025-Q4,O2.2-2,MAU,youth,Youth,1,KWCA/TTWCA,demo,Attendance sheet,"2025-Q4 report, p.10",2026-02-05,Y
+2026-Q1,O2.2-2,MAU,total,All,1,KWCA/TTWCA,demo,Attendance sheet,"2026-Q1 report, p.14",2026-04-24,Y
+2026-Q1,O2.2-2,MAU,sex,Female,0,KWCA/TTWCA,demo,Attendance sheet,"2026-Q1 report, p.14",2026-04-24,Y
+2026-Q1,O2.2-2,MAU,sex,Male,1,KWCA/TTWCA,demo,Attendance sheet,"2026-Q1 report, p.14",2026-04-24,Y
+2026-Q1,O2.2-2,MAU,youth,Youth,0,KWCA/TTWCA,demo,Attendance sheet,"2026-Q1 report, p.14",2026-04-24,Y
+2026-Q2,O2.2-2,MAU,total,All,1,KWCA/TTWCA,demo,Attendance sheet,"2026-Q2 report, p.3",2026-07-13,Y
+2026-Q2,O2.2-2,MAU,sex,Female,0,KWCA/TTWCA,demo,Attendance sheet,"2026-Q2 report, p.3",2026-07-13,Y
+2026-Q2,O2.2-2,MAU,sex,Male,1,KWCA/TTWCA,demo,Attendance sheet,"2026-Q2 report, p.3",2026-07-13,Y
+2026-Q2,O2.2-2,MAU,youth,Youth,0,KWCA/TTWCA,demo,Attendance sheet,"2026-Q2 report, p.3",2026-07-13,Y
+2025-Q2,O2.2-2,MAU,total,All,1,Rhino Ark,demo,Attendance sheet,"2025-Q2 report, p.11",2025-07-11,Y
+2025-Q2,O2.2-2,MAU,sex,Female,0,Rhino Ark,demo,Attendance sheet,"2025-Q2 report, p.11",2025-07-11,Y
+2025-Q2,O2.2-2,MAU,sex,Male,1,Rhino Ark,demo,Attendance sheet,"2025-Q2 report, p.11",2025-07-11,Y
+2025-Q2,O2.2-2,MAU,youth,Youth,0,Rhino Ark,demo,Attendance sheet,"2025-Q2 report, p.11",2025-07-11,Y
+2025-Q3,O2.2-2,MAU,total,All,1,Rhino Ark,demo,Attendance sheet,"2025-Q3 report, p.15",2025-10-28,Y
+2025-Q3,O2.2-2,MAU,sex,Female,0,Rhino Ark,demo,Attendance sheet,"2025-Q3 report, p.15",2025-10-28,Y
+2025-Q3,O2.2-2,MAU,sex,Male,1,Rhino Ark,demo,Attendance sheet,"2025-Q3 report, p.15",2025-10-28,Y
+2025-Q3,O2.2-2,MAU,youth,Youth,0,Rhino Ark,demo,Attendance sheet,"2025-Q3 report, p.15",2025-10-28,Y
+2026-Q1,O2.2-2,MAU,total,All,1,Rhino Ark,demo,Attendance sheet,"2026-Q1 report, p.18",2026-04-21,Y
+2026-Q1,O2.2-2,MAU,sex,Female,0,Rhino Ark,demo,Attendance sheet,"2026-Q1 report, p.18",2026-04-21,Y
+2026-Q1,O2.2-2,MAU,sex,Male,1,Rhino Ark,demo,Attendance sheet,"2026-Q1 report, p.18",2026-04-21,Y
+2026-Q1,O2.2-2,MAU,youth,Youth,0,Rhino Ark,demo,Attendance sheet,"2026-Q1 report, p.18",2026-04-21,Y
+2026-Q2,O2.2-2,MAU,total,All,1,Rhino Ark,demo,Attendance sheet,"2026-Q2 report, p.15",2026-07-18,Y
+2026-Q2,O2.2-2,MAU,sex,Female,0,Rhino Ark,demo,Attendance sheet,"2026-Q2 report, p.15",2026-07-18,Y
+2026-Q2,O2.2-2,MAU,sex,Male,1,Rhino Ark,demo,Attendance sheet,"2026-Q2 report, p.15",2026-07-18,Y
+2026-Q2,O2.2-2,MAU,youth,Youth,0,Rhino Ark,demo,Attendance sheet,"2026-Q2 report, p.15",2026-07-18,Y
+2025-Q2,O2.2-2,TSV,total,All,1,KWCA/TTWCA,demo,Attendance sheet,"2025-Q2 report, p.5",2025-08-02,Y
+2025-Q2,O2.2-2,TSV,sex,Female,0,KWCA/TTWCA,demo,Attendance sheet,"2025-Q2 report, p.5",2025-08-02,Y
+2025-Q2,O2.2-2,TSV,sex,Male,1,KWCA/TTWCA,demo,Attendance sheet,"2025-Q2 report, p.5",2025-08-02,Y
+2025-Q2,O2.2-2,TSV,youth,Youth,0,KWCA/TTWCA,demo,Attendance sheet,"2025-Q2 report, p.5",2025-08-02,Y
+2025-Q4,O2.2-2,TSV,total,All,2,KWCA/TTWCA,demo,Attendance sheet,"2025-Q4 report, p.4",2026-01-14,Y
+2025-Q4,O2.2-2,TSV,sex,Female,1,KWCA/TTWCA,demo,Attendance sheet,"2025-Q4 report, p.4",2026-01-14,Y
+2025-Q4,O2.2-2,TSV,sex,Male,1,KWCA/TTWCA,demo,Attendance sheet,"2025-Q4 report, p.4",2026-01-14,Y
+2025-Q4,O2.2-2,TSV,youth,Youth,1,KWCA/TTWCA,demo,Attendance sheet,"2025-Q4 report, p.4",2026-01-14,Y
+2026-Q1,O2.2-2,TSV,total,All,1,KWCA/TTWCA,demo,Attendance sheet,"2026-Q1 report, p.7",2026-04-09,Y
+2026-Q1,O2.2-2,TSV,sex,Female,0,KWCA/TTWCA,demo,Attendance sheet,"2026-Q1 report, p.7",2026-04-09,Y
+2026-Q1,O2.2-2,TSV,sex,Male,1,KWCA/TTWCA,demo,Attendance sheet,"2026-Q1 report, p.7",2026-04-09,Y
+2026-Q1,O2.2-2,TSV,youth,Youth,0,KWCA/TTWCA,demo,Attendance sheet,"2026-Q1 report, p.7",2026-04-09,Y
+2026-Q2,O2.2-2,TSV,total,All,1,KWCA/TTWCA,demo,Attendance sheet,"2026-Q2 report, p.17",2026-07-18,Y
+2026-Q2,O2.2-2,TSV,sex,Female,0,KWCA/TTWCA,demo,Attendance sheet,"2026-Q2 report, p.17",2026-07-18,Y
+2026-Q2,O2.2-2,TSV,sex,Male,1,KWCA/TTWCA,demo,Attendance sheet,"2026-Q2 report, p.17",2026-07-18,Y
+2026-Q2,O2.2-2,TSV,youth,Youth,0,KWCA/TTWCA,demo,Attendance sheet,"2026-Q2 report, p.17",2026-07-18,Y
+2025-Q2,O2.2-2,TSV,total,All,1,Rhino Ark,demo,Attendance sheet,"2025-Q2 report, p.11",2025-07-31,Y
+2025-Q2,O2.2-2,TSV,sex,Female,0,Rhino Ark,demo,Attendance sheet,"2025-Q2 report, p.11",2025-07-31,Y
+2025-Q2,O2.2-2,TSV,sex,Male,1,Rhino Ark,demo,Attendance sheet,"2025-Q2 report, p.11",2025-07-31,Y
+2025-Q2,O2.2-2,TSV,youth,Youth,0,Rhino Ark,demo,Attendance sheet,"2025-Q2 report, p.11",2025-07-31,Y
+2025-Q3,O2.2-2,TSV,total,All,0,Rhino Ark,demo,Attendance sheet,"2025-Q3 report, p.9",2025-11-07,Y
+2025-Q3,O2.2-2,TSV,sex,Female,0,Rhino Ark,demo,Attendance sheet,"2025-Q3 report, p.9",2025-11-07,Y
+2025-Q3,O2.2-2,TSV,sex,Male,0,Rhino Ark,demo,Attendance sheet,"2025-Q3 report, p.9",2025-11-07,Y
+2025-Q3,O2.2-2,TSV,youth,Youth,0,Rhino Ark,demo,Attendance sheet,"2025-Q3 report, p.9",2025-11-07,Y
+2026-Q1,O2.2-2,TSV,total,All,2,Rhino Ark,demo,Attendance sheet,"2026-Q1 report, p.8",2026-04-22,Y
+2026-Q1,O2.2-2,TSV,sex,Female,1,Rhino Ark,demo,Attendance sheet,"2026-Q1 report, p.8",2026-04-22,Y
+2026-Q1,O2.2-2,TSV,sex,Male,1,Rhino Ark,demo,Attendance sheet,"2026-Q1 report, p.8",2026-04-22,Y
+2026-Q1,O2.2-2,TSV,youth,Youth,1,Rhino Ark,demo,Attendance sheet,"2026-Q1 report, p.8",2026-04-22,Y
+2026-Q2,O2.2-2,TSV,total,All,0,Rhino Ark,demo,Attendance sheet,"2026-Q2 report, p.6",2026-08-07,Y
+2026-Q2,O2.2-2,TSV,sex,Female,0,Rhino Ark,demo,Attendance sheet,"2026-Q2 report, p.6",2026-08-07,Y
+2026-Q2,O2.2-2,TSV,sex,Male,0,Rhino Ark,demo,Attendance sheet,"2026-Q2 report, p.6",2026-08-07,Y
+2026-Q2,O2.2-2,TSV,youth,Youth,0,Rhino Ark,demo,Attendance sheet,"2026-Q2 report, p.6",2026-08-07,Y
+2025-Q2,O2.2-3,MAU,total,All,0,Rhino Ark,demo,Narrative report,"2025-Q2 report, p.14",2025-07-17,Y
+2025-Q3,O2.2-3,MAU,total,All,0,Rhino Ark,demo,Narrative report,"2025-Q3 report, p.18",2025-10-26,Y
+2026-Q1,O2.2-3,MAU,total,All,0,Rhino Ark,demo,Narrative report,"2026-Q1 report, p.17",2026-04-23,Y
+2026-Q2,O2.2-3,MAU,total,All,0,Rhino Ark,demo,Narrative report,"2026-Q2 report, p.4",2026-07-28,Y
+2025-Q2,O2.2-3,MAU,total,All,0,KWCA/TTWCA,demo,Narrative report,"2025-Q2 report, p.3",2025-08-06,Y
+2025-Q4,O2.2-3,MAU,total,All,0,KWCA/TTWCA,demo,Narrative report,"2025-Q4 report, p.15",2026-02-01,Y
+2026-Q1,O2.2-3,MAU,total,All,0,KWCA/TTWCA,demo,Narrative report,"2026-Q1 report, p.12",2026-04-28,Y
+2026-Q2,O2.2-3,MAU,total,All,0,KWCA/TTWCA,demo,Narrative report,"2026-Q2 report, p.10",2026-07-09,Y
+2025-Q2,O2.2-3,TSV,total,All,0,Rhino Ark,demo,Narrative report,"2025-Q2 report, p.4",2025-07-16,Y
+2025-Q3,O2.2-3,TSV,total,All,0,Rhino Ark,demo,Narrative report,"2025-Q3 report, p.2",2025-11-02,Y
+2026-Q1,O2.2-3,TSV,total,All,0,Rhino Ark,demo,Narrative report,"2026-Q1 report, p.10",2026-04-27,Y
+2026-Q2,O2.2-3,TSV,total,All,0,Rhino Ark,demo,Narrative report,"2026-Q2 report, p.3",2026-08-02,Y
+2025-Q2,O2.2-3,TSV,total,All,0,KWCA/TTWCA,demo,Narrative report,"2025-Q2 report, p.7",2025-07-24,Y
+2025-Q4,O2.2-3,TSV,total,All,0,KWCA/TTWCA,demo,Narrative report,"2025-Q4 report, p.18",2026-01-29,Y
+2026-Q1,O2.2-3,TSV,total,All,0,KWCA/TTWCA,demo,Narrative report,"2026-Q1 report, p.16",2026-05-08,Y
+2026-Q2,O2.2-3,TSV,total,All,0,KWCA/TTWCA,demo,Narrative report,"2026-Q2 report, p.10",2026-07-14,Y
+2025-Q4,O2.2-4,MAU,total,All,55.1,WWF-Kenya,demo,Survey or assessment report,"2025-Q4 report, p.17",2026-01-11,Y
+2025-Q4,O2.2-4,TSV,total,All,55.1,WWF-Kenya,demo,Survey or assessment report,"2025-Q4 report, p.17",2026-01-20,Y
+2025-Q2,O2.3-1,MAU,total,All,1.0,Rhino Ark,demo,Narrative report,"2025-Q2 report, p.3",2025-07-23,Y
+2025-Q3,O2.3-1,MAU,total,All,0.8999999999999999,Rhino Ark,demo,Narrative report,"2025-Q3 report, p.4",2025-10-19,Y
+2026-Q1,O2.3-1,MAU,total,All,1.8000000000000003,Rhino Ark,demo,Narrative report,"2026-Q1 report, p.10",2026-04-19,Y
+2026-Q2,O2.3-1,MAU,total,All,1.2999999999999998,Rhino Ark,demo,Narrative report,"2026-Q2 report, p.5",2026-08-02,Y
+2025-Q3,O2.3-2,TSV,total,All,417.4,CIFOR-ICRAF,demo,Narrative report,"2025-Q3 report, p.17",2025-10-29,Y
+2025-Q4,O2.3-2,TSV,total,All,181.60000000000002,CIFOR-ICRAF,demo,Narrative report,"2025-Q4 report, p.16",2026-02-02,Y
+2026-Q1,O2.3-2,TSV,total,All,157.70000000000005,CIFOR-ICRAF,demo,Narrative report,"2026-Q1 report, p.3",2026-04-15,Y
+2026-Q2,O2.3-2,TSV,total,All,244.79999999999995,CIFOR-ICRAF,demo,Narrative report,"2026-Q2 report, p.10",2026-07-26,Y
+2025-Q2,O2.3-2,TSV,total,All,123.9,KWCA/TTWCA,demo,Narrative report,"2025-Q2 report, p.6",2025-08-07,Y
+2025-Q4,O2.3-2,TSV,total,All,275.4,KWCA/TTWCA,demo,Narrative report,"2025-Q4 report, p.11",2026-01-23,Y
+2026-Q1,O2.3-2,TSV,total,All,105.09999999999997,KWCA/TTWCA,demo,Narrative report,"2026-Q1 report, p.17",2026-04-12,Y
+2026-Q2,O2.3-2,TSV,total,All,163.30000000000007,KWCA/TTWCA,demo,Narrative report,"2026-Q2 report, p.2",2026-07-29,Y
+2025-Q2,O2.3-3,MAU,total,All,28.1,Rhino Ark,demo,Narrative report,"2025-Q2 report, p.6",2025-07-24,Y
+2025-Q3,O2.3-3,MAU,total,All,31.5,Rhino Ark,demo,Narrative report,"2025-Q3 report, p.11",2025-10-25,Y
+2026-Q1,O2.3-3,MAU,total,All,65.9,Rhino Ark,demo,Narrative report,"2026-Q1 report, p.10",2026-04-22,Y
+2026-Q2,O2.3-3,MAU,total,All,18.19999999999999,Rhino Ark,demo,Narrative report,"2026-Q2 report, p.17",2026-07-24,Y
+2025-Q3,O3.1-1,MAU,total,All,0,CIFOR-ICRAF,demo,Narrative report,"2025-Q3 report, p.12",2025-11-07,Y
+2025-Q4,O3.1-1,MAU,total,All,1,CIFOR-ICRAF,demo,Narrative report,"2025-Q4 report, p.18",2026-01-17,Y
+2026-Q1,O3.1-1,MAU,total,All,0,CIFOR-ICRAF,demo,Narrative report,"2026-Q1 report, p.2",2026-04-18,Y
+2026-Q2,O3.1-1,MAU,total,All,0,CIFOR-ICRAF,demo,Narrative report,"2026-Q2 report, p.11",2026-08-04,Y
+2025-Q3,O3.1-1,TSV,total,All,0,CIFOR-ICRAF,demo,Narrative report,"2025-Q3 report, p.17",2025-11-05,Y
+2025-Q4,O3.1-1,TSV,total,All,0,CIFOR-ICRAF,demo,Narrative report,"2025-Q4 report, p.6",2026-01-23,Y
+2026-Q1,O3.1-1,TSV,total,All,1,CIFOR-ICRAF,demo,Narrative report,"2026-Q1 report, p.17",2026-04-20,Y
+2026-Q2,O3.1-1,TSV,total,All,0,CIFOR-ICRAF,demo,Narrative report,"2026-Q2 report, p.12",2026-07-26,Y
+2025-Q3,O3.1-2,MAU,total,All,1215,CIFOR-ICRAF,demo,Attendance sheet,"2025-Q3 report, p.14",2025-10-30,Y
+2025-Q3,O3.1-2,MAU,sex,Female,593,CIFOR-ICRAF,demo,Attendance sheet,"2025-Q3 report, p.14",2025-10-30,Y
+2025-Q3,O3.1-2,MAU,sex,Male,622,CIFOR-ICRAF,demo,Attendance sheet,"2025-Q3 report, p.14",2025-10-30,Y
+2025-Q3,O3.1-2,MAU,youth,Youth,428,CIFOR-ICRAF,demo,Attendance sheet,"2025-Q3 report, p.14",2025-10-30,Y
+2025-Q4,O3.1-2,MAU,total,All,541,CIFOR-ICRAF,demo,Attendance sheet,"2025-Q4 report, p.6",2026-01-24,Y
+2025-Q4,O3.1-2,MAU,sex,Female,268,CIFOR-ICRAF,demo,Attendance sheet,"2025-Q4 report, p.6",2026-01-24,Y
+2025-Q4,O3.1-2,MAU,sex,Male,273,CIFOR-ICRAF,demo,Attendance sheet,"2025-Q4 report, p.6",2026-01-24,Y
+2025-Q4,O3.1-2,MAU,youth,Youth,182,CIFOR-ICRAF,demo,Attendance sheet,"2025-Q4 report, p.6",2026-01-24,Y
+2026-Q1,O3.1-2,MAU,total,All,733,CIFOR-ICRAF,demo,Attendance sheet,"2026-Q1 report, p.12",2026-05-06,Y
+2026-Q1,O3.1-2,MAU,sex,Female,373,CIFOR-ICRAF,demo,Attendance sheet,"2026-Q1 report, p.12",2026-05-06,Y
+2026-Q1,O3.1-2,MAU,sex,Male,360,CIFOR-ICRAF,demo,Attendance sheet,"2026-Q1 report, p.12",2026-05-06,Y
+2026-Q1,O3.1-2,MAU,youth,Youth,208,CIFOR-ICRAF,demo,Attendance sheet,"2026-Q1 report, p.12",2026-05-06,Y
+2026-Q2,O3.1-2,MAU,total,All,358,CIFOR-ICRAF,demo,Attendance sheet,"2026-Q2 report, p.5",2026-07-25,Y
+2026-Q2,O3.1-2,MAU,sex,Female,157,CIFOR-ICRAF,demo,Attendance sheet,"2026-Q2 report, p.5",2026-07-25,Y
+2026-Q2,O3.1-2,MAU,sex,Male,201,CIFOR-ICRAF,demo,Attendance sheet,"2026-Q2 report, p.5",2026-07-25,Y
+2026-Q2,O3.1-2,MAU,youth,Youth,127,CIFOR-ICRAF,demo,Attendance sheet,"2026-Q2 report, p.5",2026-07-25,Y
+2025-Q3,O3.1-2,TSV,total,All,1089,CIFOR-ICRAF,demo,Attendance sheet,"2025-Q3 report, p.6",2025-10-22,Y
+2025-Q3,O3.1-2,TSV,sex,Female,549,CIFOR-ICRAF,demo,Attendance sheet,"2025-Q3 report, p.6",2025-10-22,Y
+2025-Q3,O3.1-2,TSV,sex,Male,540,CIFOR-ICRAF,demo,Attendance sheet,"2025-Q3 report, p.6",2025-10-22,Y
+2025-Q3,O3.1-2,TSV,youth,Youth,297,CIFOR-ICRAF,demo,Attendance sheet,"2025-Q3 report, p.6",2025-10-22,Y
+2025-Q4,O3.1-2,TSV,total,All,484,CIFOR-ICRAF,demo,Attendance sheet,"2025-Q4 report, p.4",2026-01-24,Y
+2025-Q4,O3.1-2,TSV,sex,Female,243,CIFOR-ICRAF,demo,Attendance sheet,"2025-Q4 report, p.4",2026-01-24,Y
+2025-Q4,O3.1-2,TSV,sex,Male,241,CIFOR-ICRAF,demo,Attendance sheet,"2025-Q4 report, p.4",2026-01-24,Y
+2025-Q4,O3.1-2,TSV,youth,Youth,178,CIFOR-ICRAF,demo,Attendance sheet,"2025-Q4 report, p.4",2026-01-24,Y
+2026-Q1,O3.1-2,TSV,total,All,657,CIFOR-ICRAF,demo,Attendance sheet,"2026-Q1 report, p.14",2026-04-29,Y
+2026-Q1,O3.1-2,TSV,sex,Female,325,CIFOR-ICRAF,demo,Attendance sheet,"2026-Q1 report, p.14",2026-04-29,Y
+2026-Q1,O3.1-2,TSV,sex,Male,332,CIFOR-ICRAF,demo,Attendance sheet,"2026-Q1 report, p.14",2026-04-29,Y
+2026-Q1,O3.1-2,TSV,youth,Youth,196,CIFOR-ICRAF,demo,Attendance sheet,"2026-Q1 report, p.14",2026-04-29,Y
+2026-Q2,O3.1-2,TSV,total,All,321,CIFOR-ICRAF,demo,Attendance sheet,"2026-Q2 report, p.14",2026-07-19,Y
+2026-Q2,O3.1-2,TSV,sex,Female,141,CIFOR-ICRAF,demo,Attendance sheet,"2026-Q2 report, p.14",2026-07-19,Y
+2026-Q2,O3.1-2,TSV,sex,Male,180,CIFOR-ICRAF,demo,Attendance sheet,"2026-Q2 report, p.14",2026-07-19,Y
+2026-Q2,O3.1-2,TSV,youth,Youth,98,CIFOR-ICRAF,demo,Attendance sheet,"2026-Q2 report, p.14",2026-07-19,Y
+2025-Q3,O3.1-3,MAU,total,All,39,CIFOR-ICRAF,demo,Attendance sheet,"2025-Q3 report, p.16",2025-10-14,Y
+2025-Q3,O3.1-3,MAU,sex,Female,17,CIFOR-ICRAF,demo,Attendance sheet,"2025-Q3 report, p.16",2025-10-14,Y
+2025-Q3,O3.1-3,MAU,sex,Male,22,CIFOR-ICRAF,demo,Attendance sheet,"2025-Q3 report, p.16",2025-10-14,Y
+2025-Q3,O3.1-3,MAU,youth,Youth,13,CIFOR-ICRAF,demo,Attendance sheet,"2025-Q3 report, p.16",2025-10-14,Y
+2025-Q4,O3.1-3,MAU,total,All,21,CIFOR-ICRAF,demo,Attendance sheet,"2025-Q4 report, p.3",2026-01-19,Y
+2025-Q4,O3.1-3,MAU,sex,Female,9,CIFOR-ICRAF,demo,Attendance sheet,"2025-Q4 report, p.3",2026-01-19,Y
+2025-Q4,O3.1-3,MAU,sex,Male,12,CIFOR-ICRAF,demo,Attendance sheet,"2025-Q4 report, p.3",2026-01-19,Y
+2025-Q4,O3.1-3,MAU,youth,Youth,7,CIFOR-ICRAF,demo,Attendance sheet,"2025-Q4 report, p.3",2026-01-19,Y
+2026-Q1,O3.1-3,MAU,total,All,17,CIFOR-ICRAF,demo,Attendance sheet,"2026-Q1 report, p.13",2026-04-22,Y
+2026-Q1,O3.1-3,MAU,sex,Female,8,CIFOR-ICRAF,demo,Attendance sheet,"2026-Q1 report, p.13",2026-04-22,Y
+2026-Q1,O3.1-3,MAU,sex,Male,9,CIFOR-ICRAF,demo,Attendance sheet,"2026-Q1 report, p.13",2026-04-22,Y
+2026-Q1,O3.1-3,MAU,youth,Youth,5,CIFOR-ICRAF,demo,Attendance sheet,"2026-Q1 report, p.13",2026-04-22,Y
+2026-Q2,O3.1-3,MAU,total,All,16,CIFOR-ICRAF,demo,Attendance sheet,"2026-Q2 report, p.7",2026-07-14,Y
+2026-Q2,O3.1-3,MAU,sex,Female,6,CIFOR-ICRAF,demo,Attendance sheet,"2026-Q2 report, p.7",2026-07-14,Y
+2026-Q2,O3.1-3,MAU,sex,Male,10,CIFOR-ICRAF,demo,Attendance sheet,"2026-Q2 report, p.7",2026-07-14,Y
+2026-Q2,O3.1-3,MAU,youth,Youth,5,CIFOR-ICRAF,demo,Attendance sheet,"2026-Q2 report, p.7",2026-07-14,Y
+2025-Q3,O3.1-3,TSV,total,All,26,CIFOR-ICRAF,demo,Attendance sheet,"2025-Q3 report, p.14",2025-10-28,Y
+2025-Q3,O3.1-3,TSV,sex,Female,10,CIFOR-ICRAF,demo,Attendance sheet,"2025-Q3 report, p.14",2025-10-28,Y
+2025-Q3,O3.1-3,TSV,sex,Male,16,CIFOR-ICRAF,demo,Attendance sheet,"2025-Q3 report, p.14",2025-10-28,Y
+2025-Q3,O3.1-3,TSV,youth,Youth,8,CIFOR-ICRAF,demo,Attendance sheet,"2025-Q3 report, p.14",2025-10-28,Y
+2025-Q4,O3.1-3,TSV,total,All,14,CIFOR-ICRAF,demo,Attendance sheet,"2025-Q4 report, p.6",2026-01-16,Y
+2025-Q4,O3.1-3,TSV,sex,Female,6,CIFOR-ICRAF,demo,Attendance sheet,"2025-Q4 report, p.6",2026-01-16,Y
+2025-Q4,O3.1-3,TSV,sex,Male,8,CIFOR-ICRAF,demo,Attendance sheet,"2025-Q4 report, p.6",2026-01-16,Y
+2025-Q4,O3.1-3,TSV,youth,Youth,4,CIFOR-ICRAF,demo,Attendance sheet,"2025-Q4 report, p.6",2026-01-16,Y
+2026-Q1,O3.1-3,TSV,total,All,12,CIFOR-ICRAF,demo,Attendance sheet,"2026-Q1 report, p.10",2026-04-30,Y
+2026-Q1,O3.1-3,TSV,sex,Female,5,CIFOR-ICRAF,demo,Attendance sheet,"2026-Q1 report, p.10",2026-04-30,Y
+2026-Q1,O3.1-3,TSV,sex,Male,7,CIFOR-ICRAF,demo,Attendance sheet,"2026-Q1 report, p.10",2026-04-30,Y
+2026-Q1,O3.1-3,TSV,youth,Youth,3,CIFOR-ICRAF,demo,Attendance sheet,"2026-Q1 report, p.10",2026-04-30,Y
+2026-Q2,O3.1-3,TSV,total,All,10,CIFOR-ICRAF,demo,Attendance sheet,"2026-Q2 report, p.11",2026-07-30,Y
+2026-Q2,O3.1-3,TSV,sex,Female,4,CIFOR-ICRAF,demo,Attendance sheet,"2026-Q2 report, p.11",2026-07-30,Y
+2026-Q2,O3.1-3,TSV,sex,Male,6,CIFOR-ICRAF,demo,Attendance sheet,"2026-Q2 report, p.11",2026-07-30,Y
+2026-Q2,O3.1-3,TSV,youth,Youth,3,CIFOR-ICRAF,demo,Attendance sheet,"2026-Q2 report, p.11",2026-07-30,Y
+2025-Q3,O3.1-4,MAU,total,All,1,CIFOR-ICRAF,demo,Narrative report,"2025-Q3 report, p.17",2025-10-12,Y
+2025-Q4,O3.1-4,MAU,total,All,1,CIFOR-ICRAF,demo,Narrative report,"2025-Q4 report, p.9",2026-01-21,Y
+2026-Q1,O3.1-4,MAU,total,All,0,CIFOR-ICRAF,demo,Narrative report,"2026-Q1 report, p.13",2026-04-27,Y
+2026-Q2,O3.1-4,MAU,total,All,1,CIFOR-ICRAF,demo,Narrative report,"2026-Q2 report, p.11",2026-07-31,Y
+2025-Q3,O3.1-4,TSV,total,All,1,CIFOR-ICRAF,demo,Narrative report,"2025-Q3 report, p.11",2025-10-09,Y
+2025-Q4,O3.1-4,TSV,total,All,1,CIFOR-ICRAF,demo,Narrative report,"2025-Q4 report, p.14",2026-01-17,Y
+2026-Q1,O3.1-4,TSV,total,All,0,CIFOR-ICRAF,demo,Narrative report,"2026-Q1 report, p.2",2026-04-27,Y
+2026-Q2,O3.1-4,TSV,total,All,1,CIFOR-ICRAF,demo,Narrative report,"2026-Q2 report, p.3",2026-08-07,Y
+2025-Q3,O3.2-1,MAU,total,All,19,CIFOR-ICRAF,demo,Attendance sheet,"2025-Q3 report, p.6",2025-10-29,Y
+2025-Q3,O3.2-1,MAU,sex,Female,11,CIFOR-ICRAF,demo,Attendance sheet,"2025-Q3 report, p.6",2025-10-29,Y
+2025-Q3,O3.2-1,MAU,sex,Male,8,CIFOR-ICRAF,demo,Attendance sheet,"2025-Q3 report, p.6",2025-10-29,Y
+2025-Q3,O3.2-1,MAU,youth,Youth,9,CIFOR-ICRAF,demo,Attendance sheet,"2025-Q3 report, p.6",2025-10-29,Y
+2025-Q4,O3.2-1,MAU,total,All,8,CIFOR-ICRAF,demo,Attendance sheet,"2025-Q4 report, p.3",2026-01-18,Y
+2025-Q4,O3.2-1,MAU,sex,Female,4,CIFOR-ICRAF,demo,Attendance sheet,"2025-Q4 report, p.3",2026-01-18,Y
+2025-Q4,O3.2-1,MAU,sex,Male,4,CIFOR-ICRAF,demo,Attendance sheet,"2025-Q4 report, p.3",2026-01-18,Y
+2025-Q4,O3.2-1,MAU,youth,Youth,4,CIFOR-ICRAF,demo,Attendance sheet,"2025-Q4 report, p.3",2026-01-18,Y
+2026-Q1,O3.2-1,MAU,total,All,9,CIFOR-ICRAF,demo,Attendance sheet,"2026-Q1 report, p.13",2026-05-02,Y
+2026-Q1,O3.2-1,MAU,sex,Female,5,CIFOR-ICRAF,demo,Attendance sheet,"2026-Q1 report, p.13",2026-05-02,Y
+2026-Q1,O3.2-1,MAU,sex,Male,4,CIFOR-ICRAF,demo,Attendance sheet,"2026-Q1 report, p.13",2026-05-02,Y
+2026-Q1,O3.2-1,MAU,youth,Youth,4,CIFOR-ICRAF,demo,Attendance sheet,"2026-Q1 report, p.13",2026-05-02,Y
+2026-Q2,O3.2-1,MAU,total,All,9,CIFOR-ICRAF,demo,Attendance sheet,"2026-Q2 report, p.12",2026-08-01,Y
+2026-Q2,O3.2-1,MAU,sex,Female,5,CIFOR-ICRAF,demo,Attendance sheet,"2026-Q2 report, p.12",2026-08-01,Y
+2026-Q2,O3.2-1,MAU,sex,Male,4,CIFOR-ICRAF,demo,Attendance sheet,"2026-Q2 report, p.12",2026-08-01,Y
+2026-Q2,O3.2-1,MAU,youth,Youth,4,CIFOR-ICRAF,demo,Attendance sheet,"2026-Q2 report, p.12",2026-08-01,Y
+2025-Q2,O3.2-1,MAU,total,All,6,KWCA/TTWCA,demo,Attendance sheet,"2025-Q2 report, p.13",2025-07-25,Y
+2025-Q2,O3.2-1,MAU,sex,Female,3,KWCA/TTWCA,demo,Attendance sheet,"2025-Q2 report, p.13",2025-07-25,Y
+2025-Q2,O3.2-1,MAU,sex,Male,3,KWCA/TTWCA,demo,Attendance sheet,"2025-Q2 report, p.13",2025-07-25,Y
+2025-Q2,O3.2-1,MAU,youth,Youth,3,KWCA/TTWCA,demo,Attendance sheet,"2025-Q2 report, p.13",2025-07-25,Y
+2025-Q4,O3.2-1,MAU,total,All,12,KWCA/TTWCA,demo,Attendance sheet,"2025-Q4 report, p.7",2026-01-17,Y
+2025-Q4,O3.2-1,MAU,sex,Female,7,KWCA/TTWCA,demo,Attendance sheet,"2025-Q4 report, p.7",2026-01-17,Y
+2025-Q4,O3.2-1,MAU,sex,Male,5,KWCA/TTWCA,demo,Attendance sheet,"2025-Q4 report, p.7",2026-01-17,Y
+2025-Q4,O3.2-1,MAU,youth,Youth,5,KWCA/TTWCA,demo,Attendance sheet,"2025-Q4 report, p.7",2026-01-17,Y
+2026-Q1,O3.2-1,MAU,total,All,6,KWCA/TTWCA,demo,Attendance sheet,"2026-Q1 report, p.11",2026-05-02,Y
+2026-Q1,O3.2-1,MAU,sex,Female,4,KWCA/TTWCA,demo,Attendance sheet,"2026-Q1 report, p.11",2026-05-02,Y
+2026-Q1,O3.2-1,MAU,sex,Male,2,KWCA/TTWCA,demo,Attendance sheet,"2026-Q1 report, p.11",2026-05-02,Y
+2026-Q1,O3.2-1,MAU,youth,Youth,3,KWCA/TTWCA,demo,Attendance sheet,"2026-Q1 report, p.11",2026-05-02,Y
+2026-Q2,O3.2-1,MAU,total,All,6,KWCA/TTWCA,demo,Attendance sheet,"2026-Q2 report, p.16",2026-07-11,Y
+2026-Q2,O3.2-1,MAU,sex,Female,4,KWCA/TTWCA,demo,Attendance sheet,"2026-Q2 report, p.16",2026-07-11,Y
+2026-Q2,O3.2-1,MAU,sex,Male,2,KWCA/TTWCA,demo,Attendance sheet,"2026-Q2 report, p.16",2026-07-11,Y
+2026-Q2,O3.2-1,MAU,youth,Youth,3,KWCA/TTWCA,demo,Attendance sheet,"2026-Q2 report, p.16",2026-07-11,Y
+2025-Q3,O3.2-1,TSV,total,All,13,CIFOR-ICRAF,demo,Attendance sheet,"2025-Q3 report, p.14",2025-11-05,Y
+2025-Q3,O3.2-1,TSV,sex,Female,7,CIFOR-ICRAF,demo,Attendance sheet,"2025-Q3 report, p.14",2025-11-05,Y
+2025-Q3,O3.2-1,TSV,sex,Male,6,CIFOR-ICRAF,demo,Attendance sheet,"2025-Q3 report, p.14",2025-11-05,Y
+2025-Q3,O3.2-1,TSV,youth,Youth,6,CIFOR-ICRAF,demo,Attendance sheet,"2025-Q3 report, p.14",2025-11-05,Y
+2025-Q4,O3.2-1,TSV,total,All,6,CIFOR-ICRAF,demo,Attendance sheet,"2025-Q4 report, p.14",2026-01-09,Y
+2025-Q4,O3.2-1,TSV,sex,Female,4,CIFOR-ICRAF,demo,Attendance sheet,"2025-Q4 report, p.14",2026-01-09,Y
+2025-Q4,O3.2-1,TSV,sex,Male,2,CIFOR-ICRAF,demo,Attendance sheet,"2025-Q4 report, p.14",2026-01-09,Y
+2025-Q4,O3.2-1,TSV,youth,Youth,3,CIFOR-ICRAF,demo,Attendance sheet,"2025-Q4 report, p.14",2026-01-09,Y
+2026-Q1,O3.2-1,TSV,total,All,6,CIFOR-ICRAF,demo,Attendance sheet,"2026-Q1 report, p.13",2026-04-30,Y
+2026-Q1,O3.2-1,TSV,sex,Female,3,CIFOR-ICRAF,demo,Attendance sheet,"2026-Q1 report, p.13",2026-04-30,Y
+2026-Q1,O3.2-1,TSV,sex,Male,3,CIFOR-ICRAF,demo,Attendance sheet,"2026-Q1 report, p.13",2026-04-30,Y
+2026-Q1,O3.2-1,TSV,youth,Youth,2,CIFOR-ICRAF,demo,Attendance sheet,"2026-Q1 report, p.13",2026-04-30,Y
+2026-Q2,O3.2-1,TSV,total,All,6,CIFOR-ICRAF,demo,Attendance sheet,"2026-Q2 report, p.14",2026-08-04,Y
+2026-Q2,O3.2-1,TSV,sex,Female,4,CIFOR-ICRAF,demo,Attendance sheet,"2026-Q2 report, p.14",2026-08-04,Y
+2026-Q2,O3.2-1,TSV,sex,Male,2,CIFOR-ICRAF,demo,Attendance sheet,"2026-Q2 report, p.14",2026-08-04,Y
+2026-Q2,O3.2-1,TSV,youth,Youth,3,CIFOR-ICRAF,demo,Attendance sheet,"2026-Q2 report, p.14",2026-08-04,Y
+2025-Q2,O3.2-1,TSV,total,All,4,KWCA/TTWCA,demo,Attendance sheet,"2025-Q2 report, p.9",2025-07-24,Y
+2025-Q2,O3.2-1,TSV,sex,Female,2,KWCA/TTWCA,demo,Attendance sheet,"2025-Q2 report, p.9",2025-07-24,Y
+2025-Q2,O3.2-1,TSV,sex,Male,2,KWCA/TTWCA,demo,Attendance sheet,"2025-Q2 report, p.9",2025-07-24,Y
+2025-Q2,O3.2-1,TSV,youth,Youth,2,KWCA/TTWCA,demo,Attendance sheet,"2025-Q2 report, p.9",2025-07-24,Y
+2025-Q4,O3.2-1,TSV,total,All,8,KWCA/TTWCA,demo,Attendance sheet,"2025-Q4 report, p.12",2026-02-07,Y
+2025-Q4,O3.2-1,TSV,sex,Female,4,KWCA/TTWCA,demo,Attendance sheet,"2025-Q4 report, p.12",2026-02-07,Y
+2025-Q4,O3.2-1,TSV,sex,Male,4,KWCA/TTWCA,demo,Attendance sheet,"2025-Q4 report, p.12",2026-02-07,Y
+2025-Q4,O3.2-1,TSV,youth,Youth,4,KWCA/TTWCA,demo,Attendance sheet,"2025-Q4 report, p.12",2026-02-07,Y
+2026-Q1,O3.2-1,TSV,total,All,4,KWCA/TTWCA,demo,Attendance sheet,"2026-Q1 report, p.16",2026-05-08,Y
+2026-Q1,O3.2-1,TSV,sex,Female,2,KWCA/TTWCA,demo,Attendance sheet,"2026-Q1 report, p.16",2026-05-08,Y
+2026-Q1,O3.2-1,TSV,sex,Male,2,KWCA/TTWCA,demo,Attendance sheet,"2026-Q1 report, p.16",2026-05-08,Y
+2026-Q1,O3.2-1,TSV,youth,Youth,2,KWCA/TTWCA,demo,Attendance sheet,"2026-Q1 report, p.16",2026-05-08,Y
+2026-Q2,O3.2-1,TSV,total,All,5,KWCA/TTWCA,demo,Attendance sheet,"2026-Q2 report, p.5",2026-07-13,Y
+2026-Q2,O3.2-1,TSV,sex,Female,3,KWCA/TTWCA,demo,Attendance sheet,"2026-Q2 report, p.5",2026-07-13,Y
+2026-Q2,O3.2-1,TSV,sex,Male,2,KWCA/TTWCA,demo,Attendance sheet,"2026-Q2 report, p.5",2026-07-13,Y
+2026-Q2,O3.2-1,TSV,youth,Youth,2,KWCA/TTWCA,demo,Attendance sheet,"2026-Q2 report, p.5",2026-07-13,Y
+2025-Q3,O3.2-2,MAU,total,All,0,CIFOR-ICRAF,demo,Narrative report,"2025-Q3 report, p.15",2025-10-27,Y
+2025-Q4,O3.2-2,MAU,total,All,0,CIFOR-ICRAF,demo,Narrative report,"2025-Q4 report, p.6",2026-02-06,Y
+2026-Q1,O3.2-2,MAU,total,All,0,CIFOR-ICRAF,demo,Narrative report,"2026-Q1 report, p.15",2026-04-29,Y
+2026-Q2,O3.2-2,MAU,total,All,0,CIFOR-ICRAF,demo,Narrative report,"2026-Q2 report, p.5",2026-08-04,Y
+2025-Q3,O3.2-2,TSV,total,All,0,CIFOR-ICRAF,demo,Narrative report,"2025-Q3 report, p.17",2025-10-28,Y
+2025-Q4,O3.2-2,TSV,total,All,0,CIFOR-ICRAF,demo,Narrative report,"2025-Q4 report, p.15",2026-01-17,Y
+2026-Q1,O3.2-2,TSV,total,All,0,CIFOR-ICRAF,demo,Narrative report,"2026-Q1 report, p.3",2026-05-01,Y
+2026-Q2,O3.2-2,TSV,total,All,0,CIFOR-ICRAF,demo,Narrative report,"2026-Q2 report, p.13",2026-07-15,Y
+2025-Q3,O3.3-1,MAU,total,All,0,CIFOR-ICRAF,demo,Narrative report,"2025-Q3 report, p.5",2025-11-05,Y
+2025-Q4,O3.3-1,MAU,total,All,1,CIFOR-ICRAF,demo,Narrative report,"2025-Q4 report, p.16",2026-01-11,Y
+2026-Q1,O3.3-1,MAU,total,All,0,CIFOR-ICRAF,demo,Narrative report,"2026-Q1 report, p.8",2026-04-29,Y
+2026-Q2,O3.3-1,MAU,total,All,0,CIFOR-ICRAF,demo,Narrative report,"2026-Q2 report, p.2",2026-07-10,Y
+2025-Q2,O3.3-1,MAU,total,All,0,KWCA/TTWCA,demo,Narrative report,"2025-Q2 report, p.12",2025-07-16,Y
+2025-Q4,O3.3-1,MAU,total,All,0,KWCA/TTWCA,demo,Narrative report,"2025-Q4 report, p.6",2026-02-03,Y
+2026-Q1,O3.3-1,MAU,total,All,0,KWCA/TTWCA,demo,Narrative report,"2026-Q1 report, p.8",2026-04-11,Y
+2026-Q2,O3.3-1,MAU,total,All,1,KWCA/TTWCA,demo,Narrative report,"2026-Q2 report, p.8",2026-07-27,Y
+2025-Q3,O3.3-1,TSV,total,All,0,CIFOR-ICRAF,demo,Narrative report,"2025-Q3 report, p.8",2025-11-04,Y
+2025-Q4,O3.3-1,TSV,total,All,0,CIFOR-ICRAF,demo,Narrative report,"2025-Q4 report, p.9",2026-01-19,Y
+2026-Q1,O3.3-1,TSV,total,All,1,CIFOR-ICRAF,demo,Narrative report,"2026-Q1 report, p.6",2026-05-04,Y
+2026-Q2,O3.3-1,TSV,total,All,0,CIFOR-ICRAF,demo,Narrative report,"2026-Q2 report, p.2",2026-07-17,Y
+2025-Q2,O3.3-1,TSV,total,All,0,KWCA/TTWCA,demo,Narrative report,"2025-Q2 report, p.6",2025-07-13,Y
+2025-Q4,O3.3-1,TSV,total,All,0,KWCA/TTWCA,demo,Narrative report,"2025-Q4 report, p.10",2026-02-03,Y
+2026-Q1,O3.3-1,TSV,total,All,0,KWCA/TTWCA,demo,Narrative report,"2026-Q1 report, p.7",2026-04-12,Y
+2026-Q2,O3.3-1,TSV,total,All,0,KWCA/TTWCA,demo,Narrative report,"2026-Q2 report, p.2",2026-07-13,Y
+2025-Q3,O3.3-2,MAU,total,All,1,CIFOR-ICRAF,demo,Attendance sheet,"2025-Q3 report, p.5",2025-10-23,Y
+2025-Q3,O3.3-2,MAU,sex,Female,1,CIFOR-ICRAF,demo,Attendance sheet,"2025-Q3 report, p.5",2025-10-23,Y
+2025-Q3,O3.3-2,MAU,sex,Male,0,CIFOR-ICRAF,demo,Attendance sheet,"2025-Q3 report, p.5",2025-10-23,Y
+2025-Q3,O3.3-2,MAU,youth,Youth,0,CIFOR-ICRAF,demo,Attendance sheet,"2025-Q3 report, p.5",2025-10-23,Y
+2025-Q4,O3.3-2,MAU,total,All,1,CIFOR-ICRAF,demo,Attendance sheet,"2025-Q4 report, p.3",2026-02-01,Y
+2025-Q4,O3.3-2,MAU,sex,Female,1,CIFOR-ICRAF,demo,Attendance sheet,"2025-Q4 report, p.3",2026-02-01,Y
+2025-Q4,O3.3-2,MAU,sex,Male,0,CIFOR-ICRAF,demo,Attendance sheet,"2025-Q4 report, p.3",2026-02-01,Y
+2025-Q4,O3.3-2,MAU,youth,Youth,0,CIFOR-ICRAF,demo,Attendance sheet,"2025-Q4 report, p.3",2026-02-01,Y
+2026-Q1,O3.3-2,MAU,total,All,0,CIFOR-ICRAF,demo,Attendance sheet,"2026-Q1 report, p.18",2026-04-18,Y
+2026-Q1,O3.3-2,MAU,sex,Female,0,CIFOR-ICRAF,demo,Attendance sheet,"2026-Q1 report, p.18",2026-04-18,Y
+2026-Q1,O3.3-2,MAU,sex,Male,0,CIFOR-ICRAF,demo,Attendance sheet,"2026-Q1 report, p.18",2026-04-18,Y
+2026-Q1,O3.3-2,MAU,youth,Youth,0,CIFOR-ICRAF,demo,Attendance sheet,"2026-Q1 report, p.18",2026-04-18,Y
+2026-Q2,O3.3-2,MAU,total,All,1,CIFOR-ICRAF,demo,Attendance sheet,"2026-Q2 report, p.3",2026-07-24,Y
+2026-Q2,O3.3-2,MAU,sex,Female,1,CIFOR-ICRAF,demo,Attendance sheet,"2026-Q2 report, p.3",2026-07-24,Y
+2026-Q2,O3.3-2,MAU,sex,Male,0,CIFOR-ICRAF,demo,Attendance sheet,"2026-Q2 report, p.3",2026-07-24,Y
+2026-Q2,O3.3-2,MAU,youth,Youth,0,CIFOR-ICRAF,demo,Attendance sheet,"2026-Q2 report, p.3",2026-07-24,Y
+2025-Q2,O3.3-2,MAU,total,All,0,KWCA/TTWCA,demo,Attendance sheet,"2025-Q2 report, p.5",2025-07-24,Y
+2025-Q2,O3.3-2,MAU,sex,Female,0,KWCA/TTWCA,demo,Attendance sheet,"2025-Q2 report, p.5",2025-07-24,Y
+2025-Q2,O3.3-2,MAU,sex,Male,0,KWCA/TTWCA,demo,Attendance sheet,"2025-Q2 report, p.5",2025-07-24,Y
+2025-Q2,O3.3-2,MAU,youth,Youth,0,KWCA/TTWCA,demo,Attendance sheet,"2025-Q2 report, p.5",2025-07-24,Y
+2025-Q4,O3.3-2,MAU,total,All,1,KWCA/TTWCA,demo,Attendance sheet,"2025-Q4 report, p.4",2026-01-19,Y
+2025-Q4,O3.3-2,MAU,sex,Female,1,KWCA/TTWCA,demo,Attendance sheet,"2025-Q4 report, p.4",2026-01-19,Y
+2025-Q4,O3.3-2,MAU,sex,Male,0,KWCA/TTWCA,demo,Attendance sheet,"2025-Q4 report, p.4",2026-01-19,Y
+2025-Q4,O3.3-2,MAU,youth,Youth,0,KWCA/TTWCA,demo,Attendance sheet,"2025-Q4 report, p.4",2026-01-19,Y
+2026-Q1,O3.3-2,MAU,total,All,1,KWCA/TTWCA,demo,Attendance sheet,"2026-Q1 report, p.10",2026-04-28,Y
+2026-Q1,O3.3-2,MAU,sex,Female,1,KWCA/TTWCA,demo,Attendance sheet,"2026-Q1 report, p.10",2026-04-28,Y
+2026-Q1,O3.3-2,MAU,sex,Male,0,KWCA/TTWCA,demo,Attendance sheet,"2026-Q1 report, p.10",2026-04-28,Y
+2026-Q1,O3.3-2,MAU,youth,Youth,0,KWCA/TTWCA,demo,Attendance sheet,"2026-Q1 report, p.10",2026-04-28,Y
+2026-Q2,O3.3-2,MAU,total,All,0,KWCA/TTWCA,demo,Attendance sheet,"2026-Q2 report, p.12",2026-07-21,Y
+2026-Q2,O3.3-2,MAU,sex,Female,0,KWCA/TTWCA,demo,Attendance sheet,"2026-Q2 report, p.12",2026-07-21,Y
+2026-Q2,O3.3-2,MAU,sex,Male,0,KWCA/TTWCA,demo,Attendance sheet,"2026-Q2 report, p.12",2026-07-21,Y
+2026-Q2,O3.3-2,MAU,youth,Youth,0,KWCA/TTWCA,demo,Attendance sheet,"2026-Q2 report, p.12",2026-07-21,Y
+2025-Q3,O3.3-2,TSV,total,All,1,CIFOR-ICRAF,demo,Attendance sheet,"2025-Q3 report, p.16",2025-10-25,Y
+2025-Q3,O3.3-2,TSV,sex,Female,1,CIFOR-ICRAF,demo,Attendance sheet,"2025-Q3 report, p.16",2025-10-25,Y
+2025-Q3,O3.3-2,TSV,sex,Male,0,CIFOR-ICRAF,demo,Attendance sheet,"2025-Q3 report, p.16",2025-10-25,Y
+2025-Q3,O3.3-2,TSV,youth,Youth,0,CIFOR-ICRAF,demo,Attendance sheet,"2025-Q3 report, p.16",2025-10-25,Y
+2025-Q4,O3.3-2,TSV,total,All,1,CIFOR-ICRAF,demo,Attendance sheet,"2025-Q4 report, p.5",2026-02-05,Y
+2025-Q4,O3.3-2,TSV,sex,Female,1,CIFOR-ICRAF,demo,Attendance sheet,"2025-Q4 report, p.5",2026-02-05,Y
+2025-Q4,O3.3-2,TSV,sex,Male,0,CIFOR-ICRAF,demo,Attendance sheet,"2025-Q4 report, p.5",2026-02-05,Y
+2025-Q4,O3.3-2,TSV,youth,Youth,0,CIFOR-ICRAF,demo,Attendance sheet,"2025-Q4 report, p.5",2026-02-05,Y
+2026-Q1,O3.3-2,TSV,total,All,0,CIFOR-ICRAF,demo,Attendance sheet,"2026-Q1 report, p.8",2026-04-22,Y
+2026-Q1,O3.3-2,TSV,sex,Female,0,CIFOR-ICRAF,demo,Attendance sheet,"2026-Q1 report, p.8",2026-04-22,Y
+2026-Q1,O3.3-2,TSV,sex,Male,0,CIFOR-ICRAF,demo,Attendance sheet,"2026-Q1 report, p.8",2026-04-22,Y
+2026-Q1,O3.3-2,TSV,youth,Youth,0,CIFOR-ICRAF,demo,Attendance sheet,"2026-Q1 report, p.8",2026-04-22,Y
+2026-Q2,O3.3-2,TSV,total,All,1,CIFOR-ICRAF,demo,Attendance sheet,"2026-Q2 report, p.12",2026-08-04,Y
+2026-Q2,O3.3-2,TSV,sex,Female,1,CIFOR-ICRAF,demo,Attendance sheet,"2026-Q2 report, p.12",2026-08-04,Y
+2026-Q2,O3.3-2,TSV,sex,Male,0,CIFOR-ICRAF,demo,Attendance sheet,"2026-Q2 report, p.12",2026-08-04,Y
+2026-Q2,O3.3-2,TSV,youth,Youth,0,CIFOR-ICRAF,demo,Attendance sheet,"2026-Q2 report, p.12",2026-08-04,Y
+2025-Q2,O3.3-2,TSV,total,All,0,KWCA/TTWCA,demo,Attendance sheet,"2025-Q2 report, p.5",2025-07-19,Y
+2025-Q2,O3.3-2,TSV,sex,Female,0,KWCA/TTWCA,demo,Attendance sheet,"2025-Q2 report, p.5",2025-07-19,Y
+2025-Q2,O3.3-2,TSV,sex,Male,0,KWCA/TTWCA,demo,Attendance sheet,"2025-Q2 report, p.5",2025-07-19,Y
+2025-Q2,O3.3-2,TSV,youth,Youth,0,KWCA/TTWCA,demo,Attendance sheet,"2025-Q2 report, p.5",2025-07-19,Y
+2025-Q4,O3.3-2,TSV,total,All,1,KWCA/TTWCA,demo,Attendance sheet,"2025-Q4 report, p.13",2026-01-13,Y
+2025-Q4,O3.3-2,TSV,sex,Female,1,KWCA/TTWCA,demo,Attendance sheet,"2025-Q4 report, p.13",2026-01-13,Y
+2025-Q4,O3.3-2,TSV,sex,Male,0,KWCA/TTWCA,demo,Attendance sheet,"2025-Q4 report, p.13",2026-01-13,Y
+2025-Q4,O3.3-2,TSV,youth,Youth,0,KWCA/TTWCA,demo,Attendance sheet,"2025-Q4 report, p.13",2026-01-13,Y
+2026-Q1,O3.3-2,TSV,total,All,1,KWCA/TTWCA,demo,Attendance sheet,"2026-Q1 report, p.4",2026-05-05,Y
+2026-Q1,O3.3-2,TSV,sex,Female,1,KWCA/TTWCA,demo,Attendance sheet,"2026-Q1 report, p.4",2026-05-05,Y
+2026-Q1,O3.3-2,TSV,sex,Male,0,KWCA/TTWCA,demo,Attendance sheet,"2026-Q1 report, p.4",2026-05-05,Y
+2026-Q1,O3.3-2,TSV,youth,Youth,0,KWCA/TTWCA,demo,Attendance sheet,"2026-Q1 report, p.4",2026-05-05,Y
+2026-Q2,O3.3-2,TSV,total,All,0,KWCA/TTWCA,demo,Attendance sheet,"2026-Q2 report, p.13",2026-08-03,Y
+2026-Q2,O3.3-2,TSV,sex,Female,0,KWCA/TTWCA,demo,Attendance sheet,"2026-Q2 report, p.13",2026-08-03,Y
+2026-Q2,O3.3-2,TSV,sex,Male,0,KWCA/TTWCA,demo,Attendance sheet,"2026-Q2 report, p.13",2026-08-03,Y
+2026-Q2,O3.3-2,TSV,youth,Youth,0,KWCA/TTWCA,demo,Attendance sheet,"2026-Q2 report, p.13",2026-08-03,Y
