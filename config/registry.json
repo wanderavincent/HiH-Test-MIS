@@ -1,0 +1,1466 @@
+{
+ "config": {
+  "project": "Harmony in Habitat (EU)",
+  "start_date": "2025-01-01",
+  "milestone_date": "2027-12-31",
+  "target_date": "2030-12-31",
+  "youth_definition": "18-35 years",
+  "status_rules": {
+   "on_track": 0.9,
+   "watch": 0.6
+  },
+  "partners": [
+   "WWF-Kenya",
+   "KWCA/TTWCA",
+   "Rhino Ark",
+   "CIFOR-ICRAF"
+  ]
+ },
+ "indicators": [
+  {
+   "code": "IMP-1",
+   "level": "Impact",
+   "name": "PA connectivity: % of ecosystem covered by connected protected areas",
+   "unit": "%",
+   "calc": "latest",
+   "direction": "up",
+   "partners": [
+    "WWF-Kenya"
+   ],
+   "landscapes": [
+    "MAU",
+    "TSV"
+   ],
+   "scope": "split",
+   "people": false,
+   "periodicity": "annual",
+   "route": "gis_report",
+   "baseline": {
+    "all": null,
+    "MAU": 41,
+    "TSV": 20
+   },
+   "milestone": {
+    "all": null,
+    "MAU": null,
+    "TSV": null
+   },
+   "target": {
+    "all": null,
+    "MAU": 66,
+    "TSV": 30
+   },
+   "notes": "WWF GIS / DOPA; 2024 baseline"
+  },
+  {
+   "code": "IMP-2",
+   "level": "Impact",
+   "name": "Annual land cover change, natural to anthropic",
+   "unit": "%",
+   "calc": "latest",
+   "direction": "down",
+   "partners": [
+    "WWF-Kenya"
+   ],
+   "landscapes": [
+    "MAU"
+   ],
+   "scope": "combined",
+   "people": false,
+   "periodicity": "annual",
+   "route": "gis_report",
+   "baseline": {
+    "all": 14.5,
+    "MAU": null,
+    "TSV": null
+   },
+   "milestone": {
+    "all": 10,
+    "MAU": null,
+    "TSV": null
+   },
+   "target": {
+    "all": 5,
+    "MAU": null,
+    "TSV": null
+   },
+   "notes": "Mau only; 2023 baseline"
+  },
+  {
+   "code": "IMP-3",
+   "level": "Impact",
+   "name": "BNS household wellbeing score",
+   "unit": "%",
+   "calc": "latest",
+   "direction": "up",
+   "partners": [
+    "WWF-Kenya"
+   ],
+   "landscapes": [
+    "MAU",
+    "TSV"
+   ],
+   "scope": "split",
+   "people": false,
+   "periodicity": "biennial",
+   "route": "kobo_survey",
+   "baseline": {
+    "all": null,
+    "MAU": 62,
+    "TSV": 46
+   },
+   "milestone": {
+    "all": null,
+    "MAU": null,
+    "TSV": null
+   },
+   "target": {
+    "all": null,
+    "MAU": null,
+    "TSV": null
+   },
+   "notes": "Targets TBD. Source: Mau/Tsavo BNS-FCS Kobo surveys (baseline 2021/22)"
+  },
+  {
+   "code": "IMP-4",
+   "level": "Impact",
+   "name": "Number of conflict events (natural resources / gender), per year",
+   "unit": "# events",
+   "calc": "rolling12",
+   "direction": "down",
+   "partners": [
+    "KWCA/TTWCA",
+    "WWF-Kenya"
+   ],
+   "landscapes": [
+    "MAU",
+    "TSV"
+   ],
+   "scope": "split",
+   "people": false,
+   "periodicity": "quarterly",
+   "route": "quarterly_return",
+   "baseline": {
+    "all": null,
+    "MAU": null,
+    "TSV": 3
+   },
+   "milestone": {
+    "all": null,
+    "MAU": null,
+    "TSV": null
+   },
+   "target": {
+    "all": null,
+    "MAU": null,
+    "TSV": null
+   },
+   "notes": "Mau baseline and targets TBD"
+  },
+  {
+   "code": "SO1-1",
+   "level": "Outcome SO1",
+   "name": "NRGT governance score",
+   "unit": "% score",
+   "calc": "latest",
+   "direction": "up",
+   "partners": [
+    "WWF-Kenya"
+   ],
+   "landscapes": [
+    "MAU",
+    "TSV"
+   ],
+   "scope": "split",
+   "people": false,
+   "periodicity": "biennial",
+   "route": "kobo_survey",
+   "baseline": {
+    "all": null,
+    "MAU": null,
+    "TSV": null
+   },
+   "milestone": {
+    "all": null,
+    "MAU": null,
+    "TSV": null
+   },
+   "target": {
+    "all": null,
+    "MAU": null,
+    "TSV": null
+   },
+   "notes": "Baseline and targets TBD; baseline = Mau/Tsavo NRGT Kobo forms"
+  },
+  {
+   "code": "SO1-1.3",
+   "level": "Outcome SO1",
+   "name": "% women in CBO governance structures (youth and IP shares tracked alongside)",
+   "unit": "%",
+   "calc": "latest",
+   "direction": "up",
+   "partners": [
+    "KWCA/TTWCA"
+   ],
+   "landscapes": [
+    "MAU",
+    "TSV"
+   ],
+   "scope": "combined",
+   "people": true,
+   "periodicity": "quarterly",
+   "route": "quarterly_return",
+   "baseline": {
+    "all": null,
+    "MAU": null,
+    "TSV": null
+   },
+   "milestone": {
+    "all": null,
+    "MAU": null,
+    "TSV": null
+   },
+   "target": {
+    "all": 50,
+    "MAU": null,
+    "TSV": null
+   },
+   "notes": "Baseline W 24-49%, Y 0-29%, IP 0% (2024); target 50%"
+  },
+  {
+   "code": "SO1-1.4",
+   "level": "Outcome SO1",
+   "name": "Grants leveraged for SOK",
+   "unit": "EUR",
+   "calc": "sum",
+   "direction": "up",
+   "partners": [
+    "WWF-Kenya"
+   ],
+   "landscapes": [
+    "SOK"
+   ],
+   "scope": "combined",
+   "people": false,
+   "periodicity": "quarterly",
+   "route": "quarterly_return",
+   "baseline": {
+    "all": 0,
+    "MAU": null,
+    "TSV": null
+   },
+   "milestone": {
+    "all": null,
+    "MAU": null,
+    "TSV": null
+   },
+   "target": {
+    "all": 30000000,
+    "MAU": null,
+    "TSV": null
+   },
+   "notes": ""
+  },
+  {
+   "code": "SO2-1",
+   "level": "Outcome SO2",
+   "name": "Natural habitat degraded (% of ecosystem)",
+   "unit": "% degraded",
+   "calc": "latest",
+   "direction": "down",
+   "partners": [
+    "WWF-Kenya"
+   ],
+   "landscapes": [
+    "MAU",
+    "TSV"
+   ],
+   "scope": "split",
+   "people": false,
+   "periodicity": "annual",
+   "route": "gis_report",
+   "baseline": {
+    "all": null,
+    "MAU": 29.7,
+    "TSV": 24.9
+   },
+   "milestone": {
+    "all": null,
+    "MAU": null,
+    "TSV": null
+   },
+   "target": {
+    "all": null,
+    "MAU": 20,
+    "TSV": 14
+   },
+   "notes": ""
+  },
+  {
+   "code": "SO2-2",
+   "level": "Outcome SO2",
+   "name": "Wildlife and forestry crime incidents per year (Mau: logged trees; Tsavo: incidents)",
+   "unit": "# incidents",
+   "calc": "rolling12",
+   "direction": "down",
+   "partners": [
+    "Rhino Ark",
+    "KWCA/TTWCA"
+   ],
+   "landscapes": [
+    "MAU",
+    "TSV"
+   ],
+   "scope": "split",
+   "people": false,
+   "periodicity": "quarterly",
+   "route": "quarterly_return",
+   "baseline": {
+    "all": null,
+    "MAU": 763,
+    "TSV": 10
+   },
+   "milestone": {
+    "all": null,
+    "MAU": null,
+    "TSV": null
+   },
+   "target": {
+    "all": null,
+    "MAU": 300,
+    "TSV": 2
+   },
+   "notes": "Mau also tracks active charcoal kilns (314) and illegal grazing; headline = logged trees"
+  },
+  {
+   "code": "SO2-3",
+   "level": "Outcome SO2",
+   "name": "IMET management effectiveness score",
+   "unit": "% score",
+   "calc": "latest",
+   "direction": "up",
+   "partners": [
+    "WWF-Kenya"
+   ],
+   "landscapes": [
+    "MAU",
+    "TSV"
+   ],
+   "scope": "combined",
+   "people": false,
+   "periodicity": "biennial",
+   "route": "kobo_survey",
+   "baseline": {
+    "all": null,
+    "MAU": null,
+    "TSV": null
+   },
+   "milestone": {
+    "all": null,
+    "MAU": null,
+    "TSV": null
+   },
+   "target": {
+    "all": 70,
+    "MAU": null,
+    "TSV": null
+   },
+   "notes": "Baseline TBD"
+  },
+  {
+   "code": "SO2-4",
+   "level": "Outcome SO2",
+   "name": "Land degradation trend (change in erosion in Tsavo / deforestation in Mau)",
+   "unit": "% change",
+   "calc": "latest",
+   "direction": "down",
+   "partners": [
+    "CIFOR-ICRAF"
+   ],
+   "landscapes": [
+    "MAU",
+    "TSV"
+   ],
+   "scope": "combined",
+   "people": false,
+   "periodicity": "annual",
+   "route": "gis_report",
+   "baseline": {
+    "all": 0,
+    "MAU": null,
+    "TSV": null
+   },
+   "milestone": {
+    "all": null,
+    "MAU": null,
+    "TSV": null
+   },
+   "target": {
+    "all": -25,
+    "MAU": null,
+    "TSV": null
+   },
+   "notes": "LDSF + remote sensing; change measured from 2024"
+  },
+  {
+   "code": "SO3-1",
+   "level": "Outcome SO3",
+   "name": "Food Consumption Score (FCS)",
+   "unit": "FCS score",
+   "calc": "latest",
+   "direction": "up",
+   "partners": [
+    "WWF-Kenya"
+   ],
+   "landscapes": [
+    "MAU",
+    "TSV"
+   ],
+   "scope": "split",
+   "people": false,
+   "periodicity": "biennial",
+   "route": "kobo_survey",
+   "baseline": {
+    "all": null,
+    "MAU": null,
+    "TSV": null
+   },
+   "milestone": {
+    "all": null,
+    "MAU": null,
+    "TSV": null
+   },
+   "target": {
+    "all": null,
+    "MAU": null,
+    "TSV": null
+   },
+   "notes": "Baseline and targets TBD; baseline = Mau/Tsavo BNS-FCS Kobo surveys"
+  },
+  {
+   "code": "SO3-2",
+   "level": "Outcome SO3",
+   "name": "Green jobs created (50% women/youth)",
+   "unit": "# jobs",
+   "calc": "sum",
+   "direction": "up",
+   "partners": [
+    "CIFOR-ICRAF",
+    "KWCA/TTWCA"
+   ],
+   "landscapes": [
+    "MAU",
+    "TSV"
+   ],
+   "scope": "combined",
+   "people": true,
+   "periodicity": "quarterly",
+   "route": "quarterly_return",
+   "baseline": {
+    "all": 0,
+    "MAU": null,
+    "TSV": null
+   },
+   "milestone": {
+    "all": 100,
+    "MAU": null,
+    "TSV": null
+   },
+   "target": {
+    "all": 300,
+    "MAU": null,
+    "TSV": null
+   },
+   "notes": ""
+  },
+  {
+   "code": "SO3-3",
+   "level": "Outcome SO3",
+   "name": "Investment in green projects (MSMEs / investors)",
+   "unit": "EUR",
+   "calc": "sum",
+   "direction": "up",
+   "partners": [
+    "CIFOR-ICRAF",
+    "WWF-Kenya"
+   ],
+   "landscapes": [
+    "MAU",
+    "TSV"
+   ],
+   "scope": "combined",
+   "people": false,
+   "periodicity": "quarterly",
+   "route": "quarterly_return",
+   "baseline": {
+    "all": 0,
+    "MAU": null,
+    "TSV": null
+   },
+   "milestone": {
+    "all": null,
+    "MAU": null,
+    "TSV": null
+   },
+   "target": {
+    "all": 10000000,
+    "MAU": null,
+    "TSV": null
+   },
+   "notes": ""
+  },
+  {
+   "code": "O1.1-1",
+   "level": "Output O1.1",
+   "name": "CBOs with increased capacity (inclusive governance)",
+   "unit": "# CBOs",
+   "calc": "sum",
+   "direction": "up",
+   "partners": [
+    "KWCA/TTWCA"
+   ],
+   "landscapes": [
+    "MAU",
+    "TSV"
+   ],
+   "scope": "combined",
+   "people": false,
+   "periodicity": "quarterly",
+   "route": "quarterly_return",
+   "baseline": {
+    "all": 0,
+    "MAU": null,
+    "TSV": null
+   },
+   "milestone": {
+    "all": 13,
+    "MAU": null,
+    "TSV": null
+   },
+   "target": {
+    "all": 13,
+    "MAU": null,
+    "TSV": null
+   },
+   "notes": ""
+  },
+  {
+   "code": "O1.1-2",
+   "level": "Output O1.1",
+   "name": "CBO members trained (incl. governance)",
+   "unit": "# people",
+   "calc": "sum",
+   "direction": "up",
+   "partners": [
+    "KWCA/TTWCA"
+   ],
+   "landscapes": [
+    "MAU",
+    "TSV"
+   ],
+   "scope": "combined",
+   "people": true,
+   "periodicity": "quarterly",
+   "route": "quarterly_return",
+   "baseline": {
+    "all": 0,
+    "MAU": null,
+    "TSV": null
+   },
+   "milestone": {
+    "all": 150,
+    "MAU": null,
+    "TSV": null
+   },
+   "target": {
+    "all": 300,
+    "MAU": null,
+    "TSV": null
+   },
+   "notes": ""
+  },
+  {
+   "code": "O1.1-3",
+   "level": "Output O1.1",
+   "name": "New CBO members registered",
+   "unit": "# members",
+   "calc": "sum",
+   "direction": "up",
+   "partners": [
+    "KWCA/TTWCA"
+   ],
+   "landscapes": [
+    "MAU",
+    "TSV"
+   ],
+   "scope": "combined",
+   "people": true,
+   "periodicity": "quarterly",
+   "route": "quarterly_return",
+   "baseline": {
+    "all": 0,
+    "MAU": null,
+    "TSV": null
+   },
+   "milestone": {
+    "all": null,
+    "MAU": null,
+    "TSV": null
+   },
+   "target": {
+    "all": 5000,
+    "MAU": null,
+    "TSV": null
+   },
+   "notes": ""
+  },
+  {
+   "code": "O1.2-1",
+   "level": "Output O1.2",
+   "name": "Platforms established or formalised",
+   "unit": "# platforms",
+   "calc": "sum",
+   "direction": "up",
+   "partners": [
+    "WWF-Kenya",
+    "KWCA/TTWCA"
+   ],
+   "landscapes": [
+    "SOK"
+   ],
+   "scope": "combined",
+   "people": false,
+   "periodicity": "quarterly",
+   "route": "quarterly_return",
+   "baseline": {
+    "all": 1,
+    "MAU": null,
+    "TSV": null
+   },
+   "milestone": {
+    "all": 3,
+    "MAU": null,
+    "TSV": null
+   },
+   "target": {
+    "all": 3,
+    "MAU": null,
+    "TSV": null
+   },
+   "notes": "Baseline 1 already exists; report NEW platforms"
+  },
+  {
+   "code": "O1.2-2",
+   "level": "Output O1.2",
+   "name": "Coordinated actions undertaken by platforms",
+   "unit": "# actions",
+   "calc": "sum",
+   "direction": "up",
+   "partners": [
+    "WWF-Kenya",
+    "KWCA/TTWCA"
+   ],
+   "landscapes": [
+    "SOK"
+   ],
+   "scope": "combined",
+   "people": false,
+   "periodicity": "quarterly",
+   "route": "quarterly_return",
+   "baseline": {
+    "all": 0,
+    "MAU": null,
+    "TSV": null
+   },
+   "milestone": {
+    "all": 18,
+    "MAU": null,
+    "TSV": null
+   },
+   "target": {
+    "all": 30,
+    "MAU": null,
+    "TSV": null
+   },
+   "notes": ""
+  },
+  {
+   "code": "O1.2-3",
+   "level": "Output O1.2",
+   "name": "% women in platform meetings (youth and IP shares tracked alongside)",
+   "unit": "%",
+   "calc": "latest",
+   "direction": "up",
+   "partners": [
+    "WWF-Kenya",
+    "KWCA/TTWCA"
+   ],
+   "landscapes": [
+    "SOK"
+   ],
+   "scope": "combined",
+   "people": true,
+   "periodicity": "quarterly",
+   "route": "quarterly_return",
+   "baseline": {
+    "all": 32,
+    "MAU": null,
+    "TSV": null
+   },
+   "milestone": {
+    "all": null,
+    "MAU": null,
+    "TSV": null
+   },
+   "target": {
+    "all": 33,
+    "MAU": null,
+    "TSV": null
+   },
+   "notes": "Targets: >33% women, >20% youth, >10% IP; Tsavo baseline 32% women, youth not recorded"
+  },
+  {
+   "code": "O1.3-1",
+   "level": "Output O1.3",
+   "name": "People trained on human rights principles",
+   "unit": "# people",
+   "calc": "sum",
+   "direction": "up",
+   "partners": [
+    "KWCA/TTWCA",
+    "WWF-Kenya"
+   ],
+   "landscapes": [
+    "MAU",
+    "TSV"
+   ],
+   "scope": "combined",
+   "people": true,
+   "periodicity": "quarterly",
+   "route": "quarterly_return",
+   "baseline": {
+    "all": 0,
+    "MAU": null,
+    "TSV": null
+   },
+   "milestone": {
+    "all": 1000,
+    "MAU": null,
+    "TSV": null
+   },
+   "target": {
+    "all": 2000,
+    "MAU": null,
+    "TSV": null
+   },
+   "notes": ""
+  },
+  {
+   "code": "O1.3-2",
+   "level": "Output O1.3",
+   "name": "HR policies, guidelines and tools developed",
+   "unit": "# documents",
+   "calc": "sum",
+   "direction": "up",
+   "partners": [
+    "WWF-Kenya"
+   ],
+   "landscapes": [
+    "MAU",
+    "TSV"
+   ],
+   "scope": "combined",
+   "people": false,
+   "periodicity": "quarterly",
+   "route": "quarterly_return",
+   "baseline": {
+    "all": 0,
+    "MAU": null,
+    "TSV": null
+   },
+   "milestone": {
+    "all": 2,
+    "MAU": null,
+    "TSV": null
+   },
+   "target": {
+    "all": 3,
+    "MAU": null,
+    "TSV": null
+   },
+   "notes": ""
+  },
+  {
+   "code": "O1.3-3",
+   "level": "Output O1.3",
+   "name": "CBOs and associations adopting the ranger code of conduct",
+   "unit": "# CBOs/assoc.",
+   "calc": "sum",
+   "direction": "up",
+   "partners": [
+    "KWCA/TTWCA",
+    "Rhino Ark"
+   ],
+   "landscapes": [
+    "MAU",
+    "TSV"
+   ],
+   "scope": "combined",
+   "people": false,
+   "periodicity": "quarterly",
+   "route": "quarterly_return",
+   "baseline": {
+    "all": 0,
+    "MAU": null,
+    "TSV": null
+   },
+   "milestone": {
+    "all": 15,
+    "MAU": null,
+    "TSV": null
+   },
+   "target": {
+    "all": 15,
+    "MAU": null,
+    "TSV": null
+   },
+   "notes": ""
+  },
+  {
+   "code": "O2.1-1",
+   "level": "Output O2.1",
+   "name": "Ecosystem management plans adopted",
+   "unit": "# plans",
+   "calc": "sum",
+   "direction": "up",
+   "partners": [
+    "WWF-Kenya"
+   ],
+   "landscapes": [
+    "MAU",
+    "TSV"
+   ],
+   "scope": "combined",
+   "people": false,
+   "periodicity": "quarterly",
+   "route": "quarterly_return",
+   "baseline": {
+    "all": 0,
+    "MAU": null,
+    "TSV": null
+   },
+   "milestone": {
+    "all": 2,
+    "MAU": null,
+    "TSV": null
+   },
+   "target": {
+    "all": 2,
+    "MAU": null,
+    "TSV": null
+   },
+   "notes": ""
+  },
+  {
+   "code": "O2.1-2",
+   "level": "Output O2.1",
+   "name": "CBO management plans implemented",
+   "unit": "# plans",
+   "calc": "sum",
+   "direction": "up",
+   "partners": [
+    "KWCA/TTWCA",
+    "Rhino Ark"
+   ],
+   "landscapes": [
+    "MAU",
+    "TSV"
+   ],
+   "scope": "combined",
+   "people": false,
+   "periodicity": "quarterly",
+   "route": "quarterly_return",
+   "baseline": {
+    "all": 0,
+    "MAU": null,
+    "TSV": null
+   },
+   "milestone": {
+    "all": 7,
+    "MAU": null,
+    "TSV": null
+   },
+   "target": {
+    "all": 13,
+    "MAU": null,
+    "TSV": null
+   },
+   "notes": ""
+  },
+  {
+   "code": "O2.1-3",
+   "level": "Output O2.1",
+   "name": "FSTP sub-grant projects developed and implemented",
+   "unit": "# projects",
+   "calc": "sum",
+   "direction": "up",
+   "partners": [
+    "KWCA/TTWCA",
+    "WWF-Kenya"
+   ],
+   "landscapes": [
+    "MAU",
+    "TSV"
+   ],
+   "scope": "combined",
+   "people": false,
+   "periodicity": "quarterly",
+   "route": "quarterly_return",
+   "baseline": {
+    "all": 0,
+    "MAU": null,
+    "TSV": null
+   },
+   "milestone": {
+    "all": 7,
+    "MAU": null,
+    "TSV": null
+   },
+   "target": {
+    "all": 13,
+    "MAU": null,
+    "TSV": null
+   },
+   "notes": "Coded 1.1.3 in the MEL Plan IPTT (duplicate number); renamed O2.1-3 here"
+  },
+  {
+   "code": "O2.2-1",
+   "level": "Output O2.2",
+   "name": "Joint community/government patrol teams (min 15% female)",
+   "unit": "# teams",
+   "calc": "sum",
+   "direction": "up",
+   "partners": [
+    "KWCA/TTWCA",
+    "Rhino Ark"
+   ],
+   "landscapes": [
+    "MAU",
+    "TSV"
+   ],
+   "scope": "combined",
+   "people": false,
+   "periodicity": "quarterly",
+   "route": "quarterly_return",
+   "baseline": {
+    "all": 1,
+    "MAU": null,
+    "TSV": null
+   },
+   "milestone": {
+    "all": 2,
+    "MAU": null,
+    "TSV": null
+   },
+   "target": {
+    "all": 2,
+    "MAU": null,
+    "TSV": null
+   },
+   "notes": "Baseline 1 already exists; report NEW teams"
+  },
+  {
+   "code": "O2.2-2",
+   "level": "Output O2.2",
+   "name": "Rangers/scouts with improved HWC and crime-response capacity",
+   "unit": "# people",
+   "calc": "sum",
+   "direction": "up",
+   "partners": [
+    "KWCA/TTWCA",
+    "Rhino Ark"
+   ],
+   "landscapes": [
+    "MAU",
+    "TSV"
+   ],
+   "scope": "combined",
+   "people": true,
+   "periodicity": "quarterly",
+   "route": "quarterly_return",
+   "baseline": {
+    "all": 0,
+    "MAU": null,
+    "TSV": null
+   },
+   "milestone": {
+    "all": 90,
+    "MAU": null,
+    "TSV": null
+   },
+   "target": {
+    "all": 180,
+    "MAU": null,
+    "TSV": null
+   },
+   "notes": ""
+  },
+  {
+   "code": "O2.2-3",
+   "level": "Output O2.2",
+   "name": "Outposts established or improved",
+   "unit": "# outposts",
+   "calc": "sum",
+   "direction": "up",
+   "partners": [
+    "Rhino Ark",
+    "KWCA/TTWCA"
+   ],
+   "landscapes": [
+    "MAU",
+    "TSV"
+   ],
+   "scope": "combined",
+   "people": false,
+   "periodicity": "quarterly",
+   "route": "quarterly_return",
+   "baseline": {
+    "all": 0,
+    "MAU": null,
+    "TSV": null
+   },
+   "milestone": {
+    "all": 2,
+    "MAU": null,
+    "TSV": null
+   },
+   "target": {
+    "all": 3,
+    "MAU": null,
+    "TSV": null
+   },
+   "notes": ""
+  },
+  {
+   "code": "O2.2-4",
+   "level": "Output O2.2",
+   "name": "Ranger welfare satisfaction score",
+   "unit": "% satisfied",
+   "calc": "latest",
+   "direction": "up",
+   "partners": [
+    "WWF-Kenya"
+   ],
+   "landscapes": [
+    "MAU",
+    "TSV"
+   ],
+   "scope": "combined",
+   "people": true,
+   "periodicity": "annual",
+   "route": "kobo_survey",
+   "baseline": {
+    "all": 53,
+    "MAU": null,
+    "TSV": null
+   },
+   "milestone": {
+    "all": 60,
+    "MAU": null,
+    "TSV": null
+   },
+   "target": {
+    "all": 70,
+    "MAU": null,
+    "TSV": null
+   },
+   "notes": ""
+  },
+  {
+   "code": "O2.3-1",
+   "level": "Output O2.3",
+   "name": "Length of riparian zone restored",
+   "unit": "km",
+   "calc": "sum",
+   "direction": "up",
+   "partners": [
+    "Rhino Ark"
+   ],
+   "landscapes": [
+    "MAU"
+   ],
+   "scope": "combined",
+   "people": false,
+   "periodicity": "quarterly",
+   "route": "quarterly_return",
+   "baseline": {
+    "all": 0,
+    "MAU": null,
+    "TSV": null
+   },
+   "milestone": {
+    "all": 10,
+    "MAU": null,
+    "TSV": null
+   },
+   "target": {
+    "all": 20,
+    "MAU": null,
+    "TSV": null
+   },
+   "notes": ""
+  },
+  {
+   "code": "O2.3-2",
+   "level": "Output O2.3",
+   "name": "Area of rangeland under restoration",
+   "unit": "ha",
+   "calc": "sum",
+   "direction": "up",
+   "partners": [
+    "CIFOR-ICRAF",
+    "KWCA/TTWCA"
+   ],
+   "landscapes": [
+    "TSV"
+   ],
+   "scope": "combined",
+   "people": false,
+   "periodicity": "quarterly",
+   "route": "quarterly_return",
+   "baseline": {
+    "all": 0,
+    "MAU": null,
+    "TSV": null
+   },
+   "milestone": {
+    "all": 3500,
+    "MAU": null,
+    "TSV": null
+   },
+   "target": {
+    "all": 7000,
+    "MAU": null,
+    "TSV": null
+   },
+   "notes": ""
+  },
+  {
+   "code": "O2.3-3",
+   "level": "Output O2.3",
+   "name": "Area of degraded forest under restoration",
+   "unit": "ha",
+   "calc": "sum",
+   "direction": "up",
+   "partners": [
+    "Rhino Ark"
+   ],
+   "landscapes": [
+    "MAU"
+   ],
+   "scope": "combined",
+   "people": false,
+   "periodicity": "quarterly",
+   "route": "quarterly_return",
+   "baseline": {
+    "all": 0,
+    "MAU": null,
+    "TSV": null
+   },
+   "milestone": {
+    "all": 350,
+    "MAU": null,
+    "TSV": null
+   },
+   "target": {
+    "all": 700,
+    "MAU": null,
+    "TSV": null
+   },
+   "notes": ""
+  },
+  {
+   "code": "O3.1-1",
+   "level": "Output O3.1",
+   "name": "Agricultural and food value chains strengthened or created",
+   "unit": "# value chains",
+   "calc": "sum",
+   "direction": "up",
+   "partners": [
+    "CIFOR-ICRAF"
+   ],
+   "landscapes": [
+    "MAU",
+    "TSV"
+   ],
+   "scope": "combined",
+   "people": false,
+   "periodicity": "quarterly",
+   "route": "quarterly_return",
+   "baseline": {
+    "all": 0,
+    "MAU": null,
+    "TSV": null
+   },
+   "milestone": {
+    "all": 4,
+    "MAU": null,
+    "TSV": null
+   },
+   "target": {
+    "all": 4,
+    "MAU": null,
+    "TSV": null
+   },
+   "notes": ""
+  },
+  {
+   "code": "O3.1-2",
+   "level": "Output O3.1",
+   "name": "People engaged in nature-positive production (50% women/youth)",
+   "unit": "# people",
+   "calc": "sum",
+   "direction": "up",
+   "partners": [
+    "CIFOR-ICRAF"
+   ],
+   "landscapes": [
+    "MAU",
+    "TSV"
+   ],
+   "scope": "combined",
+   "people": true,
+   "periodicity": "quarterly",
+   "route": "quarterly_return",
+   "baseline": {
+    "all": 0,
+    "MAU": null,
+    "TSV": null
+   },
+   "milestone": {
+    "all": 12000,
+    "MAU": null,
+    "TSV": null
+   },
+   "target": {
+    "all": 24000,
+    "MAU": null,
+    "TSV": null
+   },
+   "notes": ""
+  },
+  {
+   "code": "O3.1-3",
+   "level": "Output O3.1",
+   "name": "Lead farmers implementing sustainable agriculture/livestock practices",
+   "unit": "# farmers",
+   "calc": "sum",
+   "direction": "up",
+   "partners": [
+    "CIFOR-ICRAF"
+   ],
+   "landscapes": [
+    "MAU",
+    "TSV"
+   ],
+   "scope": "combined",
+   "people": true,
+   "periodicity": "quarterly",
+   "route": "quarterly_return",
+   "baseline": {
+    "all": 0,
+    "MAU": null,
+    "TSV": null
+   },
+   "milestone": {
+    "all": 300,
+    "MAU": null,
+    "TSV": null
+   },
+   "target": {
+    "all": 570,
+    "MAU": null,
+    "TSV": null
+   },
+   "notes": ""
+  },
+  {
+   "code": "O3.1-4",
+   "level": "Output O3.1",
+   "name": "Value chain actors supporting farmers",
+   "unit": "# actors",
+   "calc": "sum",
+   "direction": "up",
+   "partners": [
+    "CIFOR-ICRAF"
+   ],
+   "landscapes": [
+    "MAU",
+    "TSV"
+   ],
+   "scope": "combined",
+   "people": false,
+   "periodicity": "quarterly",
+   "route": "quarterly_return",
+   "baseline": {
+    "all": 0,
+    "MAU": null,
+    "TSV": null
+   },
+   "milestone": {
+    "all": 15,
+    "MAU": null,
+    "TSV": null
+   },
+   "target": {
+    "all": 30,
+    "MAU": null,
+    "TSV": null
+   },
+   "notes": ""
+  },
+  {
+   "code": "O3.2-1",
+   "level": "Output O3.2",
+   "name": "People with diversified nature-positive livelihoods (75% women/youth)",
+   "unit": "# people",
+   "calc": "sum",
+   "direction": "up",
+   "partners": [
+    "CIFOR-ICRAF",
+    "KWCA/TTWCA"
+   ],
+   "landscapes": [
+    "MAU",
+    "TSV"
+   ],
+   "scope": "combined",
+   "people": true,
+   "periodicity": "quarterly",
+   "route": "quarterly_return",
+   "baseline": {
+    "all": 0,
+    "MAU": null,
+    "TSV": null
+   },
+   "milestone": {
+    "all": 250,
+    "MAU": null,
+    "TSV": null
+   },
+   "target": {
+    "all": 500,
+    "MAU": null,
+    "TSV": null
+   },
+   "notes": ""
+  },
+  {
+   "code": "O3.2-2",
+   "level": "Output O3.2",
+   "name": "Enterprises with new market linkages",
+   "unit": "# enterprises",
+   "calc": "sum",
+   "direction": "up",
+   "partners": [
+    "CIFOR-ICRAF"
+   ],
+   "landscapes": [
+    "MAU",
+    "TSV"
+   ],
+   "scope": "combined",
+   "people": false,
+   "periodicity": "quarterly",
+   "route": "quarterly_return",
+   "baseline": {
+    "all": 0,
+    "MAU": null,
+    "TSV": null
+   },
+   "milestone": {
+    "all": 3,
+    "MAU": null,
+    "TSV": null
+   },
+   "target": {
+    "all": 6,
+    "MAU": null,
+    "TSV": null
+   },
+   "notes": ""
+  },
+  {
+   "code": "O3.3-1",
+   "level": "Output O3.3",
+   "name": "Nature-based enterprises supported (all women/youth-led)",
+   "unit": "# NBEs",
+   "calc": "sum",
+   "direction": "up",
+   "partners": [
+    "CIFOR-ICRAF",
+    "KWCA/TTWCA"
+   ],
+   "landscapes": [
+    "MAU",
+    "TSV"
+   ],
+   "scope": "combined",
+   "people": false,
+   "periodicity": "quarterly",
+   "route": "quarterly_return",
+   "baseline": {
+    "all": 0,
+    "MAU": null,
+    "TSV": null
+   },
+   "milestone": {
+    "all": 5,
+    "MAU": null,
+    "TSV": null
+   },
+   "target": {
+    "all": 9,
+    "MAU": null,
+    "TSV": null
+   },
+   "notes": ""
+  },
+  {
+   "code": "O3.3-2",
+   "level": "Output O3.3",
+   "name": "Youth and women with new NBE skills",
+   "unit": "# people",
+   "calc": "sum",
+   "direction": "up",
+   "partners": [
+    "CIFOR-ICRAF",
+    "KWCA/TTWCA"
+   ],
+   "landscapes": [
+    "MAU",
+    "TSV"
+   ],
+   "scope": "combined",
+   "people": true,
+   "periodicity": "quarterly",
+   "route": "quarterly_return",
+   "baseline": {
+    "all": 0,
+    "MAU": null,
+    "TSV": null
+   },
+   "milestone": {
+    "all": 50,
+    "MAU": null,
+    "TSV": null
+   },
+   "target": {
+    "all": 100,
+    "MAU": null,
+    "TSV": null
+   },
+   "notes": ""
+  }
+ ]
+}

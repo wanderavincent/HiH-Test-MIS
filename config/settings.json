@@ -1,0 +1,4 @@
+{
+ "include_demo": true,
+ "note": "Set include_demo to false once real partner data is in. Demo rows are always flagged is_demo=Y."
+}
