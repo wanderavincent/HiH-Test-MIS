@@ -458,6 +458,32 @@ createOrReplace
 			mode: import
 			source = DATATABLE("code", STRING, "Landscape", STRING, "order", INTEGER, {{"ALL", "All landscapes", 1}, {"MAU", "Mau", 2}, {"TSV", "Tsavo", 3}})
 
+	table Partners
+
+		column partner
+			dataType: string
+			summarizeBy: none
+			sourceColumn: partner
+
+		column is_partner
+			dataType: string
+			isHidden
+			summarizeBy: none
+			sourceColumn: is_partner
+
+		partition Partners = m
+			mode: import
+			source =
+				let
+				    E = Table.SelectColumns(Entries, {"partner"}),
+				    R = Table.SelectColumns(Reporting, {"partner"}),
+				    D = Table.SelectColumns(DataChecks, {"partner"}),
+				    All = Table.Distinct(Table.Combine({E, R, D}), {"partner", Comparer.OrdinalIgnoreCase}),
+				    NoBlank = Table.SelectRows(All, each [partner] <> null and [partner] <> ""),
+				    Flag = Table.AddColumn(NoBlank, "is_partner", each if Text.StartsWith([partner], "Year 1") then "N" else "Y", type text)
+				in
+				    Flag
+
 	table 'HiH Measures'
 
 		measure 'Selected Period' = VAR s = SELECTEDVALUE ( Periods[period] ) RETURN IF ( ISBLANK ( s ), CALCULATE ( MAX ( Periods[period] ), ALL ( Periods ) ), s )
@@ -505,32 +531,78 @@ createOrReplace
 
 		measure 'Status Colour' = SWITCH ( [Status Code], "target_met", "#007932", "on_track", "#007932", "at_risk", "#F5D200", "off_track", "#DA1D52", "#C4BC8E" )
 
-		measure 'Units On Track' = VAR p = [Selected Period] RETURN COUNTROWS ( FILTER ( Progress, Progress[period] = p && Progress[status] IN { "on_track", "target_met" } && ( Progress[landscape] = "ALL" || RELATED ( Indicators[scope] ) = "split" ) ) ) + 0
-			formatString: 0
-
-		measure 'Units At Risk' = VAR p = [Selected Period] RETURN COUNTROWS ( FILTER ( Progress, Progress[period] = p && Progress[status] = "at_risk" && ( Progress[landscape] = "ALL" || RELATED ( Indicators[scope] ) = "split" ) ) ) + 0
-			formatString: 0
-
-		measure 'Units Off Track' = VAR p = [Selected Period] RETURN COUNTROWS ( FILTER ( Progress, Progress[period] = p && Progress[status] = "off_track" && ( Progress[landscape] = "ALL" || RELATED ( Indicators[scope] ) = "split" ) ) ) + 0
-			formatString: 0
-
 		measure 'Units Assessed' = [Units On Track] + [Units At Risk] + [Units Off Track]
 			formatString: 0
 
-		measure 'Reported In Quarter' = SUM ( Entries[value] )
-			formatString: #,0.##
-
 		measure 'Entries Count' = COUNTROWS ( Entries )
 			formatString: 0
-
-		measure 'MoV Linked Share' = DIVIDE ( CALCULATE ( COUNTROWS ( Entries ), Entries[mov_link] <> "" ), COUNTROWS ( Entries ) )
-			formatString: 0%
 
 		measure 'Partners Reported' = VAR p = [Selected Period] RETURN CALCULATE ( DISTINCTCOUNT ( Reporting[partner] ), Reporting[entries] > 0, Reporting[period] = p, REMOVEFILTERS ( Periods ) )
 			formatString: 0
 
 		measure 'Open Checks' = COUNTROWS ( DataChecks )
 			formatString: 0
+
+		measure 'Units On Track' = VAR p = [Selected Period] VAR l = [Selected Landscape] RETURN COUNTROWS ( FILTER ( Progress, Progress[period] = p && Progress[status] IN { "on_track", "target_met" } && IF ( l = "ALL", Progress[landscape] = "ALL" || RELATED ( Indicators[scope] ) = "split", Progress[landscape] = l ) ) ) + 0
+			formatString: 0
+
+		measure 'Units At Risk' = VAR p = [Selected Period] VAR l = [Selected Landscape] RETURN COUNTROWS ( FILTER ( Progress, Progress[period] = p && Progress[status] = "at_risk" && IF ( l = "ALL", Progress[landscape] = "ALL" || RELATED ( Indicators[scope] ) = "split", Progress[landscape] = l ) ) ) + 0
+			formatString: 0
+
+		measure 'Units Off Track' = VAR p = [Selected Period] VAR l = [Selected Landscape] RETURN COUNTROWS ( FILTER ( Progress, Progress[period] = p && Progress[status] = "off_track" && IF ( l = "ALL", Progress[landscape] = "ALL" || RELATED ( Indicators[scope] ) = "split", Progress[landscape] = l ) ) ) + 0
+			formatString: 0
+
+		measure 'Attention Flag' = VAR p = [Selected Period] VAR l = [Selected Landscape] VAR isSplit = SELECTEDVALUE ( Indicators[scope] ) = "split" RETURN IF ( l = "ALL" && isSplit, IF ( CALCULATE ( COUNTROWS ( Progress ), Progress[period] = p, Progress[landscape] IN { "MAU", "TSV" }, Progress[status] IN { "off_track", "at_risk" }, REMOVEFILTERS ( Periods ) ) > 0, 1 ), IF ( [Status Code] IN { "off_track", "at_risk" }, 1 ) )
+
+		measure 'Attention Status' = VAR l = [Selected Landscape] RETURN IF ( l = "ALL" && SELECTEDVALUE ( Indicators[scope] ) = "split", "Mau: " & COALESCE ( [Mau Status], "-" ) & " / Tsavo: " & COALESCE ( [Tsavo Status], "-" ), [Status] )
+
+		measure 'Reported In Quarter' = VAR l = [Selected Landscape] RETURN IF ( l = "ALL", SUM ( Entries[value] ), CALCULATE ( SUM ( Entries[value] ), Entries[landscape] = l ) )
+			formatString: #,0.##
+
+		measure 'Entry In Landscape' = VAR l = [Selected Landscape] RETURN IF ( l = "ALL" || SELECTEDVALUE ( Entries[landscape] ) = l, 1 )
+
+		measure 'MoV Linked Share' = DIVIDE ( CALCULATE ( COUNTROWS ( Entries ), Entries[mov_link] <> "", Entries[source] <> "Year 1 report" ), CALCULATE ( COUNTROWS ( Entries ), Entries[source] <> "Year 1 report" ) )
+			formatString: 0%
+
+		measure 'Issues Flagged' = SUM ( Reporting[issues] )
+			formatString: 0
+
+		measure 'Year 1 No Split' = VAR p = [Selected Period] VAR ps = CALCULATE ( MAX ( Periods[sort] ), Periods[period] = p, REMOVEFILTERS ( Periods ) ) RETURN IF ( [Selected Landscape] = "ALL", CALCULATE ( SUM ( Entries[value] ) - SUM ( Entries[women] ) - SUM ( Entries[men] ), Entries[source] = "Year 1 report", Periods[sort] <= ps, REMOVEFILTERS ( Periods ) ) )
+			formatString: #,0
+
+		measure 'Participants' = VAR p = [Selected Period] VAR l = [Selected Landscape] RETURN CALCULATE ( MAX ( Progress[entries_value] ), Progress[period] = p, Progress[landscape] = l, REMOVEFILTERS ( Periods ) )
+			formatString: #,0
+
+		measure 'Not Split' = VAR t = [Participants] RETURN IF ( ISBLANK ( t ), BLANK (), MAX ( 0, t - [Women] - [Men] - [Year 1 No Split] ) )
+			formatString: #,0
+
+		measure 'Youth Share' = DIVIDE ( [Youth], [Participants] )
+			formatString: 0%
+
+		measure 'Result By Landscape' = VAR p = [Selected Period] RETURN CALCULATE ( MAX ( Progress[value] ), Progress[period] = p, REMOVEFILTERS ( Periods ) )
+			formatString: #,0.##
+
+		measure 'Mau Value' = VAR p = [Selected Period] RETURN CALCULATE ( MAX ( Progress[value] ), Progress[period] = p, Progress[landscape] = "MAU", REMOVEFILTERS ( Periods ) )
+			formatString: #,0.##
+
+		measure 'Tsavo Value' = VAR p = [Selected Period] RETURN CALCULATE ( MAX ( Progress[value] ), Progress[period] = p, Progress[landscape] = "TSV", REMOVEFILTERS ( Periods ) )
+			formatString: #,0.##
+
+		measure 'Mau Status' = VAR p = [Selected Period] RETURN CALCULATE ( SELECTEDVALUE ( Progress[status_label] ), Progress[period] = p, Progress[landscape] = "MAU", REMOVEFILTERS ( Periods ) )
+
+		measure 'Tsavo Status' = VAR p = [Selected Period] RETURN CALCULATE ( SELECTEDVALUE ( Progress[status_label] ), Progress[period] = p, Progress[landscape] = "TSV", REMOVEFILTERS ( Periods ) )
+
+		measure 'Entries Reported' = SUM ( Reporting[entries] )
+			formatString: 0
+
+		measure 'Entries With MoV' = SUM ( Reporting[with_mov] )
+			formatString: 0
+
+		measure 'Trend Result' = VAR l = [Selected Landscape] RETURN CALCULATE ( MAX ( Progress[value] ), Progress[landscape] = l )
+			formatString: #,0.##
+
+		measure 'Trend Plan' = VAR l = [Selected Landscape] RETURN CALCULATE ( MAX ( Progress[expected] ), Progress[landscape] = l )
+			formatString: #,0.##
 
 		column Dummy
 			dataType: string
@@ -564,4 +636,16 @@ createOrReplace
 	relationship rel_Reporting_Periods
 		fromColumn: Reporting.period
 		toColumn: Periods.period
+
+	relationship rel_Entries_Partners
+		fromColumn: Entries.partner
+		toColumn: Partners.partner
+
+	relationship rel_Reporting_Partners
+		fromColumn: Reporting.partner
+		toColumn: Partners.partner
+
+	relationship rel_DataChecks_Partners
+		fromColumn: DataChecks.partner
+		toColumn: Partners.partner
 

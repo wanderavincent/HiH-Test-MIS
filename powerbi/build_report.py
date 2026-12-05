@@ -75,7 +75,7 @@ def measure_eq_filter(prop, value, name):
 
 class Page:
     def __init__(self, key, title):
-        self.key, self.title, self.visuals = key, title, []
+        self.key, self.title, self.visuals, self.no_filter = key, title, [], []
         self.name = uid("page", key)
 
     def add(self, vtype, x, y, w, h, roles=None, objects=None, container=None, filters=None, sort=None):
@@ -122,7 +122,7 @@ class Page:
     def slicer(self, x, y, w, h, entity, prop, label, single=False, sync=None):
         # single=False: an empty selection means "latest quarter" / "all", so pages open on current results
         objs = {"data": [{"properties": {"mode": lit("Dropdown")}}],
-                "selection": [{"properties": {"strictSingleSelect": lit(single), "singleSelect": lit(sync is not None or single)}}],
+                "selection": [{"properties": {"strictSingleSelect": lit(single), "singleSelect": lit(sync in ("period", "landscape") or single)}}],
                 "header": [{"properties": {"show": lit(True), "text": lit(label)}}]}
         d = self.add("slicer", x, y, w, h, roles={"Values": [proj(col(entity, prop))]}, objects=objs)
         if sync:  # keep the same choice on every page
@@ -139,9 +139,16 @@ class Page:
         return d
 
     def std_slicers(self, landscape=True):
-        self.slicer(W - (440 if landscape else 230), 76, 210, 56, "Periods", "label", "Results up to", sync="period")
+        self.period_slicer = self.slicer(W - (440 if landscape else 230), 76, 210, 56, "Periods", "label", "Results up to", sync="period")
         if landscape:
             self.slicer(W - 220, 76, 205, 56, "LandscapeSel", "Landscape", "Landscape", sync="landscape")
+
+
+def partner_slicer(page, x):
+    """Partner slicer on the Partners table (filters Reporting, Entries and DataChecks); hides the Year 1 pseudo-partner."""
+    d = page.slicer(x, 76, 215, 56, "Partners", "partner", "Partner", sync="partner")
+    d["filterConfig"] = {"filters": [in_filter("Partners", "is_partner", ["Y"], "isp")]}
+    return d
 
 
 def status_colour_rule(field_ref):
@@ -170,14 +177,15 @@ p.add("clusteredColumnChart", 16, 252, 400, 300,
 p.add("tableEx", 428, 252, 836, 452,
       roles={"Values": [proj(col("Indicators", "indicator_code"), "Code"), proj(col("Indicators", "indicator"), "Indicator"),
                         proj(mea("Result"), "Result"), proj(mea("Plan Now"), "Plan now"), proj(mea("Target 2030"), "2030 target"),
-                        proj(mea("Status"), "Status"), proj(col("Indicators", "mel_status"), "MEL (database)")]},
-      objects={"values": status_colour_rule(f"{M}.Status")},
-      container=title_obj("Needs attention: off track or at risk"),
+                        proj(mea("Attention Status"), "Status"), proj(col("Indicators", "mel_status"), "MEL (database)")]},
+      objects={"values": status_colour_rule(f"{M}.Attention Status")},
+      container=title_obj("Needs attention: off track or at risk (split indicators: worst of Mau and Tsavo)"),
       filters=[measure_eq_filter("Attention Flag", 1, "attn")], sort=(col("Indicators", "indicator_code"), "Ascending"))
 p.text(16, 560, 400, 150, [[("How to read this", {"fontWeight": "bold", "fontSize": "10pt"})],
                            [("On track = at least 90% of the progress the plan expects by the end of the selected quarter; at risk = 60–89%; "
-                             "off track = below 60%. Survey indicators show 'Baseline only' until re-measured. Choose Landscape = Mau or Tsavo "
-                             "to see indicators with separate landscape targets.", {"fontSize": "9pt", "color": "#5A5A5A"})]])
+                             "off track = below 60%. Survey indicators show 'Baseline only' until re-measured. With All landscapes, indicators that "
+                             "have separate Mau and Tsavo targets are counted once per landscape. With Mau or Tsavo, the counts cover indicators "
+                             "with a target in that landscape.", {"fontSize": "9pt", "color": "#5A5A5A"})]])
 pages.append(p)
 
 # ---------------------------------------------------------------- 2 Indicator table
@@ -197,7 +205,8 @@ p.add("tableEx", 16, 140, 1248, 330,
 p.add("pivotTable", 16, 480, 1248, 228,
       roles={"Rows": [proj(col("Indicators", "indicator_code"), "Code")], "Columns": [proj(col("Periods", "short"), "Quarter")],
              "Values": [proj(mea("Reported In Quarter"), "Reported")]},
-      container=title_obj("Reported each quarter (tracker entries; Year 1 is the opening balance)"))
+      container=title_obj("Reported each quarter (all quarters; follows Landscape; Year 1 is the opening balance)"))
+p.no_filter.append((p.period_slicer, p.visuals[-1]))
 pages.append(p)
 
 # ---------------------------------------------------------------- 3 Mau and Tsavo
@@ -233,9 +242,10 @@ p.std_slicers()
 pf = [in_filter("Indicators", "people", ["Y"], "pplf"), in_filter("Indicators", "calc", ["sum"], "calcf")]
 p.add("hundredPercentStackedBarChart", 16, 140, 620, 568,
       roles={"Category": [proj(col("Indicators", "indicator_code"), "Indicator")],
-             "Y": [proj(mea("Women"), "Women"), proj(mea("Men"), "Men"), proj(mea("Not Split"), "Not split")]},
+             "Y": [proj(mea("Women"), "Women"), proj(mea("Men"), "Men"), proj(mea("Not Split"), "Year 2, not split"),
+                   proj(mea("Year 1 No Split"), "Year 1 (no split reported)")]},
       objects={"dataPoint": [{"properties": {"fill": {"solid": {"color": lit(c)}}}, "selector": {"metadata": f"{M}.{m_}"}}
-                             for m_, c in (("Women", BERRY), ("Men", AQUA), ("Not Split", GREY))],
+                             for m_, c in (("Women", BERRY), ("Men", AQUA), ("Not Split", GREY), ("Year 1 No Split", "#8C8C8C"))],
                "labels": [{"properties": {"show": lit(True)}}], "legend": [{"properties": {"show": lit(True), "position": lit("Top")}}]},
       container=title_obj("Women / men"), filters=pf)
 p.add("clusteredBarChart", 648, 140, 616, 340,
@@ -245,22 +255,24 @@ p.add("clusteredBarChart", 648, 140, 616, 340,
 p.add("tableEx", 648, 490, 616, 218,
       roles={"Values": [proj(col("Indicators", "indicator_code"), "Code"), proj(mea("Participants"), "Participants"),
                         proj(mea("Women"), "Women"), proj(mea("Men"), "Men"), proj(mea("Youth"), "Youth"),
-                        proj(mea("Sex Split Coverage"), "Split by sex")]},
+                        proj(mea("Year 1 No Split"), "Year 1 (no split)"), proj(mea("Sex Split Coverage"), "Split by sex (Year 2)")]},
       container=title_obj("Numbers"), filters=pf, sort=(col("Indicators", "indicator_code"), "Ascending"))
 pages.append(p)
 
 # ---------------------------------------------------------------- 5 Partners
 p = Page("partners", "Partners")
 p.header("Who reported what, and when")
-p.slicer(W - 230, 76, 215, 56, "Entries", "partner", "Partner", single=False)
+partner_slicer(p, W - 230)
 p.add("pivotTable", 16, 140, 620, 250,
-      roles={"Rows": [proj(col("Reporting", "partner"), "Partner")], "Columns": [proj(col("Periods", "short"), "Quarter")],
-             "Values": [proj(mea("Entries Reported"), "Entries"), proj(mea("Entries With MoV"), "With MoV")]},
-      container=title_obj("Tracker entries by partner and quarter"))
+      roles={"Rows": [proj(col("Partners", "partner"), "Partner")], "Columns": [proj(col("Periods", "short"), "Quarter")],
+             "Values": [proj(mea("Entries Reported"), "Entries"), proj(mea("Entries With MoV"), "With MoV"),
+                        proj(mea("Issues Flagged"), "Issues")]},
+      container=title_obj("Tracker entries by partner and quarter"),
+      filters=[in_filter("Partners", "is_partner", ["Y"], "isp")])
 p.add("clusteredBarChart", 648, 140, 616, 250,
-      roles={"Category": [proj(col("Entries", "partner"), "Partner")], "Y": [proj(mea("Entries Count"), "Entries")]},
+      roles={"Category": [proj(col("Partners", "partner"), "Partner")], "Y": [proj(mea("Entries Count"), "Entries")]},
       objects={"dataPoint": [{"properties": {"fill": {"solid": {"color": lit(GREEN)}}}}], "labels": [{"properties": {"show": lit(True)}}]},
-      container=title_obj("All entries by partner"))
+      container=title_obj("All entries by partner"), filters=[in_filter("Partners", "is_partner", ["Y"], "isp")])
 p.add("tableEx", 16, 400, 1248, 308,
       roles={"Values": [proj(col("Entries", "partner"), "Partner"), proj(col("Entries", "period"), "Quarter"),
                         proj(col("Entries", "indicator_code"), "Indicator"), proj(col("Entries", "landscape"), "Landscape"),
@@ -274,8 +286,9 @@ pages.append(p)
 p = Page("quality", "Data quality")
 p.header("What to follow up with partners before the quarterly report")
 p.slicer(W - 230, 76, 215, 56, "DataChecks", "kind", "Type of check", single=False)
+partner_slicer(p, W - 460)
 p.card(16, 140, 300, 100, "Open Checks", "Open checks", RED)
-p.card(326, 140, 300, 100, "MoV Linked Share", "Entries with a MoV link")
+p.card(326, 140, 300, 100, "MoV Linked Share", "Tracker and database entries with a MoV link")
 p.add("clusteredBarChart", 16, 250, 610, 458,
       roles={"Category": [proj(col("DataChecks", "issue"), "Issue")], "Y": [proj(mea("Open Checks"), "Checks")]},
       objects={"dataPoint": [{"properties": {"fill": {"solid": {"color": lit(ORANGE)}}}}], "labels": [{"properties": {"show": lit(True)}}]},
@@ -292,6 +305,7 @@ p = Page("trend", "Indicator trend")
 p.header("One indicator over time against the plan line")
 sl = p.slicer(16, 76, 300, 56, "Indicators", "indicator_code", "Indicator", single=True)
 sl["visual"]["objects"]["general"] = [{"properties": {"filter": {"filter": in_filter("Indicators", "indicator_code", ["O1.1-1"], "x")["filter"]}}}]
+sl["filterConfig"] = {"filters": [in_filter("Indicators", "calc", ["sum", "rolling12", "latest"], "calcf")]}  # drops OTHER
 p.slicer(W - 220, 76, 205, 56, "LandscapeSel", "Landscape", "Landscape", sync="landscape")
 p.add("lineChart", 16, 140, 840, 568,
       roles={"Category": [proj(col("Periods", "short"), "Quarter")], "Y": [proj(mea("Trend Result"), "Result"), proj(mea("Trend Plan"), "Plan")]},
@@ -303,7 +317,8 @@ p.add("lineChart", 16, 140, 840, 568,
 p.add("tableEx", 868, 140, 396, 568,
       roles={"Values": [proj(col("Entries", "period"), "Quarter"), proj(col("Entries", "partner"), "Partner"),
                         proj(col("Entries", "description"), "Activity / result"), proj(col("Entries", "value"), "Value")]},
-      container=title_obj("Entries behind it"), sort=(col("Entries", "period"), "Descending"))
+      container=title_obj("Entries behind it (follows Landscape)"), sort=(col("Entries", "period"), "Descending"),
+      filters=[measure_eq_filter("Entry In Landscape", 1, "inl")])
 pages.append(p)
 
 # ====================================================================== write pages
@@ -322,9 +337,11 @@ for d in os.listdir(pdir):
 for p in pages:
     d = os.path.join(pdir, p.name)
     os.makedirs(os.path.join(d, "visuals"))
-    json.dump({"$schema": PG, "name": p.name, "displayName": p.title, "displayOption": "FitToPage", "height": H, "width": W,
-               "objects": {"background": [{"properties": {"color": {"solid": {"color": lit("#F5F5F3")}}, "transparency": lit(0)}}]}},
-              open(os.path.join(d, "page.json"), "w"), indent=2)
+    pj = {"$schema": PG, "name": p.name, "displayName": p.title, "displayOption": "FitToPage", "height": H, "width": W,
+          "objects": {"background": [{"properties": {"color": {"solid": {"color": lit("#F5F5F3")}}, "transparency": lit(0)}}]}}
+    if p.no_filter:  # slicer -> visual pairs where the slicer must not filter
+        pj["visualInteractions"] = [{"source": a["name"], "target": b["name"], "type": "NoFilter"} for a, b in p.no_filter]
+    json.dump(pj, open(os.path.join(d, "page.json"), "w"), indent=2)
     for v in p.visuals:
         vd = os.path.join(d, "visuals", v["name"])
         os.makedirs(vd)
@@ -347,13 +364,37 @@ rep["resourcePackages"] = [r for r in rep.get("resourcePackages", []) if r["name
     [{"name": "RegisteredResources", "type": "RegisteredResources", "items": [{"name": "HiH_theme.json", "path": "HiH_theme.json", "type": "CustomTheme"}]}]
 json.dump(rep, open(os.path.join(DEF, "report.json"), "w"), indent=2)
 
-# ====================================================================== extra measures
-EXTRA = {
-    "Attention Flag": 'IF ( [Status Code] IN { "off_track", "at_risk" }, 1 )',
+# ====================================================================== model: measures
+ATT = '{ "off_track", "at_risk" }'
+UNITS = ('VAR p = [Selected Period] VAR l = [Selected Landscape] RETURN COUNTROWS ( FILTER ( Progress, Progress[period] = p && {cond} '
+         '&& IF ( l = "ALL", Progress[landscape] = "ALL" || RELATED ( Indicators[scope] ) = "split", Progress[landscape] = l ) ) ) + 0')
+NOT_Y1 = 'Entries[source] <> "Year 1 report"'
+MEASURES = {
+    # status counts follow the Landscape slicer (All = combined indicators + split indicators per landscape)
+    "Units On Track": UNITS.format(cond='Progress[status] IN { "on_track", "target_met" }'),
+    "Units At Risk": UNITS.format(cond='Progress[status] = "at_risk"'),
+    "Units Off Track": UNITS.format(cond='Progress[status] = "off_track"'),
+    # under All, a split indicator needs attention if Mau or Tsavo is off track / at risk
+    "Attention Flag": ('VAR p = [Selected Period] VAR l = [Selected Landscape] VAR isSplit = SELECTEDVALUE ( Indicators[scope] ) = "split" '
+                       'RETURN IF ( l = "ALL" && isSplit, IF ( CALCULATE ( COUNTROWS ( Progress ), Progress[period] = p, '
+                       'Progress[landscape] IN { "MAU", "TSV" }, Progress[status] IN ' + ATT + ', REMOVEFILTERS ( Periods ) ) > 0, 1 ), '
+                       'IF ( [Status Code] IN ' + ATT + ', 1 ) )'),
+    "Attention Status": ('VAR l = [Selected Landscape] RETURN IF ( l = "ALL" && SELECTEDVALUE ( Indicators[scope] ) = "split", '
+                         '"Mau: " & COALESCE ( [Mau Status], "-" ) & " / Tsavo: " & COALESCE ( [Tsavo Status], "-" ), [Status] )'),
+    # entries: landscape-aware, and MoV share without the Year 1 report rows
+    "Reported In Quarter": 'VAR l = [Selected Landscape] RETURN IF ( l = "ALL", SUM ( Entries[value] ), CALCULATE ( SUM ( Entries[value] ), Entries[landscape] = l ) )',
+    "Entry In Landscape": 'VAR l = [Selected Landscape] RETURN IF ( l = "ALL" || SELECTEDVALUE ( Entries[landscape] ) = l, 1 )',
+    "MoV Linked Share": f'DIVIDE ( CALCULATE ( COUNTROWS ( Entries ), Entries[mov_link] <> "", {NOT_Y1} ), CALCULATE ( COUNTROWS ( Entries ), {NOT_Y1} ) )',
+    "Issues Flagged": 'SUM ( Reporting[issues] )',
+    # people: Year 1 opening balance has no women/men split, keep it apart from Year 2 'not split'
+    "Year 1 No Split": ('VAR p = [Selected Period] VAR ps = CALCULATE ( MAX ( Periods[sort] ), Periods[period] = p, REMOVEFILTERS ( Periods ) ) '
+                        'RETURN IF ( [Selected Landscape] = "ALL", CALCULATE ( SUM ( Entries[value] ) - SUM ( Entries[women] ) - SUM ( Entries[men] ), '
+                        'Entries[source] = "Year 1 report", Periods[sort] <= ps, REMOVEFILTERS ( Periods ) ) )'),
     "Participants": 'VAR p = [Selected Period] VAR l = [Selected Landscape] RETURN CALCULATE ( MAX ( Progress[entries_value] ), Progress[period] = p, Progress[landscape] = l, REMOVEFILTERS ( Periods ) )',
-    "Not Split": 'VAR t = [Participants] RETURN IF ( ISBLANK ( t ), BLANK (), MAX ( 0, t - [Women] - [Men] ) )',
+    "Not Split": 'VAR t = [Participants] RETURN IF ( ISBLANK ( t ), BLANK (), MAX ( 0, t - [Women] - [Men] - [Year 1 No Split] ) )',
     "Youth Share": 'DIVIDE ( [Youth], [Participants] )',
-    "Result By Landscape": 'VAR p = [Selected Period] RETURN CALCULATE ( MAX ( Progress[entries_value] ), Progress[period] = p, REMOVEFILTERS ( Periods ) )',
+    # landscape chart: verified value (database wins), so O2.3-1 shows
+    "Result By Landscape": 'VAR p = [Selected Period] RETURN CALCULATE ( MAX ( Progress[value] ), Progress[period] = p, REMOVEFILTERS ( Periods ) )',
     "Mau Value": 'VAR p = [Selected Period] RETURN CALCULATE ( MAX ( Progress[value] ), Progress[period] = p, Progress[landscape] = "MAU", REMOVEFILTERS ( Periods ) )',
     "Tsavo Value": 'VAR p = [Selected Period] RETURN CALCULATE ( MAX ( Progress[value] ), Progress[period] = p, Progress[landscape] = "TSV", REMOVEFILTERS ( Periods ) )',
     "Mau Status": 'VAR p = [Selected Period] RETURN CALCULATE ( SELECTEDVALUE ( Progress[status_label] ), Progress[period] = p, Progress[landscape] = "MAU", REMOVEFILTERS ( Periods ) )',
@@ -363,13 +404,105 @@ EXTRA = {
     "Trend Result": 'VAR l = [Selected Landscape] RETURN CALCULATE ( MAX ( Progress[value] ), Progress[landscape] = l )',
     "Trend Plan": 'VAR l = [Selected Landscape] RETURN CALCULATE ( MAX ( Progress[expected] ), Progress[landscape] = l )',
 }
-FMT = {"Youth Share": "0%", "Participants": "#,0", "Not Split": "#,0", "Result By Landscape": "#,0.##", "Mau Value": "#,0.##",
-       "Tsavo Value": "#,0.##", "Entries Reported": "0", "Entries With MoV": "0", "Trend Result": "#,0.##", "Trend Plan": "#,0.##"}
+FMT = {"Youth Share": "0%", "Participants": "#,0", "Not Split": "#,0", "Year 1 No Split": "#,0", "Result By Landscape": "#,0.##",
+       "Mau Value": "#,0.##", "Tsavo Value": "#,0.##", "Entries Reported": "0", "Entries With MoV": "0", "Issues Flagged": "0",
+       "Trend Result": "#,0.##", "Trend Plan": "#,0.##", "Units On Track": "0", "Units At Risk": "0", "Units Off Track": "0",
+       "Reported In Quarter": "#,0.##", "MoV Linked Share": "0%"}
+
+
+def set_measures(text, ind):
+    """Replace or add every measure in MEASURES inside the 'HiH Measures' table text (ind = measure indentation)."""
+    for name, expr in MEASURES.items():
+        names = f"'{re.escape(name)}'" + ("|" + re.escape(name) if re.fullmatch(r"\w+", name) else "")
+        text = re.sub(rf"\n{ind}measure (?:{names}) = .*?(?=\n{ind}(?:measure|column|partition|annotation)\b|\n\S|\Z)", "", text, flags=re.S)
+        block = f"{ind}measure '{name}' = {expr}\n" + (f"{ind}\tformatString: {FMT[name]}\n" if name in FMT else "") + "\n"
+        k = text.index(f"\n{ind}column Dummy")
+        text = text[:k + 1] + block + text[k + 1:]
+    return text
+
+
+# ====================================================================== model: Partners table (one slicer for Reporting, Entries, DataChecks)
+PARTNERS_M = """let
+    E = Table.SelectColumns(Entries, {"partner"}),
+    R = Table.SelectColumns(Reporting, {"partner"}),
+    D = Table.SelectColumns(DataChecks, {"partner"}),
+    All = Table.Distinct(Table.Combine({E, R, D}), {"partner", Comparer.OrdinalIgnoreCase}),
+    NoBlank = Table.SelectRows(All, each [partner] <> null and [partner] <> ""),
+    Flag = Table.AddColumn(NoBlank, "is_partner", each if Text.StartsWith([partner], "Year 1") then "N" else "Y", type text)
+in
+    Flag"""
+REL_TABLES = ("Entries", "Reporting", "DataChecks")
+
+
+def partners_table(ind):
+    i2, i3, i4 = ind + "\t", ind + "\t\t", ind + "\t\t\t"
+    m = "\n".join(i4 + line for line in PARTNERS_M.splitlines())
+    return (f"{ind}table Partners\n\n"
+            f"{i2}column partner\n{i3}dataType: string\n{i3}summarizeBy: none\n{i3}sourceColumn: partner\n\n"
+            f"{i2}column is_partner\n{i3}dataType: string\n{i3}isHidden\n{i3}summarizeBy: none\n{i3}sourceColumn: is_partner\n\n"
+            f"{i2}partition Partners = m\n{i3}mode: import\n{i3}source =\n{m}\n\n")
+
+
+def partner_rels(ind):
+    return "".join(f"{ind}relationship rel_{t}_Partners\n{ind}\tfromColumn: {t}.partner\n{ind}\ttoColumn: Partners.partner\n\n" for t in REL_TABLES)
+
+
+def read(p):
+    return open(p, encoding="utf-8").read()
+
+
+def write(p, t):
+    open(p, "w", encoding="utf-8").write(t)
+
+
+def move_aside(path):
+    bin_ = os.path.join(HERE, "_to_delete")
+    os.makedirs(bin_, exist_ok=True)
+    dest, k = os.path.join(bin_, os.path.basename(path)), 1
+    while os.path.exists(dest):
+        dest, k = os.path.join(bin_, f"{os.path.basename(path)}_{k}"), k + 1
+    os.rename(path, dest)
+
+
+# --- live project model
 tp = os.path.join(MODEL, "tables", f"{M}.tmdl")
-t = open(tp, encoding="utf-8").read()
-for name, expr in EXTRA.items():
-    t = re.sub(r"\n\tmeasure '" + re.escape(name) + r"' = .*?(?=\n\t(?:measure|column|partition|annotation)\b)", "", t, flags=re.S)
-    block = f"\tmeasure '{name}' = {expr}\n" + (f"\t\tformatString: {FMT[name]}\n" if name in FMT else "") + "\n"
-    t = t.replace("\n\tcolumn ", "\n" + block + "\tcolumn ", 1)
-open(tp, "w", encoding="utf-8").write(t)
-print(f"{len(pages)} pages, {sum(len(p.visuals) for p in pages)} visuals, {len(EXTRA)} measures")
+write(tp, set_measures(read(tp), "\t"))
+if not os.path.exists(os.path.join(MODEL, "tables", "Partners.tmdl")):
+    write(os.path.join(MODEL, "tables", "Partners.tmdl"), partners_table(""))
+mp, rp = os.path.join(MODEL, "model.tmdl"), os.path.join(MODEL, "relationships.tmdl")
+mt, rt = read(mp), read(rp)
+if "ref table Partners" not in mt:
+    mt = mt.replace("ref table 'HiH Measures'", "ref table Partners\nref table 'HiH Measures'")
+if "rel_Entries_Partners" not in rt:
+    rt = rt.rstrip("\n") + "\n\n" + partner_rels("")
+# auto date/time off: Periods is already the calendar; drop the hidden LocalDateTable/DateTableTemplate tables
+mt = mt.replace("annotation __PBI_TimeIntelligenceEnabled = 1", "annotation __PBI_TimeIntelligenceEnabled = 0")
+mt = re.sub(r"ref table (?:LocalDateTable|DateTableTemplate)_[\w-]+\n", "", mt)
+rt = re.sub(r"relationship [\w-]+\n(?:\t[^\n]*\n)*?\ttoColumn: (?:LocalDateTable|DateTableTemplate)_[^\n]*\n\n?", "", rt)
+write(mp, mt)
+write(rp, rt)
+for f in os.listdir(os.path.join(MODEL, "tables")):
+    if f.startswith(("LocalDateTable_", "DateTableTemplate_")):
+        move_aside(os.path.join(MODEL, "tables", f))
+pp = os.path.join(MODEL, "tables", "Periods.tmdl")
+write(pp, re.sub(r"\n\t\tvariation Variation\n(?:\t\t\t[^\n]*\n)+", "\n", read(pp)))
+
+# --- superseded snippets: hih_model.tmdl holds the whole model now
+for old in ("hih_measures.dax", "hih_queries.pq"):
+    if os.path.exists(os.path.join(HERE, old)):
+        move_aside(os.path.join(HERE, old))
+
+# --- paste script (hih_model.tmdl) kept in step with the project
+hp = os.path.join(HERE, "hih_model.tmdl")
+if os.path.exists(hp):
+    h = read(hp)
+    a = h.index("\ttable 'HiH Measures'")
+    b = h.index("\n\trelationship ", a)
+    h = h[:a] + set_measures(h[a:b], "\t\t") + h[b:]
+    if "\ttable Partners" not in h:
+        h = h.replace("\ttable 'HiH Measures'", partners_table("\t") + "\ttable 'HiH Measures'", 1)
+    if "rel_Entries_Partners" not in h:
+        h = h.rstrip("\n") + "\n\n" + partner_rels("\t")
+    write(hp, h)
+
+print(f"{len(pages)} pages, {sum(len(p.visuals) for p in pages)} visuals, {len(MEASURES)} measures set")
