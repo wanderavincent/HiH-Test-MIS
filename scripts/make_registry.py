@@ -172,7 +172,7 @@ def main():
     out = {"config": CONFIG, "indicators": R}
     with open(os.path.join(ROOT, "config", "registry.json"), "w", encoding="utf-8") as f:
         json.dump(out, f, indent=1, ensure_ascii=False)
-    path = os.path.join(ROOT, "data", "csv", "indicators.csv")
+    path = os.path.join(ROOT, "config", "registry.csv")   # human-readable copy of the registry
     with open(path, "w", newline="", encoding="utf-8") as f:
         w = csv.writer(f)
         w.writerow(["indicator_code", "level", "indicator", "unit", "calc", "direction", "scope", "people_disaggregated",

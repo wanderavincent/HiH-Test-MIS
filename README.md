@@ -26,6 +26,17 @@ WWF MEL ──► HiH project database (MEL/Database/HiH_Project_Database_*.xlsx
 
 If you move the database, edit one line in `config/sources.json`. `*` in a path picks the newest matching file.
 
+## Which file owns what
+| Field | Source of truth |
+|---|---|
+| Verified cumulative totals, MEL status, notes, baseline/target wording | HiH project database, Indicator Summary |
+| Survey levels (BNS, NRGT, IMET, FCS, GIS, welfare, % women/youth) | Database Indicator Summary text, e.g. `MAU: 41% / TSV: 20%`, `F 27% / Y 29% / IP 0%`, `53% (2023)` |
+| Crime incidents (SO2-2) | Database Incidents sheet: crime records only; Mau = # trees felled, Tsavo = # incidents |
+| Activities per quarter, partner, landscape, women/men/youth/IP, MoV links | Quarterly trackers |
+| Direction, landscapes, numeric baselines/targets, partner allocation, status thresholds | `scripts/make_registry.py` → `config/registry.json` |
+
+When the two disagree the database value is shown and the gap is listed on the Data quality tab, so fix the file that is wrong.
+
 ## Tabs
 Overview · Indicator table (IPTT, with an Excel download) · Mau and Tsavo · Women, men and youth · Partners (reporting record, contribution, one-page partner summary) · Data quality · Quarterly report (printable) · About.
 

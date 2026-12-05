@@ -13,8 +13,9 @@ Mapping file (config/kobo_mapping.json) is a list of rules. One rule turns one f
   {
     "form_uid": "aXXXXXXXXXXXXXXXXXXXXX",
     "indicator_code": "O1.1-2",
-    "partner": "KWCA/TTWCA",
-    "aggregate": "count" | "sum",                # count submissions, or add up a numeric field
+    "partner": "KWCA",                           # one of: WWF, KWCA, TTWCA, Rhino Ark, CIFOR-ICRAF
+    "aggregate": "count" | "sum" | "mean",       # count submissions, add up a numeric field, or average it
+                                                 # (indicators reported as a level, e.g. %, are always averaged)
     "field": "participants_total",               # for "sum"
     "date_field": "training_date",               # default: _submission_time
     "landscape_field": "landscape",              # answer values mapped below
@@ -126,10 +127,17 @@ def run():
             if ls is None:
                 continue
             key = (date_to_q(d), ls)
-            a = agg.setdefault(key, dict(total=0.0, f=0.0, m=0.0, y=0.0, has_f=False, has_m=False, has_y=False))
+            a = agg.setdefault(key, dict(total=0.0, n=0, vals=[], f=0.0, m=0.0, y=0.0, has_f=False, has_m=False, has_y=False))
             latest[key] = max(latest.get(key, ""), str(r.get("_submission_time", ""))[:10])
-            inc = 1.0 if rule.get("aggregate", "count") == "count" else (num(field(r, rule.get("field", ""))) or 0.0)
+            if rule.get("aggregate", "count") == "count":
+                inc = 1.0
+            else:
+                inc = num(field(r, rule.get("field", "")))
+                if inc is None:
+                    continue   # a blank answer is not a zero
             a["total"] += inc
+            a["n"] += 1
+            a["vals"].append(inc)
             for tag, fld in (("f", "female_field"), ("m", "male_field"), ("y", "youth_field")):
                 if rule.get(fld):
                     v = num(field(r, rule[fld]))
@@ -137,9 +145,12 @@ def run():
                         a[tag] += v
                         a["has_" + tag] = True
         for (per, ls), a in sorted(agg.items()):
+            if not a["n"]:
+                continue
+            level = INDS[code]["calc"] == "latest" or rule.get("aggregate") == "mean"
             out_rows.append(dict(period=per, indicator_code=code, partner=rule.get("partner", "WWF"), landscape=ls,
-                                 description=f"Kobo form {uid} ({len(recs)} submissions)", site="", start_date="",
-                                 end_date=latest[(per, ls)], value=a["total"], women=a["f"] if a["has_f"] else "",
+                                 description=f"Kobo form {uid} ({a['n']} submissions in the quarter)", site="", start_date="",
+                                 end_date=latest[(per, ls)], value=round(sum(a["vals"]) / a["n"], 4) if level else a["total"], women=a["f"] if a["has_f"] else "",
                                  men=a["m"] if a["has_m"] else "", youth=a["y"] if a["has_y"] else "", ip="",
                                  status="Completed", mov_type="Kobo submissions", mov_link=f"{SERVER}/#/forms/{uid}/data/table",
                                  remarks="", source="kobo", source_file="", is_demo="N"))

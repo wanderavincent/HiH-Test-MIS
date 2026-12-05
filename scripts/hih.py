@@ -196,3 +196,33 @@ def landscape_numbers(text):
         if m and ls not in out:
             out[ls] = float(m.group(1).replace(",", ""))
     return out
+
+
+def level_text(text):
+    """Read a level value from database text.
+    'MAU: 41% / TSV: 20%' -> {'MAU': 41, 'TSV': 20}; 'TSV: 26% / MAU: n/r' -> {'TSV': 26, 'not_reported': ['MAU']};
+    'F 27% / Y 29% / IP 0%' -> {'ALL': 27, 'women': 27, 'youth': 29, 'ip': 0}; '53% (2023)' -> {'ALL': 53, 'year': '2023'}."""
+    out = {}
+    if text is None or text == "":
+        return out
+    if isinstance(text, (int, float)):
+        return {"ALL": float(text)}
+    t = str(text)
+    out.update(landscape_numbers(t))
+    nr = [ls for key, ls in (("MAU", "MAU"), ("Mau", "MAU"), ("TSV", "TSV"), ("Tsavo", "TSV"))
+          if re.search(key + r"\s*[:=]\s*(n/?r|not reported|tbd|–|-)\b", t, re.I)]
+    if nr:
+        out["not_reported"] = sorted(set(nr))
+    for key, name in (("F", "women"), ("Y", "youth"), ("IP", "ip")):
+        m = re.search(r"(?<![A-Za-z])" + key + r"\s*[:=]?\s*(\d+\.?\d*)\s*%", t)
+        if m:
+            out[name] = float(m.group(1))
+    if "women" in out and "MAU" not in out and "TSV" not in out:
+        out["ALL"] = out["women"]
+    if not any(k in out for k in ("MAU", "TSV", "ALL")):
+        m = re.match(r"\s*(-?\d[\d,]*\.?\d*)\s*%?\s*(?:\((\d{4})\))?\s*$", t)
+        if m:
+            out["ALL"] = float(m.group(1).replace(",", ""))
+            if m.group(2):
+                out["year"] = m.group(2)
+    return out
