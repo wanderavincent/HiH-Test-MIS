@@ -1,0 +1,567 @@
+createOrReplace
+
+	expression CsvFolder = "D:\Work\Harmony in Habitat\MEL\MIS\data\csv\" meta [IsParameterQuery=true, Type="Text", IsParameterQueryRequired=true]
+
+	table Indicators
+
+		column 'indicator_code'
+			dataType: string
+			sourceColumn: indicator_code
+
+		column 'logframe_ref'
+			dataType: string
+			sourceColumn: logframe_ref
+
+		column 'level'
+			dataType: string
+			sourceColumn: level
+
+		column 'indicator'
+			dataType: string
+			sourceColumn: indicator
+
+		column 'unit'
+			dataType: string
+			sourceColumn: unit
+
+		column 'calc'
+			dataType: string
+			sourceColumn: calc
+
+		column 'direction'
+			dataType: string
+			sourceColumn: direction
+
+		column 'scope'
+			dataType: string
+			sourceColumn: scope
+
+		column 'people'
+			dataType: string
+			sourceColumn: people
+
+		column 'frequency'
+			dataType: string
+			sourceColumn: frequency
+
+		column 'partners'
+			dataType: string
+			sourceColumn: partners
+
+		column 'landscapes'
+			dataType: string
+			sourceColumn: landscapes
+
+		column 'baseline_text'
+			dataType: string
+			sourceColumn: baseline_text
+
+		column 'milestone_text'
+			dataType: string
+			sourceColumn: milestone_text
+
+		column 'target_text'
+			dataType: string
+			sourceColumn: target_text
+
+		column 'mel_status'
+			dataType: string
+			sourceColumn: mel_status
+
+		column 'mel_notes'
+			dataType: string
+			sourceColumn: mel_notes
+
+		column 'mov'
+			dataType: string
+			sourceColumn: mov
+
+		partition Indicators = m
+			mode: import
+			source =
+				let
+				    Source = Csv.Document(File.Contents(CsvFolder & "indicators.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Typed = Table.TransformColumnTypes(Promoted, {{"indicator_code", type text}, {"logframe_ref", type text}, {"level", type text}, {"indicator", type text}, {"unit", type text}, {"calc", type text}, {"direction", type text}, {"scope", type text}, {"people", type text}, {"frequency", type text}, {"partners", type text}, {"landscapes", type text}, {"baseline_text", type text}, {"milestone_text", type text}, {"target_text", type text}, {"mel_status", type text}, {"mel_notes", type text}, {"mov", type text}}, "en-US")
+				in
+				    Typed
+
+	table Periods
+
+		column 'period'
+			dataType: string
+			sourceColumn: period
+
+		column 'label'
+			dataType: string
+			sourceColumn: label
+			sortByColumn: sort
+
+		column 'short'
+			dataType: string
+			sourceColumn: short
+			sortByColumn: sort
+
+		column 'start'
+			dataType: dateTime
+			formatString: yyyy-mm-dd
+			sourceColumn: start
+
+		column 'end'
+			dataType: dateTime
+			formatString: yyyy-mm-dd
+			sourceColumn: end
+
+		column 'sort'
+			dataType: int64
+			sourceColumn: sort
+
+		partition Periods = m
+			mode: import
+			source =
+				let
+				    Source = Csv.Document(File.Contents(CsvFolder & "periods.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Typed = Table.TransformColumnTypes(Promoted, {{"period", type text}, {"label", type text}, {"short", type text}, {"start", type date}, {"end", type date}, {"sort", Int64.Type}}, "en-US")
+				in
+				    Typed
+
+	table Progress
+
+		column 'indicator_code'
+			dataType: string
+			sourceColumn: indicator_code
+
+		column 'period'
+			dataType: string
+			sourceColumn: period
+
+		column 'landscape'
+			dataType: string
+			sourceColumn: landscape
+
+		column 'value'
+			dataType: double
+			summarizeBy: sum
+			sourceColumn: value
+
+		column 'entries_value'
+			dataType: double
+			summarizeBy: sum
+			sourceColumn: entries_value
+
+		column 'verified'
+			dataType: string
+			sourceColumn: verified
+
+		column 'women'
+			dataType: double
+			summarizeBy: sum
+			sourceColumn: women
+
+		column 'men'
+			dataType: double
+			summarizeBy: sum
+			sourceColumn: men
+
+		column 'youth'
+			dataType: double
+			summarizeBy: sum
+			sourceColumn: youth
+
+		column 'ip'
+			dataType: double
+			summarizeBy: sum
+			sourceColumn: ip
+
+		column 'sex_coverage'
+			dataType: double
+			formatString: 0%
+			summarizeBy: sum
+			sourceColumn: sex_coverage
+
+		column 'youth_coverage'
+			dataType: double
+			formatString: 0%
+			summarizeBy: sum
+			sourceColumn: youth_coverage
+
+		column 'baseline'
+			dataType: double
+			summarizeBy: sum
+			sourceColumn: baseline
+
+		column 'expected'
+			dataType: double
+			summarizeBy: sum
+			sourceColumn: expected
+
+		column 'target2026'
+			dataType: double
+			summarizeBy: sum
+			sourceColumn: target2026
+
+		column 'milestone_2027'
+			dataType: double
+			summarizeBy: sum
+			sourceColumn: milestone_2027
+
+		column 'target_2030'
+			dataType: double
+			summarizeBy: sum
+			sourceColumn: target_2030
+
+		column 'pct_of_target'
+			dataType: double
+			formatString: 0%
+			summarizeBy: sum
+			sourceColumn: pct_of_target
+
+		column 'ratio_to_expected'
+			dataType: double
+			formatString: 0.00
+			summarizeBy: sum
+			sourceColumn: ratio_to_expected
+
+		column 'obs_period'
+			dataType: string
+			sourceColumn: obs_period
+
+		column 'status'
+			dataType: string
+			sourceColumn: status
+
+		column 'status_label'
+			dataType: string
+			sourceColumn: status_label
+
+		column 'note'
+			dataType: string
+			sourceColumn: note
+
+		partition Progress = m
+			mode: import
+			source =
+				let
+				    Source = Csv.Document(File.Contents(CsvFolder & "progress.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Typed = Table.TransformColumnTypes(Promoted, {{"indicator_code", type text}, {"period", type text}, {"landscape", type text}, {"value", type number}, {"entries_value", type number}, {"verified", type text}, {"women", type number}, {"men", type number}, {"youth", type number}, {"ip", type number}, {"sex_coverage", type number}, {"youth_coverage", type number}, {"baseline", type number}, {"expected", type number}, {"target2026", type number}, {"milestone_2027", type number}, {"target_2030", type number}, {"pct_of_target", type number}, {"ratio_to_expected", type number}, {"obs_period", type text}, {"status", type text}, {"status_label", type text}, {"note", type text}}, "en-US")
+				in
+				    Typed
+
+	table Entries
+
+		column 'entry_id'
+			dataType: int64
+			sourceColumn: entry_id
+
+		column 'period'
+			dataType: string
+			sourceColumn: period
+
+		column 'indicator_code'
+			dataType: string
+			sourceColumn: indicator_code
+
+		column 'partner'
+			dataType: string
+			sourceColumn: partner
+
+		column 'landscape'
+			dataType: string
+			sourceColumn: landscape
+
+		column 'description'
+			dataType: string
+			sourceColumn: description
+
+		column 'site'
+			dataType: string
+			sourceColumn: site
+
+		column 'start_date'
+			dataType: string
+			sourceColumn: start_date
+
+		column 'end_date'
+			dataType: string
+			sourceColumn: end_date
+
+		column 'value'
+			dataType: double
+			summarizeBy: sum
+			sourceColumn: value
+
+		column 'women'
+			dataType: double
+			summarizeBy: sum
+			sourceColumn: women
+
+		column 'men'
+			dataType: double
+			summarizeBy: sum
+			sourceColumn: men
+
+		column 'youth'
+			dataType: double
+			summarizeBy: sum
+			sourceColumn: youth
+
+		column 'ip'
+			dataType: double
+			summarizeBy: sum
+			sourceColumn: ip
+
+		column 'status'
+			dataType: string
+			sourceColumn: status
+
+		column 'mov_type'
+			dataType: string
+			sourceColumn: mov_type
+
+		column 'mov_link'
+			dataType: string
+			sourceColumn: mov_link
+
+		column 'remarks'
+			dataType: string
+			sourceColumn: remarks
+
+		column 'source'
+			dataType: string
+			sourceColumn: source
+
+		column 'source_file'
+			dataType: string
+			sourceColumn: source_file
+
+		column 'is_demo'
+			dataType: string
+			sourceColumn: is_demo
+
+		column 'checks'
+			dataType: string
+			sourceColumn: checks
+
+		partition Entries = m
+			mode: import
+			source =
+				let
+				    Source = Csv.Document(File.Contents(CsvFolder & "entries.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Typed = Table.TransformColumnTypes(Promoted, {{"entry_id", Int64.Type}, {"period", type text}, {"indicator_code", type text}, {"partner", type text}, {"landscape", type text}, {"description", type text}, {"site", type text}, {"start_date", type text}, {"end_date", type text}, {"value", type number}, {"women", type number}, {"men", type number}, {"youth", type number}, {"ip", type number}, {"status", type text}, {"mov_type", type text}, {"mov_link", type text}, {"remarks", type text}, {"source", type text}, {"source_file", type text}, {"is_demo", type text}, {"checks", type text}}, "en-US")
+				in
+				    Typed
+
+	table Reporting
+
+		column 'partner'
+			dataType: string
+			sourceColumn: partner
+
+		column 'period'
+			dataType: string
+			sourceColumn: period
+
+		column 'entries'
+			dataType: int64
+			summarizeBy: sum
+			sourceColumn: entries
+
+		column 'indicator_entries'
+			dataType: int64
+			summarizeBy: sum
+			sourceColumn: indicator_entries
+
+		column 'with_value'
+			dataType: int64
+			summarizeBy: sum
+			sourceColumn: with_value
+
+		column 'with_mov'
+			dataType: int64
+			summarizeBy: sum
+			sourceColumn: with_mov
+
+		column 'issues'
+			dataType: int64
+			summarizeBy: sum
+			sourceColumn: issues
+
+		column 'status'
+			dataType: string
+			sourceColumn: status
+
+		partition Reporting = m
+			mode: import
+			source =
+				let
+				    Source = Csv.Document(File.Contents(CsvFolder & "reporting.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Typed = Table.TransformColumnTypes(Promoted, {{"partner", type text}, {"period", type text}, {"entries", Int64.Type}, {"indicator_entries", Int64.Type}, {"with_value", Int64.Type}, {"with_mov", Int64.Type}, {"issues", Int64.Type}, {"status", type text}}, "en-US")
+				in
+				    Typed
+
+	table DataChecks
+
+		column 'kind'
+			dataType: string
+			sourceColumn: kind
+
+		column 'partner'
+			dataType: string
+			sourceColumn: partner
+
+		column 'period'
+			dataType: string
+			sourceColumn: period
+
+		column 'indicator_code'
+			dataType: string
+			sourceColumn: indicator_code
+
+		column 'item'
+			dataType: string
+			sourceColumn: item
+
+		column 'issue'
+			dataType: string
+			sourceColumn: issue
+
+		partition DataChecks = m
+			mode: import
+			source =
+				let
+				    Source = Csv.Document(File.Contents(CsvFolder & "data_checks.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Typed = Table.TransformColumnTypes(Promoted, {{"kind", type text}, {"partner", type text}, {"period", type text}, {"indicator_code", type text}, {"item", type text}, {"issue", type text}}, "en-US")
+				in
+				    Typed
+
+	table LandscapeSel
+
+		column code
+			dataType: string
+			sourceColumn: [code]
+
+		column Landscape
+			dataType: string
+			sourceColumn: [Landscape]
+			sortByColumn: order
+
+		column order
+			dataType: int64
+			sourceColumn: [order]
+
+		partition LandscapeSel = calculated
+			mode: import
+			source = DATATABLE("code", STRING, "Landscape", STRING, "order", INTEGER, {{"ALL", "All landscapes", 1}, {"MAU", "Mau", 2}, {"TSV", "Tsavo", 3}})
+
+	table 'HiH Measures'
+
+		measure 'Selected Period' = VAR s = SELECTEDVALUE ( Periods[period] ) RETURN IF ( ISBLANK ( s ), CALCULATE ( MAX ( Periods[period] ), ALL ( Periods ) ), s )
+
+		measure 'Selected Landscape' = SELECTEDVALUE ( LandscapeSel[code], "ALL" )
+
+		measure 'Result' = VAR p = [Selected Period] VAR l = [Selected Landscape] RETURN CALCULATE ( MAX ( Progress[value] ), Progress[period] = p, Progress[landscape] = l, REMOVEFILTERS ( Periods ) )
+			formatString: #,0.##
+
+		measure 'Plan Now' = VAR p = [Selected Period] VAR l = [Selected Landscape] RETURN CALCULATE ( MAX ( Progress[expected] ), Progress[period] = p, Progress[landscape] = l, REMOVEFILTERS ( Periods ) )
+			formatString: #,0.##
+
+		measure 'Target 2026' = VAR p = [Selected Period] VAR l = [Selected Landscape] RETURN CALCULATE ( MAX ( Progress[target2026] ), Progress[period] = p, Progress[landscape] = l, REMOVEFILTERS ( Periods ) )
+			formatString: #,0.##
+
+		measure 'Milestone 2027' = VAR p = [Selected Period] VAR l = [Selected Landscape] RETURN CALCULATE ( MAX ( Progress[milestone_2027] ), Progress[period] = p, Progress[landscape] = l, REMOVEFILTERS ( Periods ) )
+			formatString: #,0.##
+
+		measure 'Target 2030' = VAR p = [Selected Period] VAR l = [Selected Landscape] RETURN CALCULATE ( MAX ( Progress[target_2030] ), Progress[period] = p, Progress[landscape] = l, REMOVEFILTERS ( Periods ) )
+			formatString: #,0.##
+
+		measure 'Progress To Target' = VAR p = [Selected Period] VAR l = [Selected Landscape] VAR v = CALCULATE ( MAX ( Progress[pct_of_target] ), Progress[period] = p, Progress[landscape] = l, REMOVEFILTERS ( Periods ) ) RETURN IF ( ISBLANK ( v ), BLANK (), MAX ( 0, v ) )
+			formatString: 0%
+
+		measure 'Status' = VAR p = [Selected Period] VAR l = [Selected Landscape] RETURN CALCULATE ( SELECTEDVALUE ( Progress[status_label] ), Progress[period] = p, Progress[landscape] = l, REMOVEFILTERS ( Periods ) )
+
+		measure 'Status Code' = VAR p = [Selected Period] VAR l = [Selected Landscape] RETURN CALCULATE ( SELECTEDVALUE ( Progress[status] ), Progress[period] = p, Progress[landscape] = l, REMOVEFILTERS ( Periods ) )
+
+		measure 'Note' = VAR p = [Selected Period] VAR l = [Selected Landscape] RETURN CALCULATE ( SELECTEDVALUE ( Progress[note] ), Progress[period] = p, Progress[landscape] = l, REMOVEFILTERS ( Periods ) )
+
+		measure 'Women' = VAR p = [Selected Period] VAR l = [Selected Landscape] RETURN CALCULATE ( MAX ( Progress[women] ), Progress[period] = p, Progress[landscape] = l, REMOVEFILTERS ( Periods ) )
+			formatString: #,0
+
+		measure 'Men' = VAR p = [Selected Period] VAR l = [Selected Landscape] RETURN CALCULATE ( MAX ( Progress[men] ), Progress[period] = p, Progress[landscape] = l, REMOVEFILTERS ( Periods ) )
+			formatString: #,0
+
+		measure 'Youth' = VAR p = [Selected Period] VAR l = [Selected Landscape] RETURN CALCULATE ( MAX ( Progress[youth] ), Progress[period] = p, Progress[landscape] = l, REMOVEFILTERS ( Periods ) )
+			formatString: #,0
+
+		measure 'Sex Split Coverage' = VAR p = [Selected Period] VAR l = [Selected Landscape] RETURN CALCULATE ( MAX ( Progress[sex_coverage] ), Progress[period] = p, Progress[landscape] = l, REMOVEFILTERS ( Periods ) )
+			formatString: 0%
+
+		measure 'Women Share' = DIVIDE ( [Women], [Women] + [Men] )
+			formatString: 0%
+
+		measure 'Status Colour' = SWITCH ( [Status Code], "target_met", "#007932", "on_track", "#007932", "at_risk", "#F5D200", "off_track", "#DA1D52", "#C4BC8E" )
+
+		measure 'Units On Track' = VAR p = [Selected Period] RETURN COUNTROWS ( FILTER ( Progress, Progress[period] = p && Progress[status] IN { "on_track", "target_met" } && ( Progress[landscape] = "ALL" || RELATED ( Indicators[scope] ) = "split" ) ) ) + 0
+			formatString: 0
+
+		measure 'Units At Risk' = VAR p = [Selected Period] RETURN COUNTROWS ( FILTER ( Progress, Progress[period] = p && Progress[status] = "at_risk" && ( Progress[landscape] = "ALL" || RELATED ( Indicators[scope] ) = "split" ) ) ) + 0
+			formatString: 0
+
+		measure 'Units Off Track' = VAR p = [Selected Period] RETURN COUNTROWS ( FILTER ( Progress, Progress[period] = p && Progress[status] = "off_track" && ( Progress[landscape] = "ALL" || RELATED ( Indicators[scope] ) = "split" ) ) ) + 0
+			formatString: 0
+
+		measure 'Units Assessed' = [Units On Track] + [Units At Risk] + [Units Off Track]
+			formatString: 0
+
+		measure 'Reported In Quarter' = SUM ( Entries[value] )
+			formatString: #,0.##
+
+		measure 'Entries Count' = COUNTROWS ( Entries )
+			formatString: 0
+
+		measure 'MoV Linked Share' = DIVIDE ( CALCULATE ( COUNTROWS ( Entries ), Entries[mov_link] <> "" ), COUNTROWS ( Entries ) )
+			formatString: 0%
+
+		measure 'Partners Reported' = VAR p = [Selected Period] RETURN CALCULATE ( DISTINCTCOUNT ( Reporting[partner] ), Reporting[entries] > 0, Reporting[period] = p, REMOVEFILTERS ( Periods ) )
+			formatString: 0
+
+		measure 'Open Checks' = COUNTROWS ( DataChecks )
+			formatString: 0
+
+		column Dummy
+			dataType: string
+			isHidden
+			sourceColumn: [Dummy]
+
+		partition 'HiH Measures' = calculated
+			mode: import
+			source = ROW("Dummy", "")
+
+	relationship rel_Progress_Indicators
+		fromColumn: Progress.indicator_code
+		toColumn: Indicators.indicator_code
+
+	relationship rel_Entries_Indicators
+		fromColumn: Entries.indicator_code
+		toColumn: Indicators.indicator_code
+
+	relationship rel_DataChecks_Indicators
+		fromColumn: DataChecks.indicator_code
+		toColumn: Indicators.indicator_code
+
+	relationship rel_Progress_Periods
+		fromColumn: Progress.period
+		toColumn: Periods.period
+
+	relationship rel_Entries_Periods
+		fromColumn: Entries.period
+		toColumn: Periods.period
+
+	relationship rel_Reporting_Periods
+		fromColumn: Reporting.period
+		toColumn: Periods.period
+
