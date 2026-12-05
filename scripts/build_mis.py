@@ -26,9 +26,11 @@ import json
 import os
 import sys
 
+import re
+
 import openpyxl
 
-from hih import (CFG, REG, ROOT, STATUS_LABEL, assess, landscape_numbers, p_end, p_index, p_label, p_start,
+from hih import (CFG, REG, ROOT, STATUS_LABEL, assess, level_text, p_end, p_from_index, p_index, p_label, p_start,
                  parse_period, periods_between, to_number)
 
 LS = {"MAU": "MAU", "TSV": "TSV", "SOK": "SOK", "MAU-MARA": "MAU", "TSAVO": "TSV", "ALL": "SOK"}
@@ -36,6 +38,9 @@ ENTRY_COLS = ["entry_id", "period", "indicator_code", "partner", "landscape", "d
               "end_date", "value", "women", "men", "youth", "ip", "status", "mov_type", "mov_link", "remarks",
               "source", "source_file", "is_demo"]
 YEAR1 = "Year 1 (opening balance)"
+LSN = {"MAU": "Mau", "TSV": "Tsavo", "SOK": "SOK-wide"}
+INCIDENT_SHEET = "Incidents (Crime & HWC)"
+INCIDENT_VALUE = {"MAU": "# trees felled", "TSV": "# incidents"}   # SO2-2 headline per landscape (logframe)
 
 
 # ============================================================ helpers
@@ -115,7 +120,37 @@ def read_database(path):
                                verified=str(s.cell(r, c_ver).value or "").strip().upper() == "Y" if c_ver else False,
                                has_mov=bool(s.cell(r, c_mov).value) if c_mov else False,
                                superseded="superseded" in remarks))
-    return summary, order, sheets
+    return summary, order, sheets, read_incidents(wb)
+
+
+def read_incidents(wb):
+    """SO2-2 rows from the database 'Incidents' sheet: Mau counts trees felled, Tsavo counts incidents."""
+    if INCIDENT_SHEET not in wb.sheetnames:
+        return []
+    s = wb[INCIDENT_SHEET]
+    hr, hm = header_map(s, {"id", "nr."})
+    if not hr:
+        return []
+    out = []
+    g = lambda r, *k: s.cell(r, col(hm, *k)).value if col(hm, *k) else None
+    for r in range(hr + 1, s.max_row + 1):
+        if not s.cell(r, 1).value or "SO2-2" not in str(g(r, "resp. indicator") or ""):
+            continue
+        if "superseded" in norm(g(r, "remarks")):
+            continue
+        if not norm(g(r, "record type")).startswith("crime"):
+            continue   # human-wildlife conflict is not part of SO2-2 (crime incidents)
+        ls = LS.get(str(g(r, "ecosystem") or "").strip().upper(), "SOK")
+        v = num(g(r, INCIDENT_VALUE.get(ls, "# incidents")))
+        raw = g(r, "reporting month")
+        out.append(dict(period=parse_period(raw), indicator_code="SO2-2", partner=str(g(r, "implementer") or ""),
+                        landscape=ls, description=" · ".join(str(x) for x in (g(r, "crime / hwc type"), g(r, "species"), g(r, "site / conserv")) if x),
+                        site=g(r, "site / conserv") or "", start_date="", end_date="", value=v, women=None, men=None, youth=None,
+                        ip=None, status="Completed", mov_type="", mov_link=g(r, "link to mov") or "", remarks=g(r, "remarks") or "",
+                        source="database (incidents)", source_file=INCIDENT_SHEET, is_demo="N",
+                        whole_year=bool(re.match(r"\s*Y\d\b(?!\s*-?\s*Q)", str(raw or ""))),
+                        no_count=v is None))
+    return out
 
 
 def read_tracker(path):
@@ -157,6 +192,8 @@ def read_tracker(path):
 # ============================================================ checks
 def entry_checks(e, known):
     out = []
+    if e.get("no_count"):
+        out.append("Crime record without the count the indicator uses (Mau: trees felled; Tsavo: # incidents)")
     v, w, m, y, ip = e["value"], e["women"], e["men"], e["youth"], e["ip"]
     if e["indicator_code"] not in known and e["indicator_code"] != "OTHER":
         out.append("Unknown indicator code")
@@ -170,7 +207,7 @@ def entry_checks(e, known):
         out.append("IP more than value")
     if str(e["status"]).lower() == "completed" and not e["mov_link"]:
         out.append("MoV link missing")
-    if v is None and str(e["status"]).lower() == "completed" and e["indicator_code"] != "OTHER":
+    if v is None and str(e["status"]).lower() == "completed" and e["indicator_code"] != "OTHER" and not e.get("no_count"):
         out.append("Completed but no value")
     return out
 
@@ -188,17 +225,30 @@ def main():
 
     # ---------------------------------------------------------------- registry (+ database wording)
     inds = {i["code"]: dict(i) for i in REG["indicators"]}
-    summary, order, db_sheets = ({}, [], [])
+    summary, order, db_sheets, db_incidents = ({}, [], [], [])
+    source_checks = []
     if db_path:
-        summary, order, db_sheets = read_database(db_path)
-        print(f"database: {os.path.relpath(db_path, ROOT)} ({len(summary)} indicators, {len(db_sheets)} records)")
-    entries, info = [], {}
-    for p in tr_paths:
+        summary, order, db_sheets, db_incidents = read_database(db_path)
+        print(f"database: {os.path.relpath(db_path, ROOT)} ({len(summary)} indicators, {len(db_sheets)} records, "
+              f"{len(db_incidents)} SO2-2 incident records)")
+    db_incident_codes = {"SO2-2"} if db_incidents else set()
+    entries, info, partner_files = [], {}, {}
+    for p in sorted(tr_paths, key=os.path.getmtime):   # oldest first, so the newest file's Indicators sheet wins
         e, i = read_tracker(p)
         entries += e
         for k, v in i.items():
-            info.setdefault(k, v)
+            old = info.get(k)
+            if old and (old.get("y1"), old.get("target2026")) != (v.get("y1"), v.get("target2026")):
+                source_checks.append(dict(kind="Source", partner="", period="", indicator_code=k,
+                                          item=f"{os.path.basename(p)} differs from an older tracker", issue="Year 1 value or 2026 target differs between trackers; newest used"))
+            info[k] = v
+        for pt in {x["partner"] for x in e}:
+            partner_files.setdefault(pt, []).append(os.path.basename(p))
         print(f"tracker:  {os.path.relpath(p, ROOT)} ({len(e)} entries)")
+    for pt, fs in partner_files.items():
+        if len(fs) > 1:
+            source_checks.append(dict(kind="Source", partner=pt, period="", indicator_code="", item=", ".join(fs),
+                                      issue="Partner appears in more than one tracker file (check for an old copy)"))
     if not db_path and not tr_paths and not include_demo:
         sys.exit("No database or tracker found. Check config/sources.json.")
     for code, ind in inds.items():
@@ -216,19 +266,23 @@ def main():
         ind["frequency"] = t.get("frequency") or ind.get("periodicity")
         ind["db_sheet"] = t.get("db_sheet")
         t26 = t.get("target2026") if t.get("target2026") is not None else to_number(s.get("target2026_text"))
+        b_all = (ind.get("baseline") or {}).get("all")
+        if t26 is not None and ind["calc"] == "sum" and ind["direction"] == "up" and b_all and t26 <= b_all:
+            t26 = b_all + t26   # written as 'new' items on top of the baseline (e.g. O2.2-1: 1 new team)
         ind["target2026"] = {"all": t26 if ind["scope"] != "split" else None, "MAU": None, "TSV": None}
         ind["y1"] = t.get("y1")
     codes = [c for c in order if c in inds] + [c for c in inds if c not in order]
 
-    # ---------------------------------------------------------------- entries (+ Year 1 opening balances, demo)
+    # ---------------------------------------------------------------- entries (+ Year 1 opening balances, database incidents, demo)
     for code in codes:
         y1 = inds[code].get("y1")
-        if y1 and inds[code]["calc"] != "latest":
+        if y1 and inds[code]["calc"] != "latest" and code not in db_incident_codes:
             entries.append(dict(period="Y1-Q4", indicator_code=code, partner=YEAR1, landscape="SOK",
                                 description="Year 1 total (Apr 2025 – Mar 2026) from the Year 1 report", site="",
                                 start_date="2025-04-01", end_date="2026-03-31", value=y1, women=None, men=None,
                                 youth=None, ip=None, status="Completed", mov_type="Year 1 report", mov_link="Year 1 report",
-                                remarks="", source="Year 1 report", source_file="", is_demo="N"))
+                                remarks="", source="Year 1 report", source_file="", is_demo="N", whole_year=True))
+    entries += db_incidents
     extra = [os.path.join(ROOT, "data", "source", "kobo_entries.csv")]
     if include_demo:
         extra.append(os.path.join(ROOT, "data", "demo", "entries_demo.csv"))
@@ -250,87 +304,137 @@ def main():
     for k, e in enumerate(entries, 1):
         e["entry_id"] = k
         e["checks"] = entry_checks(e, inds)
+        # incidents come from the database 'Incidents' sheet; tracker rows for the same indicator are shown, not counted
+        e["counted"] = not (e["indicator_code"] in db_incident_codes and e["source"] == "quarterly tracker")
+        if not e["counted"] and e["value"] is not None:
+            e["checks"].append("Not counted: incidents are taken from the database")
     dated = [e for e in entries if e["period"]]
     if not dated:
         sys.exit("No entries with a reporting quarter.")
-    latest = max((e["period"] for e in dated if e["source"] != "Year 1 report"), key=p_index, default="Y1-Q4")
+    collected = [e["period"] for e in dated if e["source"] in ("quarterly tracker", "demo", "kobo")]
+    latest = max(collected or [e["period"] for e in dated], key=p_index)
+    first_collected = min(collected, key=p_index) if collected else "Y1-Q1"
     periods = periods_between("Y1-Q1", latest)
 
-    # ---------------------------------------------------------------- progress
+    # ---------------------------------------------------------------- aggregate entries per indicator, quarter, landscape
     agg = {}   # (code, period, ls) -> dict
+    covered = {}   # (code, ls) -> set of quarters covered by a whole-year record
     for e in dated:
-        if e["indicator_code"] not in inds:
+        code = e["indicator_code"]
+        if code not in inds or not e.get("counted", True) or e["value"] is None:
             continue
+        ind = inds[code]
+        parts = [(e["period"], e["value"])]
+        if ind["calc"] == "rolling12" and e.get("whole_year"):
+            y = e["period"].split("-")[0]
+            parts = [(f"{y}-Q{q}", e["value"] / 4) for q in range(1, 5)]   # a year's count spread over its quarters
         for ls in ("ALL", e["landscape"]) if e["landscape"] in ("MAU", "TSV") else ("ALL",):
-            a_ = agg.setdefault((e["indicator_code"], e["period"], ls),
-                                dict(v=0.0, nv=0, w=0.0, m=0.0, y=0.0, ip=0.0, cov=0.0, ycov=0.0, vals=[]))
-            if e["value"] is not None:
-                a_["v"] += e["value"]
+            for per, v in parts:
+                if e.get("whole_year"):
+                    covered.setdefault((code, ls), set()).add(per)
+                a_ = agg.setdefault((code, per, ls), dict(v=0.0, nv=0, vt=0.0, w=0.0, m=0.0, y=0.0, ip=0.0, cov=0.0,
+                                                           ycov=0.0, vals=[]))
+                a_["v"] += v
                 a_["nv"] += 1
-                a_["vals"].append(e["value"])
+                a_["vals"].append(v)
+                if e["partner"] == YEAR1:
+                    continue   # Year 1 totals have no women/men split: leave them out of the coverage share
+                a_["vt"] += v
                 if e["women"] is not None and e["men"] is not None:
                     a_["w"] += e["women"]
                     a_["m"] += e["men"]
-                    a_["cov"] += e["value"]
+                    a_["cov"] += v
                 if e["youth"] is not None:
                     a_["y"] += e["youth"]
-                    a_["ycov"] += e["value"]
+                    a_["ycov"] += v
                 if e["ip"] is not None:
                     a_["ip"] += e["ip"]
-    latest_db_period = latest
-    progress = []
+
+    # ---------------------------------------------------------------- progress
+    progress, recon = [], []
     for code in codes:
         ind = inds[code]
-        db_levels = landscape_numbers(ind.get("value_text")) if ind["calc"] == "latest" else {}
-        db_total = to_number(ind.get("value_text")) if ind["calc"] != "latest" else None
+        lv = level_text(ind.get("value_text")) if ind["calc"] == "latest" else {}
+        db_period = parse_period(ind.get("updated")) or latest
+        if p_index(db_period) > p_index(latest):
+            db_period = latest
+        db_total = to_number(ind.get("value_text")) if ind["calc"] == "sum" else None
+        single = [l for l in ind["landscapes"] if l in ("MAU", "TSV")]
+        single = single[0] if len(ind["landscapes"]) == 1 and single else None
         for ls in ("ALL", "MAU", "TSV"):
+            rows = [(q, agg[(code, q, ls)]) for q in periods if (code, q, ls) in agg]
             for p in periods:
                 pi = p_index(p)
-                rows = [(q, agg.get((code, q, ls))) for q in periods if agg.get((code, q, ls)) and agg[(code, q, ls)]["nv"]]
+                note = ""
+                obs = None
                 if ind["calc"] == "sum":
                     sel = [r for q, r in rows if p_index(q) <= pi]
                 elif ind["calc"] == "rolling12":
                     sel = [r for q, r in rows if pi - 3 <= p_index(q) <= pi]
                 else:
                     sel = [r for q, r in rows if p_index(q) <= pi][-1:]
-                obs = None
                 if ind["calc"] == "latest":
                     lst = [q for q, r in rows if p_index(q) <= pi]
                     obs = lst[-1] if lst else None
                     val = (sum(sel[0]["vals"]) / len(sel[0]["vals"])) if sel else None
-                    # database text such as 'MAU: 41% / TSV: 20%' is the latest verified level
-                    if ls in db_levels and p == latest_db_period and val is None:
-                        val, obs = db_levels[ls], latest_db_period
-                    if ls == "ALL" and ind["scope"] != "split" and val is None and db_levels and p == latest_db_period:
-                        val, obs = sum(db_levels.values()) / len(db_levels), latest_db_period
+                    # the database's latest verified level wins from its quarter on; a different tracker value is flagged
+                    key = ls if ls in lv else ("ALL" if ls == "ALL" and "ALL" in lv else None)
+                    if key is None and ls == "ALL" and ind["scope"] != "split" and (lv.get("MAU") is not None or lv.get("TSV") is not None):
+                        got = {k: lv[k] for k in ("MAU", "TSV") if k in lv}
+                        key, lv["ALL"] = "ALL", sum(got.values()) / len(got)
+                        if lv.get("not_reported"):
+                            note = f"{' and '.join(LSN[k] for k in got)} only; {' and '.join(LSN[k] for k in lv['not_reported'])} not reported"
+                    if key and pi >= p_index(db_period):
+                        if val is not None and obs == p and abs(val - lv[key]) > 1e-9 and p == latest:
+                            recon.append((code, ls, lv[key], val))
+                        if obs is None or p_index(obs) <= p_index(db_period):
+                            val, obs = lv[key], db_period
+                    if ls == "ALL" and ind["scope"] == "split" and val is None and any(
+                            (code, q, l) in agg or l in lv for q in periods for l in ("MAU", "TSV")):
+                        progress.append(dict(indicator_code=code, period=p, landscape="ALL", value=None, status="project_level",
+                                             status_label=STATUS_LABEL["project_level"],
+                                             note="Separate Mau and Tsavo targets: see each landscape"))
+                        continue
+                    if ls == "ALL" and lv.get("not_reported") and ind["scope"] != "split" and key == "ALL" and obs == db_period:
+                        got = [k for k in ("MAU", "TSV") if k in lv]
+                        note = f"{' and '.join(LSN[k] for k in got)} only; {' and '.join(LSN[k] for k in lv['not_reported'])} not reported"
+                    if ls == "ALL" and "youth" in lv and key == "ALL":
+                        note = f"women {lv['women']:g}% · youth {lv['youth']:g}%" + (f" · IP {lv['ip']:g}%" if "ip" in lv else "")
                 else:
                     val = sum(r["v"] for r in sel) if sel else None
-                if val is None and not (ind["calc"] != "latest" and ls == "ALL" and p == latest and db_total is not None):
+                verified = ind["calc"] == "sum" and ls == "ALL" and p == latest and db_total is not None
+                if val is None and not verified:
                     continue
                 W = sum(r["w"] for r in sel) if ind["calc"] != "latest" else None
                 M = sum(r["m"] for r in sel) if ind["calc"] != "latest" else None
                 Y = sum(r["y"] for r in sel) if ind["calc"] != "latest" else None
                 IP = sum(r["ip"] for r in sel) if ind["calc"] != "latest" else None
+                vt = sum(r["vt"] for r in sel) if sel else 0
                 cov = sum(r["cov"] for r in sel) if sel else 0
                 ycov = sum(r["ycov"] for r in sel) if sel else 0
-                entries_val, verified = val, False
-                if ind["calc"] != "latest" and ls == "ALL" and p == latest and db_total is not None:
-                    verified = True
+                entries_val = val
+                if verified:
                     val = db_total
-                nq = len({q for q, r in rows if (pi - 3 <= p_index(q) <= pi)}) if ind["calc"] == "rolling12" else 4
-                if ind["calc"] == "rolling12":
-                    nq = 4 if pi >= 3 else pi + 1   # quarters elapsed in the window, reported or not
+                nq = 4
+                if ind["calc"] == "rolling12":   # quarters in the 12-month window that are actually covered by data
+                    window = [p_from_index(k) for k in range(max(0, pi - 3), pi + 1)]
+                    nq = sum(1 for q in window if p_index(q) >= p_index(first_collected) or q in covered.get((code, ls), set()))
+                    if nq < 4:
+                        note = f"{nq} of the last 4 quarters have data"
                 a_ = assess(ind, ls, val, nq, p, obs)
+                people_sum = ind["people"] and ind["calc"] != "latest"
                 progress.append(dict(
                     indicator_code=code, period=p, landscape=ls, value=val, entries_value=entries_val,
-                    verified="Y" if verified else "N", women=W if W else None, men=M if M else None,
-                    youth=Y if Y else None, ip=IP if IP else None,
-                    sex_coverage=round(cov / entries_val, 3) if (entries_val and ind["people"] and ind["calc"] != "latest") else None,
-                    youth_coverage=round(ycov / entries_val, 3) if (entries_val and ind["people"] and ind["calc"] != "latest") else None,
+                    verified="Y" if verified else "N", women=W or None, men=M or None, youth=Y or None, ip=IP or None,
+                    sex_coverage=round(cov / vt, 3) if (people_sum and vt) else None,
+                    youth_coverage=round(ycov / vt, 3) if (people_sum and vt) else None,
                     baseline=a_["baseline"], expected=a_["expected"], target2026=a_["target2026"],
                     milestone_2027=a_["milestone"], target_2030=a_["target"], pct_of_target=a_["pct_of_target"],
                     ratio_to_expected=a_["ratio"], obs_period=obs, status=a_["status"] or "",
-                    status_label=STATUS_LABEL.get(a_["status"], "")))
+                    status_label=STATUS_LABEL.get(a_["status"], ""), note=note))
+        if single:   # an indicator that only runs in one landscape: that landscape's row is the project row
+            progress = [r for r in progress if not (r["indicator_code"] == code and r["landscape"] == single)]
+            progress += [dict(r, landscape=single) for r in progress if r["indicator_code"] == code and r["landscape"] == "ALL"]
     have = {r["indicator_code"] for r in progress}
     for code in codes:
         if code not in have:
@@ -358,7 +462,11 @@ def main():
                                   status="Reported" if n else "Nothing received"))
 
     # ---------------------------------------------------------------- data checks
-    checks = []
+    checks = list(source_checks)
+    for code, ls, dbv, trv in recon:
+        checks.append(dict(kind="Reconciliation", partner="", period=latest, indicator_code=code,
+                           item=f"{LSN.get(ls, 'Project')}: database {dbv:g} vs tracker {trv:g}",
+                           issue="Database and tracker levels differ (database used)"))
     for e in entries:
         for c in e["checks"]:
             checks.append(dict(kind="Entry", partner=e["partner"], period=e["period"] or "", indicator_code=e["indicator_code"],
@@ -409,9 +517,9 @@ def main():
 
     pcols = ["indicator_code", "period", "landscape", "value", "entries_value", "verified", "women", "men", "youth", "ip",
              "sex_coverage", "youth_coverage", "baseline", "expected", "target2026", "milestone_2027", "target_2030",
-             "pct_of_target", "ratio_to_expected", "obs_period", "status", "status_label"]
+             "pct_of_target", "ratio_to_expected", "obs_period", "status", "status_label", "note"]
     write("progress.csv", progress, pcols)
-    write("entries.csv", entries, ENTRY_COLS + ["checks"])
+    write("entries.csv", [dict(e, checks="; ".join(e["checks"])) for e in entries], ENTRY_COLS + ["checks"])
     write("reporting.csv", reporting, list(reporting[0].keys()) if reporting else ["partner"])
     write("data_checks.csv", checks, ["kind", "partner", "period", "indicator_code", "item", "issue"])
     write("periods.csv", [dict(period=p, label=p_label(p), short=p_label(p, True), start=p_start(p).isoformat(),
@@ -426,6 +534,8 @@ def main():
                          landscapes="; ".join(i["landscapes"]), baseline_text=i.get("baseline_text"),
                          milestone_text=i.get("milestone_text"), target_text=i.get("target_text"),
                          mel_status=i.get("db_status"), mel_notes=i.get("db_notes"), mov=i.get("mov")))
+    icsv.append(dict(indicator_code="OTHER", level="Other", indicator="Other reach (activities not linked to an indicator)",
+                     unit="# people", people="Y"))
     write("indicators.csv", icsv, list(icsv[0].keys()))
 
     def r4(x):
@@ -439,6 +549,8 @@ def main():
         status_rules={"on_track": CFG["status_rules"]["on_track"], "at_risk": CFG["status_rules"].get("at_risk", 0.6)},
         status_labels=STATUS_LABEL,
         sources=dict(database=os.path.basename(db_path) if db_path else None,
+                     database_saved=dt.datetime.fromtimestamp(os.path.getmtime(db_path)).strftime("%d %b %Y %H:%M") if db_path else None,
+                     tracker_saved={os.path.basename(p): dt.datetime.fromtimestamp(os.path.getmtime(p)).strftime("%d %b %Y %H:%M") for p in tr_paths},
                      database_updated=max((i.get("updated") or "" for i in inds.values()), default=""),
                      trackers=[os.path.basename(p) for p in tr_paths], demo=include_demo),
         reach_other=reach)
@@ -447,7 +559,7 @@ def main():
     mis = dict(meta=meta, indicators=[inds[c] for c in codes], partners=partners, reporting=reporting,
                progress=[{k: (r4(v) if isinstance(v, float) else v) for k, v in r.items() if v not in (None, "")}
                          for r in progress],
-               entries=[{k: e[k] for k in ENTRY_COLS + ["checks"] if e.get(k) not in (None, "", [])} for e in entries],
+               entries=[{k: e[k] for k in ENTRY_COLS + ["checks", "counted"] if e.get(k) not in (None, "", [])} for e in entries],
                checks=checks, db_sheets=list(db_stats.values()))
     txt = json.dumps(mis, ensure_ascii=False, separators=(",", ":"), default=str)
     open(os.path.join(ROOT, "data", "mis.json"), "w", encoding="utf-8").write(txt)

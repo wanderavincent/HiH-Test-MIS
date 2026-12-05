@@ -3,7 +3,7 @@
     "_comment": "Example only. Copy a rule into kobo_mapping.json once the form's field names are known (run fetch_kobo.py --list first).",
     "form_uid": "aXXXXXXXXXXXXXXXXXXXXX",
     "indicator_code": "O1.1-2",
-    "partner": "KWCA/TTWCA",
+    "partner": "KWCA",
     "aggregate": "sum",
     "field": "participants_total",
     "date_field": "training_date",

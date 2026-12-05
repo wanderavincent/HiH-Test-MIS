@@ -189,6 +189,12 @@ function chip(s, label) {
   if (assessed(s)) return `<span class="chip ${s}"><span aria-hidden="true">${ICON[s]}</span>${SLAB[s]}</span>`;
   return `<span class="chip none"><span aria-hidden="true">○</span>${esc(label || D.meta.status_labels[s] || "Not assessed")}</span>`;
 }
+function statusCell(i, r) {
+  if (r && r.status === "project_level" && i.scope !== "split") { const a = get(i.code, S.period, "ALL");
+    return a ? chip(a.status || "no_data") + '<div class="tiny muted">project-wide</div>' : chip("project_level"); }
+  return chip((r && r.status) || "no_data");
+}
+function noteLine(r) { return r && r.note ? `<div class="tiny muted">${esc(r.note)}</div>` : ""; }
 function melTag(i) { return i.db_status ? `<span class="mel" title="Status recorded in the HiH database">MEL: ${esc(String(i.db_status).toLowerCase())}</span>` : ""; }
 function short(t, n) { if (!t) return ""; t = String(t).replace(/\s+/g, " ").trim(); n = n || 70; return t.length > n ? t.slice(0, n - 1) + "…" : t; }
 function dl(name, rows) {   // CSV download; opens in Excel
@@ -262,7 +268,7 @@ function stackBar(c, h) {
 }
 function peopleTotals(ls) {
   let T = 0, W = 0, M = 0, Y = 0, cov = 0;
-  D.indicators.filter(i => i.people && i.calc === "sum").forEach(i => {
+  visible().filter(i => i.people && i.calc === "sum").forEach(i => {
     const r = get(i.code, S.period, ls); if (!r || !r.entries_value) return;
     T += r.entries_value; W += r.women || 0; M += r.men || 0; Y += r.youth || 0; cov += (r.sex_coverage || 0) * r.entries_value;
   });
@@ -305,9 +311,13 @@ function overview() {
   </div>`;
 }
 function reachCard() {
-  const r = D.meta.reach_other;
-  if (!r || !r.events) return "";
-  return `<h2>Other reach (activities not tied to an indicator)</h2><div class="card"><div class="tiles">
+  const es = D.entries.filter(e => e.indicator_code === "OTHER" && e.value !== null && pidx(e.period) <= pidx(S.period) &&
+    (S.ls === "ALL" || e.landscape === S.ls) && (S.partner === "All" || e.partner === S.partner));
+  if (!es.length) return "";
+  const sp = es.filter(e => e.women !== null && e.men !== null);
+  const r = {people: es.reduce((a, e) => a + e.value, 0), women: sp.reduce((a, e) => a + e.women, 0), men: sp.reduce((a, e) => a + e.men, 0),
+    youth: es.reduce((a, e) => a + (e.youth || 0), 0), events: es.length};
+  return `<h2>Other reach (activities not tied to an indicator), to ${esc(pshort(S.period))}</h2><div class="card"><div class="tiles">
     <div><div style="font-size:22px;font-weight:700">${fmt(r.people)}</div><div class="muted small">participants in ${r.events} activities</div></div>
     <div><div style="font-size:22px;font-weight:700">${r.women + r.men ? Math.round(100 * r.women / (r.women + r.men)) + "%" : "–"}</div><div class="muted small">women, where split</div></div>
     <div><div style="font-size:22px;font-weight:700">${fmt(r.youth)}</div><div class="muted small">youth recorded</div></div></div></div>`;
@@ -343,9 +353,9 @@ function iptt() {
     html += `<tr class="row" data-code="${i.code}"><td style="min-width:260px">${o.first ? `<span class="code">${i.code}</span> ${esc(i.name)} ${melTag(i)}<div>${i.partners.map(p => `<span class="pill">${esc(p)}</span>`).join("")}<span class="pill">${esc(i.unit)}</span></div>` : ""}${o.ls !== "ALL" ? `<div style="margin-top:3px"><span class="ls ${o.ls}">${LSN[o.ls]}</span></div>` : ""}</td>
       <td class="hide-s small" style="max-width:190px">${o.first ? esc(short(i.baseline_text) || fmt(r.baseline, i.unit)) : ""}</td>
       ${o.prior.map(v => `<td class="num">${fmt(v, i.unit, true)}</td>`).join("")}${o.qvals.map(v => `<td class="num">${fmt(v, i.unit, true)}</td>`).join("")}
-      <td class="num"><b>${fmt(r.value, i.unit)}</b>${r.verified === "Y" ? `<div class="tiny muted" title="Value from the HiH database">database</div>` : ""}${r.obs_period && r.obs_period !== S.period ? `<div class="tiny muted">as at ${esc(pshort(r.obs_period))}</div>` : ""}</td>
+      <td class="num"><b>${fmt(r.value, i.unit)}</b>${r.verified === "Y" ? `<div class="tiny muted" title="Value from the HiH database">database</div>` : ""}${r.obs_period && r.obs_period !== S.period ? `<div class="tiny muted">as at ${esc(pshort(r.obs_period))}</div>` : ""}${noteLine(r)}</td>
       <td class="num hide-s">${fmt(r.target2026, i.unit, true)}</td><td class="num hide-s">${o.first ? esc(short(i.milestone_text, 18) || fmt(r.milestone_2027, i.unit, true)) : ""}</td><td class="num hide-s">${o.first ? esc(short(i.target_text, 18) || fmt(r.target_2030, i.unit, true)) : ""}</td>
-      <td>${progressBar(r)}</td><td>${chip(r.status || "no_data")}</td></tr>`;
+      <td>${progressBar(r)}</td><td>${statusCell(i, r)}</td></tr>`;
   });
   $("#view").innerHTML = html + "</tbody></table></div>";
   $("#exp").onclick = () => {
@@ -357,6 +367,7 @@ function iptt() {
   };
 }
 function progressBar(r) {
+  if (r && r.status === "project_level" && S.ls !== "ALL") { const a = get(r.indicator_code, S.period, "ALL"); if (a && a !== r) return progressBar(a).replace('<div class="tiny">', '<div class="tiny">project ') ; }
   if (r && r.status === "baseline_only") return '<span class="tiny muted">no new measurement</span>';
   if (!r || r.target_2030 === undefined || r.baseline === undefined || r.target_2030 === r.baseline) return '<span class="tiny muted">no target yet</span>';
   const f = x => Math.max(0, Math.min(1, x)), done = f(r.pct_of_target ?? 0);
@@ -367,14 +378,14 @@ function progressBar(r) {
 /* ------------------------------------------------------------ Mau and Tsavo */
 function landscapes() {
   const inds = visible();
-  const counts = inds.filter(i => i.calc !== "latest").map(i => ({i, m: get(i.code, S.period, "MAU"), t: get(i.code, S.period, "TSV")})).filter(x => (x.m && x.m.entries_value) || (x.t && x.t.entries_value));
+  const counts = inds.filter(i => i.calc !== "latest").map(i => ({i, m: get(i.code, S.period, "MAU"), t: get(i.code, S.period, "TSV")})).filter(x => (x.m && (x.m.entries_value ?? x.m.value)) || (x.t && (x.t.entries_value ?? x.t.value)));
   const levels = inds.filter(i => i.calc === "latest" && i.scope === "split");
   const tot = c => { const r = get(c, S.period, "ALL"); return r ? r.value : null; };
   $("#view").innerHTML = `
   <div class="legend" style="margin:0 0 12px"><span><i class="dot" style="background:var(--mau)"></i>Mau</span><span><i class="dot" style="background:var(--tsv)"></i>Tsavo</span><span class="muted small">Results entered as SOK-wide (including Year 1 totals) count in the project total but in neither landscape.</span></div>
   <div class="grid2">
   <div><h2>Results by landscape, to ${esc(pshort(S.period))}</h2><div class="card">${counts.map(x => {
-      const mv = x.m ? x.m.entries_value || 0 : 0, tv = x.t ? x.t.entries_value || 0 : 0, mx = Math.max(mv, tv, 1e-9);
+      const mv = x.m ? x.m.entries_value ?? x.m.value ?? 0 : 0, tv = x.t ? x.t.entries_value ?? x.t.value ?? 0 : 0, mx = Math.max(mv, tv, 1e-9);
       return `<div class="pair" data-code="${x.i.code}"><div class="small"><span class="code">${x.i.code}</span> ${esc(short(x.i.name, 70))}<div class="tiny muted">project total ${fmt(tot(x.i.code), x.i.unit)}</div></div>
       <div class="bars"><div style="display:flex;align-items:center"><div style="width:${68 * mv / mx}%;background:var(--mau)" data-tip="Mau: ${fmt(mv, x.i.unit)}"></div><span>Mau ${fmt(mv, x.i.unit)}</span></div>
       <div style="display:flex;align-items:center"><div style="width:${68 * tv / mx}%;background:var(--tsv)" data-tip="Tsavo: ${fmt(tv, x.i.unit)}"></div><span>Tsavo ${fmt(tv, x.i.unit)}</span></div></div></div>`; }).join("") || '<p class="muted">No results split by landscape yet.</p>'}</div></div>
@@ -407,7 +418,7 @@ function people() {
     return `<div class="stack" style="height:13px">${parts.map(p => p.v ? `<div style="flex:${p.v};background:${p.c}" data-tip="${p.n}: ${fmt(p.v)} (${Math.round(100 * p.v / t)}%)"></div>` : "").join("")}</div>
       <div class="tiny" style="display:flex;gap:10px;margin-top:3px;flex-wrap:wrap">${parts.filter(p => p.v).map(p => `<span><i class="dot" style="background:${p.c};width:8px;height:8px"></i> ${p.n} <b>${Math.round(100 * p.v / t)}%</b></span>`).join("")}</div>`; };
   $("#view").innerHTML = `
-  <p class="muted small" style="margin-top:0">${ls !== "ALL" ? `Showing ${LSN[ls]} only. ` : ""}Cumulative to ${esc(plab(S.period))}, from tracker entries. Youth = ${esc(D.meta.youth_definition)}, counted within women and men. “Not split” = participants entered without a women/men breakdown.</p>
+  <p class="muted small" style="margin-top:0">${ls !== "ALL" ? `Showing ${LSN[ls]} only. ` : ""}Participations, cumulative to ${esc(plab(S.period))}, from tracker entries (Year 1 totals have no women/men split and show as “not split”). A person is counted once per indicator only if partners follow the tracker rule. Youth = ${esc(D.meta.youth_definition)}, counted within women and men. “Not split” = participants entered without a women/men breakdown.</p>
   <div class="legend" style="margin:0 0 12px"><span><i class="dot" style="background:var(--fem)"></i>Women</span><span><i class="dot" style="background:var(--male)"></i>Men</span><span><i class="dot" style="background:var(--none)"></i>Not split</span><span><i class="dot" style="background:var(--youth)"></i>Youth</span></div>
   <div class="card scroll" style="padding:0"><table><thead><tr><th>Indicator</th><th class="num">Total</th><th style="min-width:230px">Women / men</th><th style="min-width:200px">Youth</th><th class="num hide-s">IP</th><th class="hide-s">Target mix</th></tr></thead><tbody>
   ${inds.map(({i, r}) => { const T = r.entries_value, W = r.women || 0, M = r.men || 0, Y = r.youth || 0;
@@ -419,9 +430,9 @@ function people() {
   <div class="grid2">
    <div><h2>Participants recorded per quarter</h2><div class="card">${columns(qdata, "")}
      <div class="legend"><span><i class="dot" style="background:var(--fem)"></i>Women</span><span><i class="dot" style="background:var(--male)"></i>Men</span><span><i class="dot" style="background:var(--none)"></i>Not split</span></div>
-     <p class="muted tiny">Adds up the people-count indicators, so a person counted under two indicators appears twice.</p></div></div>
+     <p class="muted tiny">These are participations: the people-count indicators added up, so a person counted under two indicators, or at two events, appears twice.</p></div></div>
    <div><h2>Representation indicators</h2><div class="card">${share.map(i => { const r = get(i.code, S.period, ls === "ALL" ? "ALL" : ls) || get(i.code, S.period, "TSV") || get(i.code, S.period, "MAU");
-      return `<div class="att" data-code="${i.code}"><div style="min-width:70px;font-size:20px;font-weight:700">${fmt(r ? r.value : null, "%")}</div><div><b>${i.code}</b> ${esc(i.name)}<div class="tiny muted">${esc(short(i.value_text || "", 140))}</div><div class="tiny muted">Target: ${esc(i.target_text || fmt(i.target.all, "%"))}</div></div></div>`; }).join("")}</div></div>
+      return `<div class="att" data-code="${i.code}"><div style="min-width:70px;font-size:20px;font-weight:700">${fmt(r ? r.value : null, "%")}</div><div><b>${i.code}</b> ${esc(i.name)}${r && r.note ? `<div class="tiny muted">${esc(r.note)}</div>` : `<div class="tiny muted">${esc(short(i.value_text || "", 140))}</div>`}<div class="tiny muted">Target: ${esc(i.target_text || fmt(i.target.all, "%"))}</div></div></div>`; }).join("")}</div></div>
   </div>`;
 }
 
@@ -543,8 +554,9 @@ function about() {
   const m = D.meta, s = m.sources;
   $("#view").innerHTML = `<div class="grid2">
    <div class="card"><h2 style="margin-top:0">Where the numbers come from</h2><ul class="small" style="padding-left:18px">
-    <li><b>Quarterly trackers</b>, one per partner: one row per activity or result with value, women, men, youth, IP and MoV link.${s.trackers && s.trackers.length ? " In this build: " + s.trackers.map(esc).join(", ") + "." : ""}</li>
-    <li><b>HiH project database</b>: baseline and target wording, the verified cumulative value, the MEL status and notes, and the activity records.${s.database ? " In this build: " + esc(s.database) + "." : ""}</li>
+    <li><b>Quarterly trackers</b>, one per partner: one row per activity or result with value, women, men, youth, IP and MoV link.${s.trackers && s.trackers.length ? " In this build: " + s.trackers.map(t => esc(t) + (s.tracker_saved && s.tracker_saved[t] ? ", saved " + esc(s.tracker_saved[t]) : "")).join("; ") + "." : ""}</li>
+    <li><b>HiH project database</b>: baseline and target wording, the verified cumulative value, the MEL status and notes, and the activity records.${s.database ? " In this build: " + esc(s.database) + (s.database_saved ? ", saved " + esc(s.database_saved) : "") + "." : ""}</li>
+    <li><b>Crime incidents (SO2-2)</b> come from the database's Incidents sheet: crime records only (not human-wildlife conflict), counting trees felled in Mau and incidents in Tsavo. A year's total is spread over its four quarters for the 12-month count.</li>
     <li><b>Year 1</b> results are opening balances from the Year 1 report, not split by quarter or landscape.</li>
     <li>Where the database holds a cumulative value, the page shows it and flags any gap with the tracker entries on the Data quality tab.</li></ul></div>
    <div class="card"><h2 style="margin-top:0">How status is worked out</h2><ul class="small" style="padding-left:18px">
@@ -571,13 +583,14 @@ function openDrawer(code) {
   if (top) h += `<div class="kv">${kv("Result to " + pshort(per), fmt(top.value, i.unit) + (top.verified === "Y" ? '<div class="tiny muted">database value</div>' : ""))}${kv("Baseline", esc(short(i.baseline_text, 40)) || fmt(top.baseline, i.unit))}${kv("Plan now", fmt(top.expected, i.unit))}${kv("2026 target", fmt(top.target2026, i.unit))}${kv("2027", esc(i.milestone_text || "") || fmt(top.milestone_2027, i.unit))}${kv("2030", esc(i.target_text || "") || fmt(top.target_2030, i.unit))}${kv("Status", chip(top.status || "no_data"))}</div>`;
   else h += `<div class="kv">${["MAU", "TSV"].filter(l => i.landscapes.includes(l)).map(l => { const r = get(code, per, l); return kv(LSN[l], `${fmt(r ? r.value : null, i.unit)}<div style="margin-top:4px">${chip(r ? r.status : "no_data")}</div><div class="tiny muted">baseline ${fmt(i.baseline[l], i.unit)} · 2030 ${fmt(i.target[l], i.unit)}</div>`); }).join("")}</div>`;
   if (i.db_notes || i.db_status) h += `<div class="note"><b>Database${i.db_status ? " (" + esc(i.db_status) + ")" : ""}${i.updated ? ", " + esc(i.updated) : ""}:</b> ${esc(i.db_notes || "")}${i.value_text ? "<br>Value recorded: " + esc(i.value_text) : ""}</div>`;
+  if (top && top.note) h += `<p class="small"><b>Note:</b> ${esc(top.note)}</p>`;
   if (i.scope === "combined" && i.landscapes.length > 1) h += `<p class="muted small">One project-wide target, so status is judged on the project total.</p>`;
   h += `<h2>Trend by quarter</h2><div id="chart"></div>`;
   if (i.calc !== "latest") h += `<h2>Reported each quarter</h2><div id="qchart"></div>`;
   if (i.people && i.calc === "sum" && top) h += `<h2>Women, men and youth (project total)</h2><div class="kv">${kv("Women", fmt(top.women))}${kv("Men", fmt(top.men))}${kv("Youth", fmt(top.youth))}${kv("IP", fmt(top.ip))}${kv("Split by sex", pct(top.sex_coverage))}</div>`;
   if (i.mov) h += `<p class="small"><b>Means of verification:</b> ${esc(i.mov)}</p>`;
   const es = D.entries.filter(e => e.indicator_code === code).sort((a, b) => b.period.localeCompare(a.period));
-  h += `<h2>Entries behind the numbers (${es.length})</h2><div class="scroll"><table class="small"><thead><tr><th>Quarter</th><th>Partner</th><th>Activity / result</th><th class="num">Value</th><th>MoV</th></tr></thead><tbody>${es.map(e => `<tr><td>${esc(pshort(e.period))}</td><td>${esc(e.partner)}<div><span class="ls ${e.landscape}">${LSN[e.landscape] || esc(e.landscape)}</span></div></td><td>${esc(e.description || "")}${e.women !== null || e.youth !== null ? `<div class="tiny muted">W ${fmt(e.women)} · M ${fmt(e.men)} · Y ${fmt(e.youth)}</div>` : ""}${e.checks.length ? `<div class="tiny" style="color:var(--crit-ink)">${esc(e.checks.join(" · "))}</div>` : ""}</td><td class="num">${fmt(e.value, i.unit)}</td><td>${e.mov_link ? (/^https?:/.test(e.mov_link) ? `<a href="${esc(e.mov_link)}" target="_blank" rel="noopener">open</a>` : `<span class="tiny">${esc(short(e.mov_link, 24))}</span>`) : '<span class="tiny" style="color:var(--crit-ink)">missing</span>'}</td></tr>`).join("") || '<tr><td colspan="5" class="muted">No entries yet.</td></tr>'}</tbody></table></div>`;
+  h += `<h2>Entries behind the numbers (${es.length})</h2><div class="scroll"><table class="small"><thead><tr><th>Quarter</th><th>Partner</th><th>Activity / result</th><th class="num">Value</th><th>MoV</th></tr></thead><tbody>${es.map(e => `<tr><td>${esc(pshort(e.period))}</td><td>${esc(e.partner)}<div><span class="ls ${e.landscape}">${LSN[e.landscape] || esc(e.landscape)}</span></div></td><td>${esc(e.description || "")}${e.women !== null || e.youth !== null ? `<div class="tiny muted">W ${fmt(e.women)} · M ${fmt(e.men)} · Y ${fmt(e.youth)}</div>` : ""}${e.checks.length ? `<div class="tiny" style="color:var(--crit-ink)">${esc(e.checks.join(" · "))}</div>` : ""}</td><td class="num">${fmt(e.value, i.unit)}${e.counted === false ? '<div class="tiny muted">not counted</div>' : ""}</td><td>${e.mov_link ? (/^https?:/.test(e.mov_link) ? `<a href="${esc(e.mov_link)}" target="_blank" rel="noopener">open</a>` : `<span class="tiny">${esc(short(e.mov_link, 24))}</span>`) : '<span class="tiny" style="color:var(--crit-ink)">missing</span>'}</td></tr>`).join("") || '<tr><td colspan="5" class="muted">No entries yet.</td></tr>'}</tbody></table></div>`;
   $("#dbody").innerHTML = h;
   const mk = (name, color, ls, key, dash) => ({name, color, dash, pts: D.meta.periods.map(p => { const r = get(code, p, ls); const v = r ? r[key] : undefined; return v === undefined || v === null ? null : {x: p, y: v}; }).filter(Boolean)});
   const series = [];

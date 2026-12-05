@@ -22,5 +22,8 @@ The status maths is already done by `build_mis.py`, so Power BI only displays it
 | Drill-through | Drill-through on Indicators[indicator_code]: line chart Periods[short] vs Result and Plan Now; table of Entries |
 
 ## 3. Notes
-- Indicators with separate Mau and Tsavo targets (IMP-1, IMP-3, IMP-4, SO1-1, SO2-1, SO2-2, SO2-3, SO3-1) have a status only per landscape; with Landscape = All the status reads "Judged project-wide".
+- **Experimental:** not yet tested in Power BI Desktop. Check a few numbers against the web MIS before using it for reporting.
+- Indicators with separate Mau and Tsavo targets (IMP-1, IMP-3, IMP-4, SO1-1, SO2-1, SO2-2, SO2-3, SO3-1) have an ALL row with status "Judged project-wide" and no value for survey levels; show them by landscape.
+- Indicators that run in one landscape only (e.g. O2.3-1 Mau, O2.3-2 Tsavo) carry the same row under ALL and under that landscape.
+- `indicators.csv` includes an `OTHER` row so other-reach entries and checks join cleanly; the `note` column in progress.csv explains partial data (e.g. "Tsavo only; Mau not reported").
 - The CSVs hold aggregated values and activity descriptions only, no names or GPS points.
