@@ -19,19 +19,28 @@ Checked against the web MIS for Y2 Q2: 7 on track or met, 0 at risk, 23 off trac
 5. Paste `hih_measures.dax`: the `LandscapeSel` table first (New table), then each measure (New measure).
 6. Each quarter: run `Update_MIS.bat`, then Refresh in Power BI.
 
-## 2. Pages (slicers on every page: Periods[label], LandscapeSel[Landscape])
-| Page | Visuals |
+## 2. Report pages: generated, not hand-built
+The seven pages are written by `build_report.py` into a Power BI project (.pbip), in the WWF theme (`HiH_theme.json`).
+
+1. Save the model as a project once: File > Save as > Power BI project files (`project\HiH_MIS.pbip`), then close Power BI.
+2. Run `python build_report.py project/HiH_MIS.Report` from this folder. It rewrites the pages, registers the theme and adds 13 helper measures to the model. Old page folders are moved to `powerbi\_to_delete` (you can empty it).
+3. Open `project\HiH_MIS.pbip`. Change the layout by editing `build_report.py` and re-running it with Power BI closed; edits made by hand in Power BI are overwritten on the next run.
+
+| Page | What it shows |
 |---|---|
-| Overview | Cards: Units On Track / Units Assessed, Units Off Track, Partners Reported, Open Checks. 100% stacked bar of Units On Track / At Risk / Off Track. Table "needs attention" filtered to Status Code = off_track |
-| Indicator table | Matrix: rows Indicators[level] > indicator_code > indicator; values Result, Target 2026, Milestone 2027, Target 2030, Progress To Target (data bars), Status (font colour = Status Colour). Second matrix: rows indicator_code, columns Periods[short], values Reported In Quarter (the IPTT) |
-| Mau and Tsavo | Clustered bar: axis indicator_code, legend Progress[landscape] filtered to MAU, TSV, value Result (Mau #007932, Tsavo #F07D00) |
-| Women, men and youth | 100% stacked bar of Women / Men by indicator (filter Indicators[people] = Y); bar of Youth; card Sex Split Coverage |
-| Partners | Matrix rows Reporting[partner], columns Reporting[period], values Reporting[entries] with background colour rules; table of Entries by partner |
-| Data quality | Table of DataChecks; bar chart of DataChecks[issue] counts; card MoV Linked Share |
-| Drill-through | Drill-through on Indicators[indicator_code]: line chart Periods[short] vs Result and Plan Now; table of Entries |
+| Overview | Cards (on track or met, at risk, off track, assessed, partners reporting); status column chart; table of off-track and at-risk indicators with the database MEL rating |
+| Indicator table | All indicators with baseline, result, plan now, 2026/2027/2030 targets, % of 2030 and status (coloured); matrix of what was reported each quarter |
+| Mau and Tsavo | Bars by landscape (Mau green, Tsavo orange); table of split indicators with Mau and Tsavo values and status |
+| Women, men and youth | Women / men / not split by indicator; youth share; numbers table |
+| Partners | Entries and MoV by partner and quarter; entries by partner; entries list |
+| Data quality | Open checks, share of entries with a MoV link, checks by issue, checks to follow up |
+| Indicator trend | Result against the plan line, quarter by quarter, for one indicator (opens on O1.1-1), with the entries behind it |
+
+"Results up to" and "Landscape" are synced across pages. Leaving "Results up to" empty (All) shows the latest quarter; pick a quarter to see results as they stood then.
 
 ## 3. Notes
-- The model was loaded and checked in Power BI Desktop on 5 Dec 2026; the report pages are not built yet.
+- Model and pages checked in Power BI Desktop on 5 Dec 2026: Y2 Q2 gives 7 on track or met, 0 at risk, 23 off track, 30 assessed, as in the web MIS.
+- Tables have no grand-total row on purpose: indicators have different units, so a total would be meaningless.
 - Status counts (Units On Track etc.) count each split indicator once per landscape and every other indicator once, as the web MIS does.
 - Indicators with separate Mau and Tsavo targets (IMP-1, IMP-3, IMP-4, SO1-1, SO2-1, SO2-2, SO2-3, SO3-1) have an ALL row with status "Judged project-wide" and no value for survey levels; show them by landscape.
 - Indicators that run in one landscape only (e.g. O2.3-1 Mau, O2.3-2 Tsavo) carry the same row under ALL and under that landscape.
