@@ -384,7 +384,7 @@ MEASURES = {
     # entries: landscape-aware, and MoV share without the Year 1 report rows
     "Reported In Quarter": 'VAR l = [Selected Landscape] RETURN IF ( l = "ALL", SUM ( Entries[value] ), CALCULATE ( SUM ( Entries[value] ), Entries[landscape] = l ) )',
     "Entry In Landscape": 'VAR l = [Selected Landscape] RETURN IF ( l = "ALL" || SELECTEDVALUE ( Entries[landscape] ) = l, 1 )',
-    "MoV Linked Share": f'DIVIDE ( CALCULATE ( COUNTROWS ( Entries ), Entries[mov_link] <> "", {NOT_Y1} ), CALCULATE ( COUNTROWS ( Entries ), {NOT_Y1} ) )',
+    "MoV Linked Share": f'DIVIDE ( CALCULATE ( COUNTROWS ( Entries ), Entries[mov_link] <> "", {NOT_Y1} ) + 0, CALCULATE ( COUNTROWS ( Entries ), {NOT_Y1} ) )',
     "Issues Flagged": 'SUM ( Reporting[issues] )',
     # people: Year 1 opening balance has no women/men split, keep it apart from Year 2 'not split'
     "Year 1 No Split": ('VAR p = [Selected Period] VAR ps = CALCULATE ( MAX ( Periods[sort] ), Periods[period] = p, REMOVEFILTERS ( Periods ) ) '
