@@ -533,7 +533,8 @@ def main():
                          people="Y" if i["people"] else "N", frequency=i.get("frequency"), partners="; ".join(i["partners"]),
                          landscapes="; ".join(i["landscapes"]), baseline_text=i.get("baseline_text"),
                          milestone_text=i.get("milestone_text"), target_text=i.get("target_text"),
-                         mel_status=i.get("db_status"), mel_notes=i.get("db_notes"), mov=i.get("mov")))
+                         mel_status=i.get("db_status"), mel_notes=i.get("db_notes"), mov=i.get("mov"),
+                         women_target=(i.get("mix") or {}).get("women"), women_youth_target=(i.get("mix") or {}).get("women_youth")))
     icsv.append(dict(indicator_code="OTHER", level="Other", indicator="Other reach (activities not linked to an indicator)",
                      unit="# people", people="Y"))
     write("indicators.csv", icsv, list(icsv[0].keys()))

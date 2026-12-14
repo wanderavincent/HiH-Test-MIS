@@ -33,12 +33,13 @@ def n(all=None, MAU=None, TSV=None):
 
 def ind(code, level, name, unit, calc, direction, partners, landscapes, scope="combined",
         people=False, periodicity="quarterly", route="quarterly_return",
-        baseline=None, milestone=None, target=None, notes=""):
+        baseline=None, milestone=None, target=None, notes="", mix=None):
+    # mix: participation targets from the logframe, e.g. {"women": 0.40} or {"women_youth": 0.50}
     return dict(code=code, level=level, name=name, unit=unit, calc=calc, direction=direction,
                 partners=partners, landscapes=landscapes, scope=scope, people=people,
                 periodicity=periodicity, route=route,
                 baseline=baseline or n(), milestone=milestone or n(), target=target or n(),
-                notes=notes)
+                notes=notes, mix=mix or {})
 
 
 R = []
@@ -82,7 +83,7 @@ R += [
         [WWF], ["MAU", "TSV"], "split", periodicity="biennial", route="kobo_survey",
         baseline=n(MAU=69.4, TSV=51.0), notes="Targets TBD; FCS baseline 2025/26"),
     ind("SO3-2", "Outcome SO3", "Green jobs created (50% women/youth)", "# jobs", "sum", "up",
-        [CI, KT], ["MAU", "TSV"], people=True, baseline=n(all=0), milestone=n(all=100), target=n(all=300)),
+        [CI, KT], ["MAU", "TSV"], people=True, baseline=n(all=0), milestone=n(all=100), target=n(all=300), mix={"women_youth": 0.50}),
     ind("SO3-3", "Outcome SO3", "Investment in green projects (MSMEs / investors)", "EUR", "sum", "up",
         [CI, WWF], ["MAU", "TSV"], baseline=n(all=0), target=n(all=10000000)),
 ]
@@ -91,9 +92,9 @@ R += [
     ind("O1.1-1", "Output O1.1", "CBOs with increased capacity (inclusive governance)", "# CBOs", "sum", "up",
         [KT], ["MAU", "TSV"], baseline=n(all=0), milestone=n(all=13), target=n(all=13)),
     ind("O1.1-2", "Output O1.1", "CBO members trained (incl. governance)", "# people", "sum", "up",
-        [KT], ["MAU", "TSV"], people=True, baseline=n(all=0), milestone=n(all=150), target=n(all=300)),
+        [KT], ["MAU", "TSV"], people=True, baseline=n(all=0), milestone=n(all=150), target=n(all=300), mix={"women": 0.40}),
     ind("O1.1-3", "Output O1.1", "New CBO members registered", "# members", "sum", "up",
-        [KT], ["MAU", "TSV"], people=True, baseline=n(all=0), target=n(all=5000)),
+        [KT], ["MAU", "TSV"], people=True, baseline=n(all=0), target=n(all=5000), mix={"women": 0.33}),
     ind("O1.2-1", "Output O1.2", "Platforms established or formalised", "# platforms", "sum", "up",
         [WWF, KT], ["SOK"], baseline=n(all=1), milestone=n(all=3), target=n(all=3),
         notes="Baseline 1 already exists; report NEW platforms"),
@@ -134,13 +135,13 @@ R += [
     ind("O3.1-1", "Output O3.1", "Agricultural and food value chains strengthened or created", "# value chains", "sum", "up",
         [CI], ["MAU", "TSV"], baseline=n(all=0), milestone=n(all=4), target=n(all=4)),
     ind("O3.1-2", "Output O3.1", "People engaged in nature-positive production (50% women/youth)", "# people", "sum", "up",
-        [CI], ["MAU", "TSV"], people=True, baseline=n(all=0), milestone=n(all=12000), target=n(all=24000)),
+        [CI], ["MAU", "TSV"], people=True, baseline=n(all=0), milestone=n(all=12000), target=n(all=24000), mix={"women_youth": 0.50}),
     ind("O3.1-3", "Output O3.1", "Lead farmers implementing sustainable agriculture/livestock practices", "# farmers", "sum", "up",
-        [CI], ["MAU", "TSV"], people=True, baseline=n(all=0), milestone=n(all=300), target=n(all=570)),
+        [CI], ["MAU", "TSV"], people=True, baseline=n(all=0), milestone=n(all=300), target=n(all=570), mix={"women_youth": 0.50}),
     ind("O3.1-4", "Output O3.1", "Value chain actors supporting farmers", "# actors", "sum", "up",
         [CI], ["MAU", "TSV"], baseline=n(all=0), milestone=n(all=15), target=n(all=30)),
     ind("O3.2-1", "Output O3.2", "People with diversified nature-positive livelihoods (75% women/youth)", "# people", "sum", "up",
-        [CI, KT], ["MAU", "TSV"], people=True, baseline=n(all=0), milestone=n(all=250), target=n(all=500)),
+        [CI, KT], ["MAU", "TSV"], people=True, baseline=n(all=0), milestone=n(all=250), target=n(all=500), mix={"women_youth": 0.75}),
     ind("O3.2-2", "Output O3.2", "Enterprises with new market linkages", "# enterprises", "sum", "up",
         [CI], ["MAU", "TSV"], baseline=n(all=0), milestone=n(all=3), target=n(all=6)),
     ind("O3.3-1", "Output O3.3", "Nature-based enterprises supported (all women/youth-led)", "# NBEs", "sum", "up",

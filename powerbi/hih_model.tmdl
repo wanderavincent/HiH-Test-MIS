@@ -76,13 +76,25 @@ createOrReplace
 			dataType: string
 			sourceColumn: mov
 
+		column women_target
+			dataType: double
+			formatString: 0%
+			summarizeBy: none
+			sourceColumn: women_target
+
+		column women_youth_target
+			dataType: double
+			formatString: 0%
+			summarizeBy: none
+			sourceColumn: women_youth_target
+
 		partition Indicators = m
 			mode: import
 			source =
 				let
 				    Source = Csv.Document(File.Contents(CsvFolder & "indicators.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
 				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
-				    Typed = Table.TransformColumnTypes(Promoted, {{"indicator_code", type text}, {"logframe_ref", type text}, {"level", type text}, {"indicator", type text}, {"unit", type text}, {"calc", type text}, {"direction", type text}, {"scope", type text}, {"people", type text}, {"frequency", type text}, {"partners", type text}, {"landscapes", type text}, {"baseline_text", type text}, {"milestone_text", type text}, {"target_text", type text}, {"mel_status", type text}, {"mel_notes", type text}, {"mov", type text}}, "en-US")
+				    Typed = Table.TransformColumnTypes(Promoted, {{"indicator_code", type text}, {"logframe_ref", type text}, {"level", type text}, {"indicator", type text}, {"unit", type text}, {"calc", type text}, {"direction", type text}, {"scope", type text}, {"people", type text}, {"frequency", type text}, {"partners", type text}, {"landscapes", type text}, {"baseline_text", type text}, {"milestone_text", type text}, {"target_text", type text}, {"mel_status", type text}, {"mel_notes", type text}, {"mov", type text}, {"women_target", type number}, {"women_youth_target", type number}}, "en-US")
 				in
 				    Typed
 
@@ -561,7 +573,7 @@ createOrReplace
 
 		measure 'Entry In Landscape' = VAR l = [Selected Landscape] RETURN IF ( l = "ALL" || SELECTEDVALUE ( Entries[landscape] ) = l, 1 )
 
-		measure 'MoV Linked Share' = DIVIDE ( CALCULATE ( COUNTROWS ( Entries ), Entries[mov_link] <> "", Entries[source] <> "Year 1 report" ), CALCULATE ( COUNTROWS ( Entries ), Entries[source] <> "Year 1 report" ) )
+		measure 'MoV Linked Share' = DIVIDE ( CALCULATE ( COUNTROWS ( Entries ), Entries[mov_link] <> "", Entries[source] <> "Year 1 report" ) + 0, CALCULATE ( COUNTROWS ( Entries ), Entries[source] <> "Year 1 report" ) )
 			formatString: 0%
 
 		measure 'Issues Flagged' = SUM ( Reporting[issues] )
@@ -603,6 +615,31 @@ createOrReplace
 
 		measure 'Trend Plan' = VAR l = [Selected Landscape] RETURN CALCULATE ( MAX ( Progress[expected] ), Progress[landscape] = l )
 			formatString: #,0.##
+
+		measure 'Trend Quarterly' = IF ( SELECTEDVALUE ( Indicators[calc] ) IN { "sum", "rolling12" }, [Reported In Quarter] )
+			formatString: #,0.##
+
+		measure 'Status Fill' = SWITCH ( [Status Code], "target_met", "#E1EFE5", "on_track", "#E1EFE5", "at_risk", "#FDF6C8", "off_track", "#FBE3EA", "#EFEDE3" )
+
+		measure 'Status Ink' = SWITCH ( [Status Code], "target_met", "#00561F", "on_track", "#00561F", "at_risk", "#6B5A00", "off_track", "#A3123B", "#5A5A5A" )
+
+		measure 'MoV Colour' = IF ( [MoV Linked Share] >= 0.8, "#00561F", "#A3123B" )
+
+		measure 'MEL Notes' = SELECTEDVALUE ( Indicators[mel_notes] )
+
+		measure 'Project Total Value' = VAR p = [Selected Period] RETURN CALCULATE ( MAX ( Progress[value] ), Progress[period] = p, Progress[landscape] = "ALL", REMOVEFILTERS ( Periods ) )
+			formatString: #,0.##
+
+		measure 'Unallocated Value' = VAR m = [Mau Value] VAR t = [Tsavo Value] VAR u = [Project Total Value] - m - t RETURN IF ( ISBLANK ( m ) && ISBLANK ( t ), BLANK (), IF ( u > 0, u ) )
+			formatString: #,0.##
+
+		measure 'Women Target' = MAX ( Indicators[women_target] )
+			formatString: 0%
+
+		measure 'Women And Youth Target' = MAX ( Indicators[women_youth_target] )
+			formatString: 0%
+
+		measure 'Women Target Colour' = VAR t = [Women Target] VAR s = [Women Share] RETURN IF ( ISBLANK ( t ) || ISBLANK ( s ), "#000000", IF ( s >= t, "#00561F", "#A3123B" ) )
 
 		column Dummy
 			dataType: string

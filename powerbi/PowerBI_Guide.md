@@ -21,13 +21,13 @@ The seven pages are written by `build_report.py` into a Power BI project (.pbip)
 
 | Page | What it shows |
 |---|---|
-| Overview | Cards (on track or met, at risk, off track, assessed, partners reporting) and status chart, all following Landscape; table of off-track and at-risk indicators (split indicators listed under All when Mau or Tsavo needs attention, with both statuses) |
-| Indicator table | All indicators with baseline, result, plan now, 2026/2027/2030 targets, % of 2030 and status (coloured); matrix of what was reported in every quarter (follows Landscape, not the quarter slicer) |
-| Mau and Tsavo | Bars by landscape (Mau green, Tsavo orange); table of split indicators with Mau and Tsavo values and status |
-| Women, men and youth | Women, men, Year 2 not split, and the Year 1 opening balance (reported without a split) by indicator; youth share; numbers table. "Split by sex (Year 2)" is on Year 2 entries only |
-| Partners | Partner slicer (Partners table: filters tracker counts, entries and checks); entries, MoV and issues by partner and quarter; entries list |
+| Overview | Six cards with colour strips (on track or met, at risk, off track, assessed, partners reporting, entries with a MoV link: red below 80%), status chart, all following Landscape; table of off-track and at-risk indicators with soft status pills (split indicators listed under All when Mau or Tsavo needs attention, with both statuses) |
+| Indicator table | All indicators with baseline, result, plan now, 2026/2027/2030 targets, % of 2030 (data bars) and status pills; matrix of what was reported in every quarter (follows Landscape, not the quarter slicer) |
+| Mau and Tsavo | Bars by landscape: Mau green, Tsavo orange, Year 1 opening balance / SOK-wide sand, adding up to the project total; table of split indicators with Mau and Tsavo values and status |
+| Women, men and youth | Women, men, Year 2 not split, and the Year 1 opening balance by indicator; youth share; numbers table with the women share against each indicator's logframe target (green met, red below) and the combined women + youth targets. "Split by sex (Year 2)" is on Year 2 entries only |
+| Partners | Partner slicer (Partners table: filters tracker counts, entries and checks); entries, MoV and issues by partner and quarter, shaded darker for more entries (white = nothing received); entries by partner in neutral grey; entries list |
 | Data quality | Partner and check-type slicers; open checks; share of tracker and database entries with a MoV link (Year 1 report rows excluded); checks by issue and list |
-| Indicator trend | Result against the plan line for one indicator (opens on O1.1-1; OTHER not listed), with the entries behind it, following Landscape. Split indicators need Landscape = Mau or Tsavo |
+| Indicator trend | Bars for what was reported each quarter (count indicators) behind the cumulative result and the dashed plan line, on one shared axis; the MEL status and notes from the database; the entries behind it, following Landscape. Opens on O1.1-1; split indicators need Landscape = Mau or Tsavo |
 
 "Results up to", "Landscape" and "Partner" are synced across pages. Leaving "Results up to" empty (All) shows the latest quarter; pick a quarter to see results as they stood then.
 
@@ -41,3 +41,6 @@ The seven pages are written by `build_report.py` into a Power BI project (.pbip)
 - The CSVs hold aggregated values and activity descriptions only, no names or GPS points.
 - Auto date/time is off: `Periods` is the calendar, so the hidden date tables Power BI used to add are gone.
 - A Landscape of Mau or Tsavo leaves out SOK-wide entries, as on the Mau and Tsavo page.
+- Colours mean the same thing in Power BI and the web MIS: Mau green, Tsavo orange, Year 1 / SOK-wide sand, women berry, men aqua, youth ochre. Partners are never given a landscape colour.
+- The women/youth targets come from the indicator registry (`scripts/make_registry.py`, field `mix`), so both dashboards read the same targets.
+- A hover tooltip page was tried and dropped: Power BI resets tooltip pages in .pbip projects. The MEL notes are on the Indicator trend page instead.
