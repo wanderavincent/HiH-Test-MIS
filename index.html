@@ -10,13 +10,15 @@
   color-scheme:light;
   --page:#f5f5f3; --surface:#fff; --ink:#000; --ink2:#5a5a5a; --ink3:#8a8a85; --grid:#e6e6e3; --axis:#bdbdb8; --hair:rgba(0,0,0,.10);
   --accent:#007932; --soft:#ecebe4;
-  --mau:#007932; --tsv:#f07d00; --fem:#812990; --male:#009191; --youth:#9a681c; --plan:#000; --none:#d9d6c7;
+  /* one colour per meaning, same in Power BI: landscapes, women/men, youth, Year 1/SOK-wide; partners stay neutral greys */
+  --mau:#007932; --tsv:#f07d00; --sok:#c4bc8e; --fem:#812990; --male:#009191; --youth:#9a681c; --plan:#000; --none:#d9d6c7;
+  --p1:#1f1f1f; --p2:#555552; --p3:#8a8a85; --p4:#b7b5ad; --p5:#dcdad2;
   --good:#007932; --warn:#f5d200; --crit:#da1d52; --neutral:#c4bc8e;
   --good-ink:#00561f; --crit-ink:#a3123b; --warn-ink:#6b5a00;
   --good-bg:#e1efe5; --warn-bg:#fdf6c8; --crit-bg:#fbe3ea; --neutral-bg:#efede3;
 }
 *{box-sizing:border-box}
-body{margin:0;background:var(--page);color:var(--ink);font:14px/1.45 system-ui,-apple-system,"Segoe UI",sans-serif}
+body{margin:0;background:var(--page);color:var(--ink);font:14px/1.45 "Segoe UI",system-ui,-apple-system,sans-serif;font-variant-numeric:tabular-nums}
 button,select,input{font:inherit;color:inherit}
 a{color:var(--accent)}
 header{background:#000;color:#fff;padding:14px 24px 0}
@@ -45,6 +47,7 @@ h3{font-size:14px;margin:0 0 8px}
 .muted{color:var(--ink2)} .small{font-size:12px} .tiny{font-size:11px}
 .card{background:var(--surface);border:1px solid var(--hair);border-radius:12px;padding:16px}
 .tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:12px}
+.tile{border-top:4px solid var(--tile,#000)}
 .tile .n{font-size:28px;font-weight:700;line-height:1.1}
 .tile .n small{font-size:15px;color:var(--ink2);font-weight:600}
 .tile .l{color:var(--ink2);font-size:12.5px;margin-top:4px}
@@ -71,6 +74,13 @@ td.num,th.num{text-align:right;font-variant-numeric:tabular-nums;white-space:now
 .code{font-weight:700;white-space:nowrap}
 .ls{display:inline-block;font-size:10.5px;font-weight:700;border-radius:4px;padding:0 5px;color:#fff;margin-right:4px}
 .ls.MAU{background:var(--mau)}.ls.TSV{background:var(--tsv)}.ls.SOK,.ls.ALL{background:#555}
+.grp{font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.04em;color:var(--ink2);border-bottom:1px solid var(--ink);padding:10px 0 3px;margin-top:4px}
+.grp:first-child{padding-top:0}
+.why{font-size:12px;color:var(--ink2);margin-top:3px;border-left:2px solid var(--axis);padding-left:7px}
+.dumb{display:grid;grid-template-columns:48px minmax(0,1fr) 120px;gap:10px;align-items:center;font-size:11.5px;margin:4px 0}
+.share{display:flex;gap:2px;height:12px;min-width:140px}
+.share div{border-radius:2px;min-width:2px}
+.mixok{color:var(--good-ink);font-weight:650}.mixlow{color:var(--crit-ink);font-weight:650}
 .track{position:relative;width:120px;height:8px;background:var(--grid);border-radius:4px;margin-top:5px}
 .track i{position:absolute;left:0;top:0;bottom:0;border-radius:4px;background:var(--accent)}
 .track b{position:absolute;top:-4px;bottom:-4px;width:2px;background:#000}
@@ -153,6 +163,8 @@ const SLAB = {on_track: "On track", target_met: "Target met", at_risk: "At risk"
 const ICON = {on_track: "✔", target_met: "✔", at_risk: "▲", off_track: "✖"};
 const RANK = {off_track: 0, at_risk: 1, on_track: 2, target_met: 3};
 const assessed = s => s in SLAB;
+const PILLAR = c => /^IMP/.test(c) ? "Impact" : /^S?O1/.test(c) ? "Governance (SO1)" : /^S?O2/.test(c) ? "Conservation (SO2)" : /^S?O3/.test(c) ? "Green economy (SO3)" : "Other";
+const PCOL = p => { const k = D.partners.indexOf(p); return k < 0 ? "var(--sok)" : `var(--p${k % 5 + 1})`; };
 
 function start(d) {
   D = d;
@@ -277,36 +289,39 @@ function peopleTotals(ls) {
 function overview() {
   const inds = visible(), c = statusCounts(inds), asd = c.target_met + c.on_track + c.at_risk + c.off_track;
   const q = S.period, rep = D.reporting.filter(r => r.period === q), pt = peopleTotals(S.ls);
-  const qEntries = D.entries.filter(e => e.period === q && (S.ls === "ALL" || e.landscape === S.ls)).length;
+  const qE = D.entries.filter(e => e.period === q && e.partner !== Y1 && (S.ls === "ALL" || e.landscape === S.ls)), qEntries = qE.length, qMov = qE.filter(e => e.mov_link).length;
   const att = inds.map(i => ({i, ...head(i)})).filter(h => h.s === "off_track" || h.s === "at_risk")
     .sort((a, b) => RANK[a.s] - RANK[b.s] || (a.r.ratio_to_expected ?? 0) - (b.r.ratio_to_expected ?? 0)).slice(0, 8);
+  const ORD = ["Impact", "Governance (SO1)", "Conservation (SO2)", "Green economy (SO3)", "Other"];
   const bullets = inds.filter(i => i.calc === "sum" && i.scope !== "split").map(i => ({i, r: get(i.code, S.period, "ALL")}))
-    .filter(x => x.r && x.r.target_2030 !== undefined && x.r.pct_of_target !== undefined);
+    .filter(x => x.r && x.r.target_2030 !== undefined && x.r.pct_of_target !== undefined)
+    .sort((a, b) => ORD.indexOf(PILLAR(a.i.code)) - ORD.indexOf(PILLAR(b.i.code)));
   $("#view").innerHTML = `
   <div class="tiles">
-    <div class="card tile"><div class="n">${c.on_track + c.target_met}<small> of ${asd}</small></div><div class="l">assessed indicators on track or met</div></div>
-    <div class="card tile"><div class="n" style="color:var(--crit-ink)">${c.off_track}</div><div class="l">off track against the plan</div></div>
+    <div class="card tile" style="--tile:var(--good)"><div class="n">${c.on_track + c.target_met}<small> of ${asd}</small></div><div class="l">assessed indicators on track or met</div></div>
+    <div class="card tile" style="--tile:var(--crit)"><div class="n" style="color:var(--crit-ink)">${c.off_track}</div><div class="l">off track against the plan</div></div>
     <div class="card tile"><div class="n">${rep.filter(r => r.entries).length}<small> of ${D.partners.length}</small></div><div class="l">partners reported for ${esc(pshort(q))}</div></div>
     <div class="card tile"><div class="n">${qEntries}</div><div class="l">activities and results entered in ${esc(pshort(q))}</div></div>
-    <div class="card tile"><div class="n">${pt.W + pt.M ? Math.round(100 * pt.W / (pt.W + pt.M)) + "%" : "–"}</div><div class="l">women among participants with a women/men split (${pct(pt.T ? pt.cov / pt.T : null)} of participants have one)</div></div>
+    <div class="card tile" style="--tile:${qEntries && qMov / qEntries >= .8 ? "var(--good)" : "var(--crit)"}"><div class="n"${qEntries && qMov / qEntries < .8 ? ' style="color:var(--crit-ink)"' : ""}>${pct(qEntries ? qMov / qEntries : null)}</div><div class="l">of ${esc(pshort(q))} entries have a MoV link (${qMov} of ${qEntries})</div></div>
+    <div class="card tile" style="--tile:var(--fem)"><div class="n">${pt.W + pt.M ? Math.round(100 * pt.W / (pt.W + pt.M)) + "%" : "–"}</div><div class="l">women among participants with a women/men split (${pct(pt.T ? pt.cov / pt.T : null)} of participants have one)</div></div>
   </div>
   <h2>Where the ${inds.length} indicators stand, ${esc(plab(S.period))}</h2>
   <div class="card">${stackBar(c, 18)}
     <div class="legend">${PARTS.map(([k, l, col]) => `<span><i class="dot" style="background:${col}"></i>${l} <b>${c[k]}</b></span>`).join("")}</div>
     <div style="margin-top:14px">${["Impact", "Outcome", "Output"].map(l => { const g = inds.filter(i => i.level.startsWith(l)); if (!g.length) return "";
       return `<div style="display:grid;grid-template-columns:90px 1fr 90px;gap:10px;align-items:center;margin:6px 0"><b>${l}</b>${stackBar(statusCounts(g), 12)}<span class="muted small">${g.length} indicators</span></div>`; }).join("")}</div>
-    <p class="muted small" style="margin:10px 0 0">Status compares each result with where the plan says the project should be at the end of the quarter: baseline at project start, then the 2026 target, the 2027 milestone and the 2030 target. On track = at least ${Math.round(D.meta.status_rules.on_track * 100)}% of the expected progress; at risk = ${Math.round(D.meta.status_rules.at_risk * 100)}–${Math.round(D.meta.status_rules.on_track * 100) - 1}%. “Not assessed” = baseline only, targets still TBD, or no data yet.</p>
+    <p class="muted tiny" style="margin:10px 0 0">On track ≥ ${Math.round(D.meta.status_rules.on_track * 100)}% of the progress the plan expects by now · at risk ${Math.round(D.meta.status_rules.at_risk * 100)}–${Math.round(D.meta.status_rules.on_track * 100) - 1}% · off track below that. Details on the About tab.</p>
   </div>
   <div class="grid2">
     <div><h2>Progress to the 2030 target</h2><div class="card">
       <div class="legend" style="margin:0 0 8px"><span><i class="dot" style="background:var(--good)"></i>share of the 2030 target achieved, coloured by status</span><span><svg width="4" height="12"><rect width="2" height="12" fill="#000"/></svg>where the plan expects the project now</span></div>
-      ${bullets.map(({i, r}) => { const done = Math.max(0, Math.min(1, r.pct_of_target ?? 0)), base = r.baseline ?? 0, T = r.target_2030;
+      ${bullets.map(({i, r}, k) => { const g = PILLAR(i.code), hd = k === 0 || PILLAR(bullets[k - 1].i.code) !== g ? `<div class="grp">${g}</div>` : ""; const done = Math.max(0, Math.min(1, r.pct_of_target ?? 0)), base = r.baseline ?? 0, T = r.target_2030;
         const exp = r.expected !== undefined && T !== base ? Math.max(0, Math.min(1, (r.expected - base) / (T - base))) : null;
-        return `<div class="hbar" data-code="${i.code}"><div class="lab"><span class="code">${i.code}</span> ${esc(short(i.name, 60))}</div>
+        return hd + `<div class="hbar" data-code="${i.code}"><div class="lab"><span class="code">${i.code}</span> ${esc(short(i.name, 60))}</div>
           <div class="htrack" data-tip="${pct(r.pct_of_target)} of the 2030 target${exp !== null ? " · plan expects " + pct(exp) : ""} · ${SLAB[r.status] || ""}"><i style="width:${done * 100}%;background:${SCOL[r.status] || "var(--none)"}"></i>${exp !== null ? `<b style="left:calc(${exp * 100}% - 1px)"></b>` : ""}</div>
           <div class="val">${fmt(r.value, i.unit)} / ${fmt(T, i.unit, true)}</div></div>`; }).join("") || '<p class="muted">No count indicators with targets under these filters.</p>'}
     </div></div>
-    <div><h2>Needs attention</h2><div class="card">${att.length ? att.map(h => `<div class="att" data-code="${h.i.code}">${chip(h.s)}<div><b>${h.i.code}</b> ${esc(h.i.name)}<div class="muted small">${fmt(h.r.value, h.i.unit)} now · plan expects ${fmt(h.r.expected, h.i.unit)} · 2030 target ${fmt(h.r.target_2030, h.i.unit)}${h.r.landscape !== "ALL" ? " · " + LSN[h.r.landscape] : ""}</div></div></div>`).join("") : '<span class="muted">Nothing behind plan under these filters.</span>'}</div>
+    <div><h2>Needs attention</h2><div class="card">${att.length ? att.map(h => `<div class="att" data-code="${h.i.code}">${chip(h.s)}<div><b>${h.i.code}</b> ${esc(h.i.name)} ${melTag(h.i)}<div class="muted small">${fmt(h.r.value, h.i.unit)} now · plan expects ${fmt(h.r.expected, h.i.unit)} · 2030 target ${fmt(h.r.target_2030, h.i.unit)}${h.r.landscape !== "ALL" ? " · " + LSN[h.r.landscape] : ""}</div>${h.i.db_notes ? `<div class="why" title="${esc(h.i.db_notes)}">${esc(short(h.i.db_notes, 130))}</div>` : ""}</div></div>`).join("") : '<span class="muted">Nothing behind plan under these filters.</span>'}</div>
     ${reachCard()}</div>
   </div>`;
 }
@@ -382,27 +397,42 @@ function landscapes() {
   const levels = inds.filter(i => i.calc === "latest" && i.scope === "split");
   const tot = c => { const r = get(c, S.period, "ALL"); return r ? r.value : null; };
   $("#view").innerHTML = `
-  <div class="legend" style="margin:0 0 12px"><span><i class="dot" style="background:var(--mau)"></i>Mau</span><span><i class="dot" style="background:var(--tsv)"></i>Tsavo</span><span class="muted small">Results entered as SOK-wide (including Year 1 totals) count in the project total but in neither landscape.</span></div>
+  <div class="legend" style="margin:0 0 12px"><span><i class="dot" style="background:var(--mau)"></i>Mau</span><span><i class="dot" style="background:var(--tsv)"></i>Tsavo</span><span><i class="dot" style="background:var(--sok)"></i>Year 1 opening balance / SOK-wide</span><span class="muted small">The three bars add up to the project total.</span></div>
   <div class="grid2">
   <div><h2>Results by landscape, to ${esc(pshort(S.period))}</h2><div class="card">${counts.map(x => {
-      const mv = x.m ? x.m.entries_value ?? x.m.value ?? 0 : 0, tv = x.t ? x.t.entries_value ?? x.t.value ?? 0 : 0, mx = Math.max(mv, tv, 1e-9);
+      const mv = x.m ? x.m.entries_value ?? x.m.value ?? 0 : 0, tv = x.t ? x.t.entries_value ?? x.t.value ?? 0 : 0, uv = Math.max(0, (tot(x.i.code) ?? 0) - mv - tv), mx = Math.max(mv, tv, uv, 1e-9);
       return `<div class="pair" data-code="${x.i.code}"><div class="small"><span class="code">${x.i.code}</span> ${esc(short(x.i.name, 70))}<div class="tiny muted">project total ${fmt(tot(x.i.code), x.i.unit)}</div></div>
       <div class="bars"><div style="display:flex;align-items:center"><div style="width:${68 * mv / mx}%;background:var(--mau)" data-tip="Mau: ${fmt(mv, x.i.unit)}"></div><span>Mau ${fmt(mv, x.i.unit)}</span></div>
-      <div style="display:flex;align-items:center"><div style="width:${68 * tv / mx}%;background:var(--tsv)" data-tip="Tsavo: ${fmt(tv, x.i.unit)}"></div><span>Tsavo ${fmt(tv, x.i.unit)}</span></div></div></div>`; }).join("") || '<p class="muted">No results split by landscape yet.</p>'}</div></div>
-  <div><h2>Survey and assessment indicators</h2><div class="card scroll" style="padding:0"><table><thead><tr><th>Indicator</th><th class="num">Mau</th><th class="num">Tsavo</th><th>Status</th></tr></thead><tbody>
-    ${levels.map(i => { const m = get(i.code, S.period, "MAU"), t = get(i.code, S.period, "TSV");
-      const cell = (r, l) => `<b>${fmt(r ? r.value : null, i.unit)}</b><div class="tiny muted">baseline ${fmt(i.baseline[l], i.unit)} · 2030 ${fmt(i.target[l], i.unit)}</div>`;
-      return `<tr class="row" data-code="${i.code}"><td><span class="code">${i.code}</span> ${esc(i.name)}</td><td class="num">${cell(m, "MAU")}</td><td class="num">${cell(t, "TSV")}</td>
-        <td><div><span class="ls MAU">Mau</span>${chip(m ? m.status : "no_data")}</div><div style="margin-top:3px"><span class="ls TSV">Tsavo</span>${chip(t ? t.status : "no_data")}</div></td></tr>`; }).join("")}
-    </tbody></table></div>
+      <div style="display:flex;align-items:center"><div style="width:${68 * tv / mx}%;background:var(--tsv)" data-tip="Tsavo: ${fmt(tv, x.i.unit)}"></div><span>Tsavo ${fmt(tv, x.i.unit)}</span></div>
+      ${uv ? `<div style="display:flex;align-items:center"><div style="width:${68 * uv / mx}%;background:var(--sok)" data-tip="Year 1 opening balance / SOK-wide: ${fmt(uv, x.i.unit)}"></div><span>Year 1 / SOK-wide ${fmt(uv, x.i.unit)}</span></div>` : ""}</div></div>`; }).join("") || '<p class="muted">No results split by landscape yet.</p>'}</div></div>
+  <div><h2>Survey and assessment indicators</h2><div class="card">
+    <div class="legend" style="margin:0 0 8px"><span><svg width="12" height="12"><circle cx="6" cy="6" r="4.5" fill="var(--sok)"/></svg>baseline</span><span><svg width="12" height="12"><circle cx="6" cy="6" r="4.5" fill="var(--mau)"/></svg>Mau now</span><span><svg width="12" height="12"><circle cx="6" cy="6" r="4.5" fill="var(--tsv)"/></svg>Tsavo now</span><span><svg width="12" height="12"><circle cx="6" cy="6" r="4" fill="none" stroke="#000" stroke-width="2"/></svg>2030 target</span></div>
+    ${levels.map(i => `<div class="att" data-code="${i.code}" style="display:block"><div class="small"><span class="code">${i.code}</span> ${esc(i.name)} <span class="muted tiny">${esc(i.unit)}</span></div>
+      ${["MAU", "TSV"].filter(l => i.landscapes.includes(l)).map(l => { const r = get(i.code, S.period, l);
+        return `<div class="dumb"><span class="ls ${l}">${LSN[l]}</span>${dumbbell(i, l, r)}<span>${chip(r ? r.status : "no_data")}</span></div>`; }).join("")}</div>`).join("") || '<p class="muted">No survey indicators under these filters.</p>'}
+    <p class="muted tiny" style="margin:8px 0 0">Each row has its own scale. Dots sit together until a new survey round is measured (BNS, NRGT, IMET, FCS: next round 2027).</p></div>
     <h2>Entries by landscape and quarter</h2><div class="card">${landscapeQuarterChart()}</div></div>
   </div>`;
+}
+function dumbbell(i, l, r) {   // baseline dot → current dot → 2030 target ring, on the row's own scale
+  const b = i.baseline[l], t = i.target[l], c = r ? r.value : null, vs = [b, t, c].filter(v => v !== null && v !== undefined && !isNaN(v));
+  if (!vs.length) return '<div class="tiny muted">no values yet</div>';
+  let lo = Math.min(...vs), hi = Math.max(...vs); if (lo === hi) { lo -= 1; hi += 1; }
+  const W = 240, H = 22, pad = 10, X = v => pad + (W - 2 * pad) * (v - lo) / (hi - lo), col = l === "MAU" ? "var(--mau)" : "var(--tsv)";
+  const okB = b !== null && b !== undefined, okT = t !== null && t !== undefined, okC = c !== null && c !== undefined;
+  let g = `<div><svg viewBox="0 0 ${W} ${H}" width="100%" style="max-width:${W}px" role="img" aria-label="${esc(LSN[l])}: baseline ${fmt(b, i.unit)}, now ${fmt(c, i.unit)}, 2030 target ${fmt(t, i.unit)}">`;
+  if (okB && okT) g += `<line x1="${X(b)}" x2="${X(t)}" y1="11" y2="11" stroke="var(--grid)" stroke-width="4" stroke-linecap="round"/>`;
+  if (okB && okC) g += `<line x1="${X(b)}" x2="${X(c)}" y1="11" y2="11" stroke="${col}" stroke-width="4" stroke-linecap="round"/>`;
+  if (okT) g += `<circle cx="${X(t)}" cy="11" r="5" fill="#fff" stroke="#000" stroke-width="2" data-tip="2030 target: ${fmt(t, i.unit)}"/>`;
+  if (okB) g += `<circle cx="${X(b)}" cy="11" r="5.5" fill="var(--sok)" stroke="#fff" stroke-width="1.5" data-tip="Baseline: ${fmt(b, i.unit)}"/>`;
+  if (okC) g += `<circle cx="${X(c)}" cy="11" r="5.5" fill="${col}" stroke="#fff" stroke-width="1.5" data-tip="${LSN[l]} now: ${fmt(c, i.unit)}"/>`;
+  return g + `</svg><div class="tiny muted">baseline ${fmt(b, i.unit)} → now <b style="color:var(--ink)">${fmt(c, i.unit)}</b> · 2030 target ${fmt(t, i.unit)}</div></div>`;
 }
 function landscapeQuarterChart() {
   const qs = D.meta.periods.filter(p => D.entries.some(e => e.period === p && e.partner !== Y1));
   const n = (p, l) => D.entries.filter(e => e.period === p && e.landscape === l && e.partner !== Y1).length;
-  return columns(qs.map(p => ({x: pshort(p), parts: [{n: "Mau", v: n(p, "MAU"), c: "var(--mau)"}, {n: "Tsavo", v: n(p, "TSV"), c: "var(--tsv)"}, {n: "SOK-wide", v: n(p, "SOK"), c: "var(--neutral)"}]})), "entries") +
-    `<div class="legend"><span><i class="dot" style="background:var(--mau)"></i>Mau</span><span><i class="dot" style="background:var(--tsv)"></i>Tsavo</span><span><i class="dot" style="background:var(--neutral)"></i>SOK-wide</span></div>`;
+  return columns(qs.map(p => ({x: pshort(p), parts: [{n: "Mau", v: n(p, "MAU"), c: "var(--mau)"}, {n: "Tsavo", v: n(p, "TSV"), c: "var(--tsv)"}, {n: "SOK-wide", v: n(p, "SOK"), c: "var(--sok)"}]})), "entries") +
+    `<div class="legend"><span><i class="dot" style="background:var(--mau)"></i>Mau</span><span><i class="dot" style="background:var(--tsv)"></i>Tsavo</span><span><i class="dot" style="background:var(--sok)"></i>SOK-wide</span></div>`;
 }
 
 /* ------------------------------------------------------------ women, men and youth */
@@ -420,9 +450,11 @@ function people() {
   $("#view").innerHTML = `
   <p class="muted small" style="margin-top:0">${ls !== "ALL" ? `Showing ${LSN[ls]} only. ` : ""}Participations, cumulative to ${esc(plab(S.period))}, from tracker entries (Year 1 totals have no women/men split and show as “not split”). A person is counted once per indicator only if partners follow the tracker rule. Youth = ${esc(D.meta.youth_definition)}, counted within women and men. “Not split” = participants entered without a women/men breakdown.</p>
   <div class="legend" style="margin:0 0 12px"><span><i class="dot" style="background:var(--fem)"></i>Women</span><span><i class="dot" style="background:var(--male)"></i>Men</span><span><i class="dot" style="background:var(--none)"></i>Not split</span><span><i class="dot" style="background:var(--youth)"></i>Youth</span></div>
-  <div class="card scroll" style="padding:0"><table><thead><tr><th>Indicator</th><th class="num">Total</th><th style="min-width:230px">Women / men</th><th style="min-width:200px">Youth</th><th class="num hide-s">IP</th><th class="hide-s">Target mix</th></tr></thead><tbody>
+  <div class="card scroll" style="padding:0"><table><thead><tr><th>Indicator</th><th class="num">Total</th><th style="min-width:230px">Women / men</th><th style="min-width:200px">Youth</th><th class="num hide-s">IP</th><th class="hide-s">Logframe target mix</th></tr></thead><tbody>
   ${inds.map(({i, r}) => { const T = r.entries_value, W = r.women || 0, M = r.men || 0, Y = r.youth || 0;
-    const tm = /75% w/i.test(i.name) ? "75% women/youth" : /50% w/i.test(i.name) ? "50% women/youth" : /all women/i.test(i.name) ? "all women/youth-led" : /15% female/i.test(i.name) ? "min 15% female" : "–";
+    const mx = i.mix || {}, ws = W + M ? W / (W + M) : null;
+    const tm = mx.women !== undefined ? `min ${Math.round(mx.women * 100)}% women${ws === null ? "" : ` · <span class="${ws >= mx.women ? "mixok" : "mixlow"}">${ws >= mx.women ? "✔" : "✖"} ${Math.round(ws * 100)}% now</span>`}`
+      : mx.women_youth !== undefined ? `${Math.round(mx.women_youth * 100)}% women and youth combined<div class="tiny muted">not checkable yet: young women are counted in both</div>` : "–";
     return `<tr class="row" data-code="${i.code}"><td><span class="code">${i.code}</span> ${esc(i.name)}</td><td class="num"><b>${fmt(T)}</b></td>
       <td>${bar([{n: "Women", v: W, c: "var(--fem)"}, {n: "Men", v: M, c: "var(--male)"}, {n: "Not split", v: Math.max(0, T - W - M), c: "var(--none)"}])}</td>
       <td>${bar([{n: "Youth", v: Y, c: "var(--youth)"}, {n: "Not youth / not recorded", v: Math.max(0, T - Y), c: "var(--grid)"}])}</td><td class="num hide-s">${fmt(r.ip)}</td><td class="hide-s small">${tm}</td></tr>`; }).join("") || '<tr><td colspan="6" class="muted">No people counted under these filters yet.</td></tr>'}
@@ -461,9 +493,11 @@ function contribTable() {
   const idx = pidx(S.period);
   const inds = D.indicators.filter(i => i.calc === "sum" && D.entries.some(e => e.indicator_code === i.code && e.value !== null));
   const val = (i, p) => D.entries.filter(e => e.indicator_code === i.code && e.partner === p && e.value !== null && pidx(e.period) <= idx).reduce((a, e) => a + e.value, 0);
-  return `<table><thead><tr><th>Indicator</th>${D.partners.map(p => `<th class="num">${esc(p)}</th>`).join("")}<th class="num">Year 1 total</th><th class="num">Entries total</th></tr></thead><tbody>
+  const key = `<div class="legend" style="padding:10px 12px 0;margin:0">${D.partners.map(p => `<span><i class="dot" style="background:${PCOL(p)}"></i>${esc(p)}</span>`).join("")}<span><i class="dot" style="background:var(--sok)"></i>Year 1 total</span></div>`;
+  return key + `<table><thead><tr><th>Indicator</th><th>Share by partner</th>${D.partners.map(p => `<th class="num">${esc(p)}</th>`).join("")}<th class="num">Year 1 total</th><th class="num">Entries total</th></tr></thead><tbody>
     ${inds.map(i => { const vs = D.partners.map(p => val(i, p)), y1 = val(i, Y1), t = vs.reduce((a, b) => a + b, 0) + y1;
-      return `<tr class="row" data-code="${i.code}"><td><span class="code">${i.code}</span> ${esc(short(i.name, 60))}</td>${vs.map(v => `<td class="num">${v ? fmt(v, i.unit, true) : '<span class="muted">·</span>'}</td>`).join("")}<td class="num">${y1 ? fmt(y1, i.unit, true) : '<span class="muted">·</span>'}</td><td class="num"><b>${fmt(t, i.unit, true)}</b></td></tr>`; }).join("")}
+      const bar = `<div class="share">${D.partners.map((p, k) => vs[k] > 0 ? `<div style="flex:${vs[k]};background:${PCOL(p)}" data-tip="${esc(p)}: ${fmt(vs[k], i.unit)} (${Math.round(100 * vs[k] / t)}%)"></div>` : "").join("")}${y1 > 0 ? `<div style="flex:${y1};background:var(--sok)" data-tip="Year 1 total: ${fmt(y1, i.unit)} (${Math.round(100 * y1 / t)}%)"></div>` : ""}</div>`;
+      return `<tr class="row" data-code="${i.code}"><td><span class="code">${i.code}</span> ${esc(short(i.name, 60))}</td><td>${t > 0 ? bar : ""}</td>${vs.map(v => `<td class="num">${v ? fmt(v, i.unit, true) : '<span class="muted">·</span>'}</td>`).join("")}<td class="num">${y1 ? fmt(y1, i.unit, true) : '<span class="muted">·</span>'}</td><td class="num"><b>${fmt(t, i.unit, true)}</b></td></tr>`; }).join("")}
   </tbody></table>`;
 }
 function partnerSummary(p, inline) {
@@ -600,8 +634,8 @@ function openDrawer(code) {
   if ($("#qchart")) {
     const qv = (p, l) => quarterValue(i, p, l) || 0;
     $("#qchart").innerHTML = columns(D.meta.periods.map(p => ({x: pshort(p), parts: [{n: "Mau", v: qv(p, "MAU"), c: "var(--mau)"}, {n: "Tsavo", v: qv(p, "TSV"), c: "var(--tsv)"},
-      {n: "SOK-wide / not split", v: Math.max(0, qv(p, "ALL") - qv(p, "MAU") - qv(p, "TSV")), c: "var(--neutral)"}]})), i.unit) +
-      `<div class="legend"><span><i class="dot" style="background:var(--mau)"></i>Mau</span><span><i class="dot" style="background:var(--tsv)"></i>Tsavo</span><span><i class="dot" style="background:var(--neutral)"></i>SOK-wide / not split</span></div>`;
+      {n: "SOK-wide / not split", v: Math.max(0, qv(p, "ALL") - qv(p, "MAU") - qv(p, "TSV")), c: "var(--sok)"}]})), i.unit) +
+      `<div class="legend"><span><i class="dot" style="background:var(--mau)"></i>Mau</span><span><i class="dot" style="background:var(--tsv)"></i>Tsavo</span><span><i class="dot" style="background:var(--sok)"></i>SOK-wide / not split</span></div>`;
   }
   bind();
   $("#drawer").classList.add("open");
